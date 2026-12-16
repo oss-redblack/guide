@@ -9,7 +9,7 @@ import re, glob, sys, subprocess, collections, os, gzip
 from concurrent.futures import ThreadPoolExecutor
 
 MODE, EPG, OUT = sys.argv[1], os.path.abspath(sys.argv[2]), sys.argv[3]
-PASSES = int(os.environ.get("PASSES", 3))
+PASSES = int(os.environ.get("PASSES", 4))
 LIMIT = int(os.environ.get("LIMIT", 0))  # testing: cap channel count
 RANK = ['canalplus.com', 'programme-tv.net', 'tv.sfr.fr', 'tvhebdo.com', 'tvpassport.com', 'tvtv.us', 'sky.com',
         'mytelly.co.uk', 'player.ee.co.uk', 'virgintvgo.virginmedia.com', 'entertainment.ie', 'tvireland.ie',
@@ -19,10 +19,14 @@ SPORT = re.compile(r'sport|bein|espn|tsn|rds|dazn|eurosport|golazo|soccer|fubo|g
 LOCAL_US = re.compile(r'^[KW][A-Z]{2,3}[A-Z0-9]*$')  # OTA call signs, thousands of them
 FAST = {'plex.tv', 'i.mjh.nz', 'pluto.tv', 'xumo.tv', 'watchyour.tv', 'samsungtvplus.com', 'tubitv.com'}  # free streaming; sports only
 BROKEN = {'foxtel.com.au'}  # site configs that crash the grabber
+MARKET = re.compile(r'France|UK|Canada|USA?$|Belgium|Switzerland|Ireland')  # e.g. Arte.de@France
 FEED = ['HD', 'SD', 'East', '', 'France']
 EXTRA = [('tv-programme.telecablesat.fr', '2024', 'fr', 'ElevenSports1.be@SD', 'Eleven Sports 1'),
          ('tv-programme.telecablesat.fr', '2025', 'fr', 'ElevenSports2.be@SD', 'Eleven Sports 2'),
-         ('tv-programme.telecablesat.fr', '2381', 'fr', 'ElevenSports3.be@SD', 'Eleven Sports 3')]
+         ('tv-programme.telecablesat.fr', '2381', 'fr', 'ElevenSports3.be@SD', 'Eleven Sports 3'),
+         ('tv.post.lu', '9129e670-8d16-11e9-b2ae-334cebea47fb', 'fr', 'ElevenSports1.be@SD', 'Eleven Sports 1'),
+         ('tv.post.lu', '9e797e30-8d16-11e9-b2ae-334cebea47fb', 'fr', 'ElevenSports2.be@SD', 'Eleven Sports 2'),
+         ('tv.post.lu', '38f14800-a267-11eb-8d43-5fc6debd2fb0', 'fr', 'ElevenSports3.be@SD', 'Eleven Sports 3')]
 CH = re.compile(r'<channel ([^>]*)>([^<]*)</channel>'); AT = re.compile(r'(\w+)="([^"]*)"')
 LOG = re.compile(r'\] (\S+) \(\w+\) - (\S+) - .*?\((\d+) programs\)')
 
@@ -37,24 +41,22 @@ for f in glob.glob(f'{EPG}/sites/*/*.channels.xml'):
         base = x.split('@')[0]; name, _, cc = base.rpartition('.')
         if not x.startswith('TUDN.'):
             if a.get('lang') not in ('en', 'fr'): continue
-            if cc not in COUNTRIES and not SPORT.search(base): continue
+            if cc not in COUNTRIES and not SPORT.search(base) and not MARKET.search(x.partition('@')[2]): continue
             if s in FAST and not SPORT.search(base): continue
         if cc == 'us' and LOCAL_US.match(name): continue
-        cands[x].setdefault(s, m.group(0))
-
-best = {}  # one feed per base id
-for x in cands:
-    b, _, feed = x.partition('@'); r = FEED.index(feed) if feed in FEED else 9
-    if b not in best or r < best[b][0]: best[b] = (r, x)
-current = {x: min(cands[x], key=prio) for _, x in best.values()}
+        cands[base].setdefault((s, x), m.group(0))  # every (site, feed id) option per channel
 for s, i, l, x, n in EXTRA:
-    cands[x] = {s: f'<channel site="{s}" site_id="{i}" lang="{l}" xmltv_id="{x}">{n}</channel>'}; current[x] = s
+    cands[x.split('@')[0]][(s, x)] = f'<channel site="{s}" site_id="{i}" lang="{l}" xmltv_id="{x}">{n}</channel>'
+
+def frank(x): f = x.partition('@')[2]; return FEED.index(f) if f in FEED else 9
+def order(opt): return (prio(opt[0]), frank(opt[1]))  # best site first, then preferred feed
+current = {b: min(o, key=order) for b, o in cands.items()}
 if LIMIT: current = dict(sorted(current.items())[:LIMIT])
 
 def write(path, chans):
     with open(path, 'w') as fh:
         fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<channels>\n')
-        fh.writelines(f'  {cands[x][s]}\n' for x, s in sorted(chans.items()))
+        fh.writelines(f'  {cands[b][o]}\n' for b, o in sorted(chans.items()))
         fh.write('</channels>\n')
 
 SITE = re.compile(r'site="([^"]+)"')
@@ -92,20 +94,20 @@ if MODE == 'grab':
     with open(dest, 'rb') as src, gzip.open(dest + '.gz', 'wb') as gz: gz.write(src.read())
     print(f'guide -> {dest}(.gz)'); sys.exit(0)
 
-good, tried, todo = {}, collections.defaultdict(set), dict(current)
+good, tried, todo = {}, set(), dict(current)
 for p in range(PASSES):
     if not todo: break
-    log = grab([cands[x][s] for x, s in todo.items()], 1, '/tmp/probe.guide.xml')
+    log = grab([cands[b][o] for b, o in todo.items()], 1, '/tmp/probe.guide.xml')
     res = LOG.findall(log)
     tot = collections.Counter(s for s, _, _ in res); ok = collections.Counter(s for s, _, n in res if int(n))
     nxt = {}
     for s, x, n in res:
-        tried[x].add(s)
-        if int(n): good[x] = s
-    for x in todo:
-        if x in good: continue
-        alts = [s for s in cands[x] if s not in tried[x] and not (tot[s] and not ok[s])]  # skip sites dead this pass
-        if alts: nxt[x] = max(alts, key=lambda s: (ok[s] / tot[s] if tot[s] else .5, -prio(s)))
+        tried.add((s, x))
+        if int(n): good[x.split('@')[0]] = (s, x)
+    for b in todo:
+        if b in good: continue
+        alts = [o for o in cands[b] if o not in tried and not (tot[o[0]] and not ok[o[0]])]  # skip sites dead this pass
+        if alts: nxt[b] = max(alts, key=lambda o: (ok[o[0]] / tot[o[0]] if tot[o[0]] else .5, -prio(o[0]), -frank(o[1])))
     print(f'pass {p+1}: {sum(1 for _,x,n in res if int(n))}/{len(res)} ok, {len(nxt)} to retry', flush=True)
     todo = nxt
 
