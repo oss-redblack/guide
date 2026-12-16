@@ -16,27 +16,23 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
         with: { repository: iptv-org/epg, path: epg }
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with: { node-version: 22, cache: npm, cache-dependency-path: epg/package-lock.json }
       - run: npm ci
         working-directory: epg
       - name: Build channel list
         if: hashFiles('epg.channels.xml') == '' || inputs.rebuild || github.event.schedule == '41 1 * * 0'
         run: |
-          python3 build_channels.py epg epg.channels.xml
+          python3 build_channels.py build epg epg.channels.xml
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
           git add epg.channels.xml
           git diff --cached --quiet || git commit -m "Rebuild channel list" && git push
       - name: Grab guide
-        run: >
-          npm run grab --
-          --channels=../epg.channels.xml --output=../public/guide.xml
-          --days=3 --maxConnections=15 --timeout=15000 --gzip
-        working-directory: epg
+        run: python3 build_channels.py grab epg epg.channels.xml public/guide.xml 3
       - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
