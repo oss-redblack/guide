@@ -25,11 +25,13 @@ jobs:
         working-directory: epg
       - name: Build channel list
         if: hashFiles('epg.channels.xml') == '' || inputs.rebuild || github.event.schedule == '41 1 * * 0'
+        env:
+          MYEPG_URLS: ${{ secrets.MYEPG_URLS }}   # optional: provider guide URLs, space-separated
         run: |
           python3 build_channels.py build epg epg.channels.xml
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
-          git add epg.channels.xml
+          git add epg.channels.xml idmap.tsv $(ls targets.tsv 2>/dev/null)
           git diff --cached --quiet || git commit -m "Rebuild channel list" && git push
       - name: Grab guide
         run: python3 build_channels.py grab epg epg.channels.xml public/guide.xml 3
