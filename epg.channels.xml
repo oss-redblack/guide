@@ -8,7 +8,7 @@
   <channel site="sky.com" site_id="GB#3028" lang="en" xmltv_id="5SELECT.uk@SD">5SELECT</channel>
   <channel site="sky.com" site_id="GB#3023" lang="en" xmltv_id="5STAR.uk@SD">5STAR</channel>
   <channel site="sky.com" site_id="GB#3022" lang="en" xmltv_id="5USA.uk@SD">5 USA</channel>
-  <channel site="canalplus.com" site_id="#521" lang="fr" xmltv_id="6ter.fr@SD">6TER</channel>
+  <channel site="programme-tv.net" site_id="6ter-202" lang="fr" xmltv_id="6ter.fr@SD">6ter</channel>
   <channel site="tv.blue.ch" site_id="9" lang="fr" xmltv_id="6terSwitzerland.ch@SD">6ter</channel>
   <channel site="tv.sfr.fr" site_id="1719" lang="fr" xmltv_id="7ALimoges.fr@SD">7A Limoges</channel>
   <channel site="programme-tv.net" site_id="ab-1-31" lang="fr" xmltv_id="AB1.fr@SD">AB 1</channel>
@@ -17,12 +17,11 @@
   <channel site="tvpassport.com" site_id="abc-news-live/36224" lang="en" xmltv_id="ABCNewsLive.us@SD">ABC News Live</channel>
   <channel site="mon-programme-tv.be" site_id="1725/programme-television-abxplore" lang="fr" xmltv_id="ABXplore.be@SD">ABXPLORE</channel>
   <channel site="tvpassport.com" site_id="acc-network/33964" lang="en" xmltv_id="ACCNetwork.us@SD">ACC Network</channel>
-  <channel site="tv-programme.telecablesat.fr" site_id="388" lang="fr" xmltv_id="ACTV.be@SD">ACTV</channel>
   <channel site="tvhebdo.com" site_id="ae/AE" lang="fr" xmltv_id="AE.us@East">A&amp;E</channel>
   <channel site="gatotv.com" site_id="a_y_e_chile" lang="es" xmltv_id="AELatinAmerica.us@Chile">Canal A&amp;E (Chile)</channel>
   <channel site="tvpassport.com" site_id="amc--eastern-feed-hd/6219" lang="en" xmltv_id="AMC.us@East">AMC - Eastern Feed HD</channel>
   <channel site="gatotv.com" site_id="amc_espana" lang="es" xmltv_id="AMCEurope.uk@Spain">Canal AMC (España)</channel>
-  <channel site="mi.tv" site_id="mx#amc" lang="es" xmltv_id="AMCLatinAmerica.us@SD">AMC</channel>
+  <channel site="reportv.com.ar" site_id="1362" lang="es" xmltv_id="AMCLatinAmerica.us@SD">AMC</channel>
   <channel site="tvhebdo.com" site_id="amit/AMIT" lang="fr" xmltv_id="AMItele.ca@SD">AMI-Télé</channel>
   <channel site="tvhebdo.com" site_id="tact/AMITV" lang="fr" xmltv_id="AMItv.ca@SD">The Accessible Channel</channel>
   <channel site="tvpassport.com" site_id="amp2/13283" lang="en" xmltv_id="AMP2.us@SD">AMP2</channel>
@@ -50,7 +49,7 @@
   <channel site="tvpassport.com" site_id="animal-planet-us--east/645" lang="en" xmltv_id="AnimalPlanet.us@East">Animal Planet US - East</channel>
   <channel site="horizon.tv" site_id="10049" lang="en" xmltv_id="AnimalPlanetEurope.uk@SD">Animal Planet HD</channel>
   <channel site="directv.com.uy" site_id="734#ANML" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/734.png" xmltv_id="AnimalPlanetLatinAmerica.us@SD">Animal Planet</channel>
-  <channel site="canalplus.com" site_id="#503" lang="fr" xmltv_id="Animaux.fr@SD">ANIMAUX</channel>
+  <channel site="programme-tv.net" site_id="animaux-33" lang="fr" xmltv_id="Animaux.fr@SD">Animaux</channel>
   <channel site="sky.com" site_id="GB#5040" lang="en" xmltv_id="AriseNews.uk@SD">Arise News</channel>
   <channel site="tvpassport.com" site_id="assemblee-nationale-du-quebec/431" lang="en" xmltv_id="AssembleenationaleduQuebec.ca@SD">Assemblee nationale du Quebec</channel>
   <channel site="tv.sfr.fr" site_id="394" lang="fr" xmltv_id="AstrocenterTV.fr@SD">Astrocenter.tv</channel>
@@ -81,7 +80,7 @@
   <channel site="tvpassport.com" site_id="bet-soul/3229" lang="en" xmltv_id="BETSoul.us@SD">BET Soul</channel>
   <channel site="tv.sfr.fr" site_id="4092" lang="fr" xmltv_id="BFM2.fr@HD">BFM2</channel>
   <channel site="tv.sfr.fr" site_id="3460" lang="fr" xmltv_id="BFMAlsace.fr@SD">BFM ALSACE</channel>
-  <channel site="canalplus.com" site_id="#645" lang="fr" xmltv_id="BFMBusiness.fr@SD">BFM BUSINESS</channel>
+  <channel site="programme-tv.net" site_id="bfm-business-232" lang="fr" xmltv_id="BFMBusiness.fr@SD">BFM Business</channel>
   <channel site="tv.sfr.fr" site_id="3291" lang="fr" xmltv_id="BFMCotedAzur.fr@SD">BFM NICE COTE D&apos;AZUR</channel>
   <channel site="tv.sfr.fr" site_id="3165" lang="fr" xmltv_id="BFMDICIAlpesduSud.fr@SD">BFM DICI ALPES DU SUD</channel>
   <channel site="tv.sfr.fr" site_id="3164" lang="fr" xmltv_id="BFMDICIHauteProvence.fr@SD">BFM DICI HAUTE-PROVENCE</channel>
@@ -125,7 +124,7 @@
   <channel site="tv-programme.telecablesat.fr" site_id="389" lang="fr" xmltv_id="Bouke.be@SD">Canal C</channel>
   <channel site="ontvtonight.com" site_id="us#69043286/bounce-tv" lang="en" xmltv_id="Bounce.us@SD">Bounce TV</channel>
   <channel site="tvpassport.com" site_id="bravo-usa--eastern-feed/646" lang="en" xmltv_id="Bravo.us@East">Bravo USA - Eastern Feed</channel>
-  <channel site="neo.io" site_id="brazzers-tv-europe" lang="en" xmltv_id="BrazzersTVEurope.us@SD">Brazzers TV Europe</channel>
+  <channel site="horizon.tv" site_id="10188" lang="en" xmltv_id="BrazzersTVEurope.us@SD">Brazzers TV HD</channel>
   <channel site="telenet.tv" site_id="c8" lang="fr" xmltv_id="C8.fr@SD">C8</channel>
   <channel site="tvpassport.com" site_id="cbc-cbat-fredericton-nb-hd/3942" lang="en" xmltv_id="CBATDT.ca@SD">CBC (CBAT) Fredericton, NB HD</channel>
   <channel site="sky.com" site_id="GB#2077" lang="en" xmltv_id="CBBC.ie@HD">CBBC HD</channel>
@@ -144,7 +143,7 @@
   <channel site="tvpassport.com" site_id="cbs--eastern/1225" lang="en" xmltv_id="CBS.us@East">CBS - Eastern</channel>
   <channel site="tv.blue.ch" site_id="1717" lang="en" xmltv_id="CBSRealityEMEA.uk@SD">True Crime</channel>
   <channel site="pluto.tv" site_id="63a0e33a45264d000850ed7e" lang="en" xmltv_id="CBSSportsGolazoNetwork.us@SD">Golazo Network</channel>
-  <channel site="plex.tv" site_id="657107dc56226238740fcc2d" lang="en" xmltv_id="CBSSportsHQ.us@SD">CBS Sports HQ</channel>
+  <channel site="pluto.tv" site_id="5e9f2c05172a0f0007db4786" lang="en" xmltv_id="CBSSportsHQ.us@SD">CBS Sports HQ</channel>
   <channel site="tvpassport.com" site_id="cbs-sports-network-usa-hd/6985" lang="en" xmltv_id="CBSSportsNetworkUSA.us@SD">CBS Sports Network USA HD</channel>
   <channel site="tvhebdo.com" site_id="src/CBUFT" lang="fr" xmltv_id="CBUFTDT.ca@SD">CBUFT</channel>
   <channel site="tvhebdo.com" site_id="cbc/CBUT" lang="fr" xmltv_id="CBUTDT.ca@SD">CBUT-2</channel>
@@ -153,7 +152,7 @@
   <channel site="tvpassport.com" site_id="cbc-cbxt-edmonton-ab/146" lang="en" xmltv_id="CBXTDT.ca@SD">CBC (CBXT) Edmonton, AB</channel>
   <channel site="sky.com" site_id="GB#2090" lang="en" xmltv_id="CBeebies.ie@HD">CBeebies HD</channel>
   <channel site="sky.com" site_id="GB#2088" lang="en" xmltv_id="CBeebies.uk@HD">CBeebies HD</channel>
-  <channel site="mewatch.sg" site_id="569516" lang="en" xmltv_id="CBeebiesAsia.uk@SD">CBeebies HD</channel>
+  <channel site="nowplayer.now.com" site_id="447" lang="en" xmltv_id="CBeebiesAsia.uk@SD">CBeebies</channel>
   <channel site="melita.com" site_id="8a2323cc-73de-4824-b6a7-98aaee0cfdc5" lang="en" xmltv_id="CBeebiesMiddleEast.uk@SD">CBeeBies HD</channel>
   <channel site="tv.sfr.fr" site_id="3273" lang="fr" xmltv_id="CDirect.fr@SD">CDIRECT</channel>
   <channel site="tvhebdo.com" site_id="ctv/CFCF" lang="fr" xmltv_id="CFCFDT.ca@SD">CFCF</channel>
@@ -214,7 +213,7 @@
   <channel site="tvhebdo.com" site_id="cpae/CPAE" lang="en" xmltv_id="CPACEnglish.ca@SD">CPAC English</channel>
   <channel site="tvhebdo.com" site_id="cpac/CPAC" lang="fr" xmltv_id="CPACFrench.ca@SD">CPAC</channel>
   <channel site="tvguide.com" site_id="9233007144" lang="en" xmltv_id="CSPAN.us@SD">C-SPAN</channel>
-  <channel site="mon-programme-tv.be" site_id="1033/programme-television-cstar" lang="fr" xmltv_id="CStar.fr@SD">CSTAR</channel>
+  <channel site="programme-tv.net" site_id="cstar-28" lang="fr" xmltv_id="CStar.fr@SD">CSTAR</channel>
   <channel site="tvhebdo.com" site_id="cmdy/CMDY" lang="fr" xmltv_id="CTVComedyChannel.ca@SD">CTV Comedy SD</channel>
   <channel site="tvhebdo.com" site_id="drma/DRMA" lang="fr" xmltv_id="CTVDramaChannel.ca@SD">CTV Drama SD</channel>
   <channel site="tvhebdo.com" site_id="clif/CLIF" lang="fr" xmltv_id="CTVLifeChannel.ca@SD">CTV LIFE SD</channel>
@@ -229,17 +228,19 @@
   <channel site="tvpassport.com" site_id="canal-m/5955" lang="en" xmltv_id="CanalM.ca@SD">Canal M</channel>
   <channel site="programme-tv.net" site_id="canalplus-2" lang="fr" xmltv_id="CanalPlus.fr@SD">Canal+</channel>
   <channel site="tv.sfr.fr" site_id="3779" lang="fr" xmltv_id="CanalPlusBoxOffice.fr@French">CANAL+ BOX OFFICE</channel>
+  <channel site="tv-programme.telecablesat.fr" site_id="376" lang="fr" xmltv_id="CanalPlusCaraibes.fr@SD">Canal+ Antilles</channel>
   <channel site="tv.blue.ch" site_id="58" lang="fr" xmltv_id="CanalPlusCinemas.fr@SD">CANAL+ Cinema(s)</channel>
   <channel site="programme-tv.net" site_id="canalplus-docs-9501" lang="fr" xmltv_id="CanalPlusDocs.fr@SD">Canal+ Docs</channel>
+  <channel site="tv-programme.telecablesat.fr" site_id="657" lang="fr" xmltv_id="CanalPlusFamily.fr@SD">Canal+ KIDS</channel>
   <channel site="tv.sfr.fr" site_id="3501" lang="fr" xmltv_id="CanalPlusFoot.fr@SD">CANAL+ FOOT</channel>
   <channel site="programme-tv.net" site_id="canalplus-grand-ecran-11504" lang="fr" xmltv_id="CanalPlusGrandEcran.fr@SD">Canal+ Grand Ecran</channel>
   <channel site="programme-tv.net" site_id="canalplus-kids-11505" lang="fr" xmltv_id="CanalPlusKids.fr@SD">Canal+ KIDS</channel>
   <channel site="programme-tv.net" site_id="canalplus-premier-league-10506" lang="fr" xmltv_id="CanalPlusPremierLeague.fr@SD">Canal+ Premier League</channel>
   <channel site="programme-tv.net" site_id="canalplus-sport-37" lang="fr" xmltv_id="CanalPlusSport.fr@SD">Canal+ Sport</channel>
   <channel site="tv.sfr.fr" site_id="3504" lang="fr" xmltv_id="CanalPlusSport360.fr@SD">CANAL+ SPORT 360</channel>
-  <channel site="gatotv.com" site_id="sur" lang="es" xmltv_id="CanalSUR.us@SD">Canal Sur</channel>
   <channel site="tv.sfr.fr" site_id="1735" lang="fr" xmltv_id="CanalSchilick.fr@SD">Télé Schiltigheim</channel>
   <channel site="tvhebdo.com" site_id="vie/VIE" lang="fr" xmltv_id="CanalVie.ca@SD">Canal Vie</channel>
+  <channel site="tv-programme.telecablesat.fr" site_id="386" lang="fr" xmltv_id="CanalZoom.be@SD">Canal Zoom</channel>
   <channel site="tv.sfr.fr" site_id="3770" lang="fr" xmltv_id="CannesLerinsTV.fr@SD">Cannes Lérins TV</channel>
   <channel site="tv.blue.ch" site_id="355" lang="fr" xmltv_id="Carac1.ch@SD">CARAC 1</channel>
   <channel site="tv.blue.ch" site_id="301" lang="fr" xmltv_id="Carac2.ch@SD">CARAC 2</channel>
@@ -273,18 +274,19 @@
   <channel site="tv.sfr.fr" site_id="285" lang="fr" xmltv_id="CinePlusFestival.fr@SD">CINE+ festival</channel>
   <channel site="programme-tv.net" site_id="cineplus-frisson-47" lang="fr" xmltv_id="CinePlusFrisson.fr@SD">Ciné+ Frisson</channel>
   <channel site="tv.sfr.fr" site_id="282" lang="fr" xmltv_id="CinePlusOCS.fr@SD">OCS</channel>
-  <channel site="tv.blue.ch" site_id="67" lang="fr" xmltv_id="CinePlusPremier.fr@SD">OCS</channel>
+  <channel site="programme-tv.net" site_id="cineplus-premier-3" lang="fr" xmltv_id="CinePlusPremier.fr@SD">Ciné+ Premier</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/us#5cf968040ab7d8f181e6a68b" lang="en" xmltv_id="CinePremiere.us@SD">Cine Premiere</channel>
   <channel site="gatotv.com" site_id="cine_sony" lang="es" xmltv_id="CineSony.us@SD">Canal Cine Sony</channel>
-  <channel site="visionplus.id" site_id="00000000000000000036" lang="en" xmltv_id="Cinemachi.uk@SD">Originals</channel>
-  <channel site="visionplus.id" site_id="00000000000000000040" lang="en" xmltv_id="CinemachiAction.uk@SD">Cineedge</channel>
-  <channel site="visionplus.id" site_id="00000000000000000037" lang="en" xmltv_id="CinemachiKids.uk@SD">Buddy Star</channel>
-  <channel site="visionplus.id" site_id="00000000000000000039" lang="en" xmltv_id="CinemachiMax.uk@SD">Superrix</channel>
-  <channel site="visionplus.id" site_id="00000000000000000038" lang="en" xmltv_id="CinemachiXtra.uk@SD">Uniques</channel>
+  <channel site="mncvision.id" site_id="401" lang="en" xmltv_id="Cinemachi.uk@HD">ORIGINALS HD</channel>
+  <channel site="mncvision.id" site_id="402" lang="en" xmltv_id="CinemachiAction.uk@HD">CINEEDGE HD</channel>
+  <channel site="mncvision.id" site_id="403" lang="en" xmltv_id="CinemachiKids.uk@HD">BUDDY STARS HD</channel>
+  <channel site="mncvision.id" site_id="404" lang="en" xmltv_id="CinemachiMax.uk@HD">Superrix HD</channel>
+  <channel site="mncvision.id" site_id="405" lang="en" xmltv_id="CinemachiXtra.uk@HD">UNIQUES HD</channel>
   <channel site="tvpassport.com" site_id="cinemax--eastern-feed/632" lang="en" xmltv_id="Cinemax.us@East">Cinemax - Eastern Feed</channel>
   <channel site="tvpassport.com" site_id="actionmax--eastern/1377" lang="en" xmltv_id="CinemaxAction.us@East">Cinemax Action - Eastern</channel>
   <channel site="tvguide.com" site_id="9233011931" lang="en" xmltv_id="CinemaxClassics.us@East">Cinemax Classics</channel>
   <channel site="tvguide.com" site_id="9233015766" lang="en" xmltv_id="CinemaxHits.us@East">Cinemax Hits</channel>
+  <channel site="gatotv.com" site_id="cinemax_chile" lang="es" xmltv_id="CinemaxLatinAmerica.us@SD">Canal Cinemax (Chile)</channel>
   <channel site="tvhebdo.com" site_id="cpop/CPOP" lang="fr" xmltv_id="Cinepop.ca@SD">Ciné-pop</channel>
   <channel site="ontvtonight.com" site_id="ca#69023362/citytv-saskatchewan" lang="en" xmltv_id="CitytvSaskatchewan.ca@SD">Citytv Saskatchewan</channel>
   <channel site="tvhebdo.com" site_id="scla/SCLA" lang="fr" xmltv_id="Classica.us@SD">Classica</channel>
@@ -314,7 +316,7 @@
   <channel site="movistarplus.es" site_id="M2SD" lang="es" logo="https://estatico.emisiondof6.com/recorte/m-DP/wpmos/M2SD" xmltv_id="DAZN2.uk@Belgium">DAZN 2</channel>
   <channel site="movistarplus.es" site_id="DAZN3" lang="es" logo="https://estatico.emisiondof6.com/recorte/m-DP/wpmos/DAZN3" xmltv_id="DAZN3.uk@Belgium">DAZN 3</channel>
   <channel site="movistarplus.es" site_id="DAZN4" lang="es" logo="https://estatico.emisiondof6.com/recorte/m-DP/wpmos/DAZN4" xmltv_id="DAZN4.uk@Portugal">DAZN 4</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_SPORTS_HD" lang="en" xmltv_id="DDSports.in@HD">DD Sports HD</channel>
+  <channel site="dishtv.in" site_id="158312" lang="en" xmltv_id="DDSports.in@HD">DD Sports HD</channel>
   <channel site="sky.com" site_id="GB#4548" lang="en" xmltv_id="DMAX.uk@Ireland">DMAX</channel>
   <channel site="sky.com" site_id="GB#1189" lang="en" xmltv_id="DMNews.uk@SD">DM News English</channel>
   <channel site="tvhebdo.com" site_id="trop/DTOUR" lang="fr" xmltv_id="DTour.ca@SD">DTOUR</channel>
@@ -322,6 +324,7 @@
   <channel site="tvpassport.com" site_id="daystar--network-hd/13634" lang="en" xmltv_id="DaystarTV.us@SD">Daystar - Network HD</channel>
   <channel site="sky.com" site_id="GB#1235" lang="en" xmltv_id="DeenTV.uk@SD">Deen TV</channel>
   <channel site="tvhebdo.com" site_id="deja/DEJA" lang="fr" xmltv_id="DejaView.ca@SD">Déjà View</channel>
+  <channel site="tv-programme.telecablesat.fr" site_id="57" lang="fr" xmltv_id="DemainTV.fr@SD">Demain TV</channel>
   <channel site="webtv.delta.nl" site_id="10059" lang="en" xmltv_id="Desire.uk@SD">Desire</channel>
   <channel site="tvguide.com" site_id="9200009245" lang="en" xmltv_id="DestinationAmerica.us@SD">Destination America</channel>
   <channel site="mon-programme-tv.be" site_id="292/programme-television-discovery-channel" lang="fr" xmltv_id="DiscoveryChannel.be@SD">DISCOVERY CHANNEL</channel>
@@ -337,8 +340,9 @@
   <channel site="sky.com" site_id="GB#2406" lang="en" xmltv_id="DiscoveryScienceEurope.uk@UKHD">Disc.Science</channel>
   <channel site="gatotv.com" site_id="discovery_science_latinoamerica" lang="es" xmltv_id="DiscoveryScienceLatinAmerica.us@SD">Canal Discovery Science (Latinoamérica)</channel>
   <channel site="sky.com" site_id="GB#2409" lang="en" xmltv_id="DiscoveryTurbo.uk@SD">Disc.Turbo</channel>
-  <channel site="mi.tv" site_id="ar#discovery-turbo" lang="es" xmltv_id="DiscoveryTurboLatinAmerica.us@Panregional">Discovery Turbo</channel>
+  <channel site="reportv.com.ar" site_id="492" lang="es" xmltv_id="DiscoveryTurboLatinAmerica.us@Panregional">DISCOVERY TURBO</channel>
   <channel site="gatotv.com" site_id="discovery_en_espanol" lang="es" xmltv_id="DiscoveryenEspanol.us@SD">Canal Discovery en Español</channel>
+  <channel site="tv-programme.telecablesat.fr" site_id="1967" lang="fr" xmltv_id="DisneyChannel.be@SD">Disney Channel Wallonia</channel>
   <channel site="tvhebdo.com" site_id="disn/DISN" lang="fr" xmltv_id="DisneyChannel.ca@East">Disney Channel</channel>
   <channel site="programme-tv.net" site_id="disney-channel-57" lang="fr" xmltv_id="DisneyChannel.fr@SD">Disney Channel</channel>
   <channel site="tvpassport.com" site_id="disney--eastern-feed/595" lang="en" xmltv_id="DisneyChannel.us@East">Disney - Eastern Feed</channel>
@@ -351,7 +355,7 @@
   <channel site="tvpassport.com" site_id="disney-xd-usa--eastern-feed/1053" lang="en" xmltv_id="DisneyXD.us@East">Disney XD USA - Eastern Feed</channel>
   <channel site="sky.com" site_id="GB#2613" lang="en" xmltv_id="Drama.ie@SD">U&amp;Drama</channel>
   <channel site="tv.sfr.fr" site_id="3597" lang="fr" xmltv_id="DreamWorks.fr@SD">DREAMWORKS</channel>
-  <channel site="starhubtvplus.com" site_id="824bd5da-016e-4e10-9c8e-2c33fbc179d4" lang="en" xmltv_id="DreamWorksChannelAsia.us@SD">DreamWorks HD</channel>
+  <channel site="visionplus.id" site_id="00000000000000000067" lang="en" xmltv_id="DreamWorksChannelAsia.us@SD">Dream Works</channel>
   <channel site="tvhebdo.com" site_id="star/E" lang="fr" xmltv_id="E.ca@SD">STAR!</channel>
   <channel site="programme-tv.net" site_id="e-141" lang="fr" xmltv_id="E.fr@SD">E !</channel>
   <channel site="tvpassport.com" site_id="e-entertainment-usa--eastern-feed/617" lang="en" xmltv_id="E.us@East">E! Entertainment USA - Eastern Feed</channel>
@@ -377,7 +381,6 @@
   <channel site="tvpassport.com" site_id="espn-college-extra-6/15441" lang="en" xmltv_id="ESPNCollegeExtra6.us@SD">ESPN College Extra 6</channel>
   <channel site="tvpassport.com" site_id="espn-college-extra-7/15352" lang="en" xmltv_id="ESPNCollegeExtra7.us@SD">ESPN College Extra 7</channel>
   <channel site="tvpassport.com" site_id="espn-college-extra-8/15445" lang="en" xmltv_id="ESPNCollegeExtra8.us@SD">ESPN College Extra 8</channel>
-  <channel site="gatotv.com" site_id="espn_deportes" lang="es" xmltv_id="ESPNDeportes.us@SD">Canal ESPN Deportes</channel>
   <channel site="tvpassport.com" site_id="espn-u/3331" lang="en" xmltv_id="ESPNU.us@SD">ESPN U</channel>
   <channel site="tvpassport.com" site_id="espn-news-hd/6246" lang="en" xmltv_id="ESPNews.us@SD">ESPN News HD</channel>
   <channel site="tvpassport.com" site_id="estv-hd/18805" lang="en" xmltv_id="ESTV.us@SD">ES.TV HD</channel>
@@ -398,16 +401,16 @@
   <channel site="movistarplus.es" site_id="ENW" lang="es" logo="https://estatico.emisiondof6.com/recorte/m-DP/wpmos/ENW" xmltv_id="EuronewsSpanish.fr@SD">Euronews</channel>
   <channel site="dishtv.in" site_id="159010" lang="en" xmltv_id="Eurosport.in@HD">EUROSPORT HD</channel>
   <channel site="canalplus.com" site_id="#101" lang="fr" xmltv_id="Eurosport1.fr@France">EUROSPORT 1</channel>
-  <channel site="canalplus.com" site_id="#436" lang="fr" xmltv_id="Eurosport2.fr@France">EUROSPORT 2</channel>
+  <channel site="programme-tv.net" site_id="eurosport-2-63" lang="fr" xmltv_id="Eurosport2.fr@France">Eurosport 2</channel>
   <channel site="tvhebdo.com" site_id="evasion/EVAS" lang="fr" xmltv_id="Evasion.ca@SD">Évasion</channel>
   <channel site="tv.sfr.fr" site_id="3782" lang="fr" xmltv_id="Exploreorg.us@SD">EXPLORE</channel>
-  <channel site="neo.io" site_id="extreme-tv" lang="en" xmltv_id="ExtremeSportsChannel.nl@SD">Extreme Sports Channel</channel>
-  <channel site="shahid.mbc.net" site_id="49923446898171" lang="en" xmltv_id="FIFAPlus.uk">FIFA+</channel>
+  <channel site="horizon.tv" site_id="10079" lang="en" xmltv_id="ExtremeSportsChannel.nl@SD">Extreme Sports</channel>
+  <channel site="shahid.mbc.net" site_id="49923446898171" lang="fr" xmltv_id="FIFAPlus.uk">FIFA+</channel>
   <channel site="tvhebdo.com" site_id="fptv/FPTV" lang="fr" xmltv_id="FPTV.ca@SD">Festival Portuguese Television</channel>
   <channel site="plex.tv" site_id="605a309dc5acdc002c7a20aa" lang="en" xmltv_id="FTFSports.us@SD">FTF Sports</channel>
   <channel site="tvhebdo.com" site_id="fxc/FXC" lang="fr" xmltv_id="FX.ca@SD">FX Canada</channel>
   <channel site="tvpassport.com" site_id="fx-networks-east-coast-hd/6111" lang="en" xmltv_id="FX.us@East">FX Networks East Coast HD</channel>
-  <channel site="mi.tv" site_id="ar#fx" lang="es" xmltv_id="FXLatinAmerica.us@South">FX</channel>
+  <channel site="directv.com.uy" site_id="217#FX" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/217.png" xmltv_id="FXLatinAmerica.us@South">FX</channel>
   <channel site="tvpassport.com" site_id="fx-movie-channel-hd/8463" lang="en" xmltv_id="FXMovieChannel.us@SD">FX Movie Channel HD</channel>
   <channel site="tvhebdo.com" site_id="fxx/FXX" lang="fr" xmltv_id="FXX.ca@SD">FXX SD</channel>
   <channel site="tvpassport.com" site_id="fxx-usa--eastern/1952" lang="en" xmltv_id="FXX.us@East">FXX USA - Eastern</channel>
@@ -421,7 +424,7 @@
   <channel site="programme-tv.net" site_id="fashion-tv-358" lang="fr" xmltv_id="FashionTVEurope.fr@SD">Fashion TV</channel>
   <channel site="tv.post.lu" site_id="8742ebe0-70cc-11e9-a762-3be38d7f533c" lang="en" xmltv_id="FashionTVUHD.fr@SD">Fashion TV UHD</channel>
   <channel site="tvhebdo.com" site_id="figh/FIGHT" lang="fr" xmltv_id="FightNetwork.ca@SD">Fight Network</channel>
-  <channel site="teliatv.ee" site_id="en#1268" lang="en" xmltv_id="FightSports.us@SD">Fight Sports</channel>
+  <channel site="tv.nu" site_id="fight-sports" lang="en" xmltv_id="FightSports.us@SD">Fight Sports</channel>
   <channel site="sky.com" site_id="GB#1073" lang="en" xmltv_id="Film4.ie@SD">Film4</channel>
   <channel site="sky.com" site_id="GB#4044" lang="en" xmltv_id="Film4.uk@HD">Film4 HD</channel>
   <channel site="tvguide.com" site_id="9233000217" lang="en" xmltv_id="Flix.us@East">Flix</channel>
@@ -429,7 +432,7 @@
   <channel site="sky.com" site_id="GB#3590" lang="en" xmltv_id="FoodNetwork.uk@SD">Food Network</channel>
   <channel site="tvpassport.com" site_id="food-network-usa--eastern-feed/1054" lang="en" xmltv_id="FoodNetwork.us@East">Food Network USA - Eastern Feed</channel>
   <channel site="melita.com" site_id="f18b81d1-e948-47a6-94d2-73ae397c34bd" lang="en" xmltv_id="FoodNetworkEMEA.us@SD">Food Network HD</channel>
-  <channel site="mi.tv" site_id="ar#food-network" lang="es" xmltv_id="FoodNetworkLatinAmerica.us@Panregional">Food Network</channel>
+  <channel site="reportv.com.ar" site_id="3450" lang="es" xmltv_id="FoodNetworkLatinAmerica.us@Panregional">FOOD NETWORK HD</channel>
   <channel site="tataplay.com" site_id="1030" lang="en" xmltv_id="Foodxp.uk@SD">Food XP</channel>
   <channel site="tvpassport.com" site_id="fox--eastern/1229" lang="en" xmltv_id="Fox.us@East">FOX - Eastern</channel>
   <channel site="tvpassport.com" site_id="fox-business-hd/5600" lang="en" xmltv_id="FoxBusinessNetwork.us@SD">Fox Business HD</channel>
@@ -485,8 +488,10 @@
   <channel site="tvpassport.com" site_id="hbo-2--eastern-feed-hd/6313" lang="en" xmltv_id="HBO2.us@East">HBO Hits - Eastern Feed HD</channel>
   <channel site="gatotv.com" site_id="hbo_2_latinoamerica" lang="es" xmltv_id="HBO2LatinAmerica.us@SD">Canal HBO 2 Latinoamérica</channel>
   <channel site="tvpassport.com" site_id="hbo-comedy--east/629" lang="en" xmltv_id="HBOComedy.us@East">HBO Comedy - East</channel>
+  <channel site="tvguide.com" site_id="9233008160" lang="en" xmltv_id="HBODrama.us@East">HBO Drama</channel>
+  <channel site="tvguide.com" site_id="9233003524" lang="en" xmltv_id="HBOHits.us@East">HBO Hits</channel>
   <channel site="gatotv.com" site_id="hbo_latinoamerica" lang="es" xmltv_id="HBOLatinAmerica.us@SD">Canal HBO (Latinoamérica)</channel>
-  <channel site="gatotv.com" site_id="hbo_latino_este" lang="es" xmltv_id="HBOLatino.us@East">Canal HBO Latino Este</channel>
+  <channel site="tvguide.com" site_id="9233009866" lang="en" xmltv_id="HBOMovies.us@East">HBO Movies</channel>
   <channel site="tvpassport.com" site_id="hbo-signature-hbo-3--eastern-hd/7099" lang="en" xmltv_id="HBOSignature.us@East">HBO Drama (HBO 3) - Eastern HD</channel>
   <channel site="gatotv.com" site_id="hbo_signature_latinoamerica" lang="es" xmltv_id="HBOSignatureLatinAmerica.us@SD">Canal HBO Signature Latinoamérica</channel>
   <channel site="gatotv.com" site_id="hbo_xtreme" lang="es" xmltv_id="HBOXtremeLatinAmerica.us@SD">Canal HBO Xtreme</channel>
@@ -515,7 +520,6 @@
   <channel site="teliatv.ee" site_id="en#1236" lang="en" xmltv_id="History2Asia.us@SD">HISTORY2</channel>
   <channel site="nowplayer.now.com" site_id="223" lang="en" xmltv_id="HistoryAsia.us@SD">HISTORY</channel>
   <channel site="gatotv.com" site_id="history_panregional" lang="es" xmltv_id="HistoryLatinAmerica.us@Panregional">Canal History (Panregional)</channel>
-  <channel site="osn.com" site_id="5661" lang="en" xmltv_id="HistoryMiddleEast.us@SD">History HD</channel>
   <channel site="gatotv.com" site_id="history_en_espanol" lang="es" xmltv_id="HistoryenEspanol.us@SD">Canal History en Español</channel>
   <channel site="sky.com" site_id="GB#1169" lang="en" xmltv_id="HobbyMaker.uk@HD">HobbyMakerHD</channel>
   <channel site="gatotv.com" site_id="hola_tv" lang="es" xmltv_id="HolaTV.us@SD">Canal ¡HOLA! TV</channel>
@@ -528,14 +532,14 @@
   <channel site="sky.com" site_id="GB#3605" lang="en" xmltv_id="HorrorXtra.uk@SD">LEGEND XTRA</channel>
   <channel site="tv24.se" site_id="horse-country" lang="en" xmltv_id="HorseCountryTV.uk@SD">Horse &amp; Country</channel>
   <channel site="nostv.pt" site_id="680" lang="en" xmltv_id="HorseTV.us@SD">Horse TV</channel>
-  <channel site="mewatch.sg" site_id="567123" lang="en" xmltv_id="HubPremier1.sg@SD">Hub Premier 1</channel>
+  <channel site="singtel.com" site_id="4102" lang="en" xmltv_id="HubPremier1.sg@SD">Hub Premier 1</channel>
   <channel site="mewatch.sg" site_id="572427" lang="en" xmltv_id="HubPremier10.sg@SD">Hub Premier 10</channel>
   <channel site="mewatch.sg" site_id="572408" lang="en" xmltv_id="HubPremier11.sg@SD">Hub Premier 11</channel>
-  <channel site="mewatch.sg" site_id="572415" lang="en" xmltv_id="HubPremier2.sg@SD">Hub Premier 2</channel>
-  <channel site="mewatch.sg" site_id="572419" lang="en" xmltv_id="HubPremier3.sg@SD">Hub Premier 3</channel>
-  <channel site="mewatch.sg" site_id="572423" lang="en" xmltv_id="HubPremier4.sg@SD">Hub Premier 4</channel>
-  <channel site="mewatch.sg" site_id="572420" lang="en" xmltv_id="HubPremier5.sg@SD">Hub Premier 5</channel>
-  <channel site="mewatch.sg" site_id="572421" lang="en" xmltv_id="HubPremier6.sg@SD">Hub Premier 6</channel>
+  <channel site="singtel.com" site_id="4103" lang="en" xmltv_id="HubPremier2.sg@SD">Hub Premier 2</channel>
+  <channel site="singtel.com" site_id="4104" lang="en" xmltv_id="HubPremier3.sg@SD">Hub Premier 3</channel>
+  <channel site="singtel.com" site_id="4105" lang="en" xmltv_id="HubPremier4.sg@SD">Hub Premier 4</channel>
+  <channel site="singtel.com" site_id="4106" lang="en" xmltv_id="HubPremier5.sg@SD">Hub Premier 5</channel>
+  <channel site="singtel.com" site_id="4107" lang="en" xmltv_id="HubPremier6.sg@SD">Hub Premier 6</channel>
   <channel site="mewatch.sg" site_id="572417" lang="en" xmltv_id="HubPremier7.sg@SD">Hub Premier 7</channel>
   <channel site="mewatch.sg" site_id="572414" lang="en" xmltv_id="HubPremier8.sg@SD">Hub Premier 8</channel>
   <channel site="mewatch.sg" site_id="572411" lang="en" xmltv_id="HubPremier9.sg@SD">Hub Premier 9</channel>
@@ -613,83 +617,42 @@
   <channel site="tvpassport.com" site_id="fox-k48gi-d-flagstaff-az/15558" lang="en" xmltv_id="K48GID1.us@SD">FOX (K48GI-D) Flagstaff, AZ</channel>
   <channel site="tvpassport.com" site_id="cbs-k50hu-flagstaff-az/15556" lang="en" xmltv_id="K50HUD1.us@SD">CBS (K50HU) Flagstaff, AZ</channel>
   <channel site="tvpassport.com" site_id="cbs-k50kk-d-ellensburg-wa/15128" lang="en" xmltv_id="K50KKD1.us@SD">CBS (K50KK-D) Ellensburg, WA</channel>
-  <channel site="tvpassport.com" site_id="fox-kabb-san-antonio-tx-hd/9767" lang="en" xmltv_id="KABB291.us@HD">FOX (KABB) San Antonio, TX HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kadn-lafayette-la-hd/8059" lang="en" xmltv_id="KADNTV151.us@HD">FOX (KADN) Lafayette, LA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kags-bryan-tx-hd/11425" lang="en" xmltv_id="KAGSLD231.us@HD">NBC (KAGS) Bryan, TX HD</channel>
   <channel site="tvpassport.com" site_id="abc-kake-wichita-ks-hd/5753" lang="en" xmltv_id="KAKE101.us@HD">ABC (KAKE) Wichita, KS HD</channel>
   <channel site="tvpassport.com" site_id="metv-kake-dt2-wichita-ks/12586" lang="en" xmltv_id="KAKE102.us@SD">MeTV (KAKE-DT2) Wichita, KS</channel>
   <channel site="tvpassport.com" site_id="nbc-kalb-alexandria-la/2455" lang="en" xmltv_id="KALBTV51.us@HD">NBC (KALB) Alexandria, LA</channel>
-  <channel site="tvpassport.com" site_id="nbc-kamr-amarillo-tx-hd/6261" lang="en" xmltv_id="KAMRTV41.us@HD">NBC (KAMR) Amarillo, TX HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kare-minneapolis-mn-hd/4774" lang="en" xmltv_id="KARE111.us@HD">NBC (KARE) Minneapolis, MN HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kark-little-rock-ar-hd/6262" lang="en" xmltv_id="KARKTV41.us@HD">NBC (KARK) Little Rock, AR HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kath-juneau-ak/5100" lang="en" xmltv_id="KATHLD21.us@HD">NBC (KATH) Juneau, AK</channel>
+  <channel site="tvpassport.com" site_id="abc-katc-lafayette-la-hd/5779" lang="en" xmltv_id="KATC31.us@HD">ABC (KATC) Lafayette, LA HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kauz-wichita-falls-tx-hd/4726" lang="en" xmltv_id="KAUZTV61.us@HD">CBS (KAUZ) Wichita Falls, TX HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kayu-spokane-wa-hd/3910" lang="en" xmltv_id="KAYUTV281.us@HD">FOX (KAYU) Spokane, WA HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kbak-bakersfield-ca-hd/7565" lang="en" xmltv_id="KBAKTV291.us@HD">CBS (KBAK) Bakersfield, CA HD</channel>
   <channel site="tvpassport.com" site_id="fox-kbak-dt2-bakersfield-ca/17408" lang="en" xmltv_id="KBAKTV582.us@HD">FOX (KBAK-DT2) Bakersfield, CA</channel>
-  <channel site="tvpassport.com" site_id="fox-kbfx-bakersfield-ca-hd/7564" lang="en" xmltv_id="KBFXCD581.us@HD">FOX (KBFX) Bakersfield, CA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kbjr-duluth-mn-hd/6263" lang="en" xmltv_id="KBJRTV61.us@HD">NBC (KBJR) Duluth, MN HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-kbjr-dt2-duluth-mn-hd/6554" lang="en" xmltv_id="KBJRTV62.us@HD">CBS (KBJR-DT2) Duluth, MN HD</channel>
-  <channel site="tvpassport.com" site_id="abc-kbmt-beaumont-tx-hd/6643" lang="en" xmltv_id="KBMT121.us@HD">ABC (KBMT) Beaumont, TX HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kbmt-dt2-beaumont-tx-hd/6999" lang="en" xmltv_id="KBMT122.us@HD">NBC (KBMT-DT2) Beaumont, TX HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kbnz-bend-or-hd/8224" lang="en" xmltv_id="KBNZLD71.us@HD">CBS (KBNZ) Bend, OR HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kboi-boise-id-hd/10383" lang="en" xmltv_id="KBOITV21.us@HD">CBS (KBOI) Boise, ID HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kbtx-bryan-tx-hd/11424" lang="en" xmltv_id="KBTXTV31.us@HD">CBS (KBTX) Bryan, TX HD</channel>
-  <channel site="tvpassport.com" site_id="kcal-los-angeles/1826" lang="en" xmltv_id="KCALTV91.us@HD">KCAL Los Angeles</channel>
-  <channel site="tvpassport.com" site_id="nbc-kcbd-lubbock-tx-hd/6148" lang="en" xmltv_id="KCBD111.us@HD">NBC (KCBD) Lubbock, TX HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kcbs-los-angeles-ca-hd/4554" lang="en" xmltv_id="KCBSTV21.us@HD">CBS (KCBS) Los Angeles, CA HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kcci-des-moines-ia-hd/6377" lang="en" xmltv_id="KCCI81.us@HD">CBS (KCCI) Des Moines, IA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kcen-temple-tx-hd/5849" lang="en" xmltv_id="KCENTV61.us@HD">NBC (KCEN) Temple, TX HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kcoy-dt2-santa-maria-ca/14629" lang="en" xmltv_id="KCOYTV122.us@HD">FOX (KCOY-DT2) Santa Maria, CA</channel>
-  <channel site="tvpassport.com" site_id="nbc-kcra-sacramento-ca-hd/6260" lang="en" xmltv_id="KCRATV581.us@HD">NBC (KCRA) Sacramento, CA HD</channel>
   <channel site="tvpassport.com" site_id="abc-kcrg-cedar-rapids-ia-hd/5761" lang="en" xmltv_id="KCRGTV91.us@HD">ABC (KCRG) Cedar Rapids, IA HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kctv-kansas-city-mo-hd/6676" lang="en" xmltv_id="KCTV621.us@HD">CBS (KCTV) Kansas City, MO HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kcwy-casper-wy-hd/6264" lang="en" xmltv_id="KCWYDT131.us@HD">NBC (KCWY) Casper, WY HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kdka-pittsburgh-pa-hd/3712" lang="en" xmltv_id="KDKATV21.us@HD">CBS (KDKA) Pittsburgh, PA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kdlt-sioux-falls-sd-hd/6265" lang="en" xmltv_id="KDLTTV461.us@HD">NBC (KDLT) Sioux Falls, SD HD</channel>
-  <channel site="tvpassport.com" site_id="abc-kdnl-st-louis-mo-hd/5726" lang="en" xmltv_id="KDNLTV301.us@HD">ABC (KDNL) St. Louis. MO HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kdsm-des-moines-ia-hd/6400" lang="en" xmltv_id="KDSMTV81.us@HD">FOX (KDSM) Des Moines, IA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-keci-missoula-mt-hd/8924" lang="en" xmltv_id="KECITV131.us@HD">NBC (KECI) Missoula, MT HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kelo-sioux-falls-sd-hd/6707" lang="en" xmltv_id="KELOTV111.us@HD">CBS (KELO) Sioux Falls, SD HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kens-san-antonio-tx-hd/4887" lang="en" xmltv_id="KENS51.us@HD">CBS (KENS) San Antonio, TX HD</channel>
   <channel site="tvpassport.com" site_id="abc-kero-bakersfield-ca-hd/5781" lang="en" xmltv_id="KEROTV231.us@HD">ABC (KERO) Bakersfield, CA HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kesq-dt13-palm-springs-ca/18435" lang="en" xmltv_id="KESQDT13.us@SD">FOX (KESQ-DT13) Palm Springs, CA</channel>
-  <channel site="tvpassport.com" site_id="abc-kesq-palm-springs-ca-hd/4933" lang="en" xmltv_id="KESQTV421.us@HD">ABC (KESQ) Palm Springs, CA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-ketk-east-texas-tx-hd/6266" lang="en" xmltv_id="KETKTV561.us@HD">NBC (KETK) East Texas, TX HD</channel>
   <channel site="tvpassport.com" site_id="abc-ketv-omaha-ne-hd/4739" lang="en" xmltv_id="KETV71.us@HD">ABC (KETV) Omaha, NE HD</channel>
   <channel site="tvpassport.com" site_id="metv-ketv-dt2-omaha-ne-hd/10253" lang="en" xmltv_id="KETV72.us@SD">MeTV (KETV-DT2) Omaha, NE HD</channel>
+  <channel site="tvpassport.com" site_id="abc-kezi-eugene-or-hd/5776" lang="en" xmltv_id="KEZI91.us@HD">ABC (KEZI) Eugene, OR HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kfda-amarillo-tx-hd/6557" lang="en" xmltv_id="KFDATV101.us@HD">CBS (KFDA) Amarillo, TX HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kfdm-beaumont-tx-hd/4748" lang="en" xmltv_id="KFDM61.us@HD">CBS (KFDM) Beaumont, TX HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kfmb-san-diego-ca-hd/5836" lang="en" xmltv_id="KFMBTV81.us@HD">CBS (KFMB) San Diego, CA HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kfox-el-paso-tx-hd/13535" lang="en" xmltv_id="KFOXTV91.us@HD">FOX (KFOX) El Paso, TX HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kfqx-grand-junction-co/1986" lang="en" xmltv_id="KFQX41.us@HD">FOX (KFQX) Grand Junction, CO</channel>
-  <channel site="tvpassport.com" site_id="cbs-kfqx-dt2-grand-junstion-co/18077" lang="en" xmltv_id="KFQX42.us@HD">CBS (KFQX-DT2) Grand Junstion, CO</channel>
   <channel site="tvpassport.com" site_id="cbs-kfsm-ft-smith-ar-hd/8079" lang="en" xmltv_id="KFSMTV51.us@HD">CBS (KFSM-TV) Ft. Smith, AR HD</channel>
   <channel site="ontvtonight.com" site_id="us#69025354/kfth-hdtv-unimas-67" lang="en" xmltv_id="KFTHDT671.us@HD">KFTH HDTV UniMás 67</channel>
   <channel site="ontvtonight.com" site_id="us#69033125/kftr-unimas-46-hdtv" lang="en" xmltv_id="KFTRDT461.us@HD">KFTR UniMás 46 HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#69025383/kftv-hdtv-univision-21" lang="en" xmltv_id="KFTVDT211.us@HD">KFTV HDTV Univision 21</channel>
   <channel site="tvpassport.com" site_id="cbs-kfvs-cape-girardeau-mo-hd/6152" lang="en" xmltv_id="KFVSTV121.us@HD">CBS (KFVS) Cape Girardeau, MO HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kfxk-longview-tx-hd/7277" lang="en" xmltv_id="KFXKTV511.us@HD">FOX (KFXK) Longview, TX HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kfxl-ld-lufkin-tx/11639" lang="en" xmltv_id="KFXLLD301.us@HD">FOX (KFXL-LD) Lufkin, TX</channel>
-  <channel site="tvpassport.com" site_id="fox-kfxl-lincoln-ne-hd/7273" lang="en" xmltv_id="KFXLTV511.us@HD">FOX (KFXL) Lincoln, NE HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kfyr-bismarck-nd-hd/8334" lang="en" xmltv_id="KFYRTV51.us@HD">NBC (KFYR) Bismarck, ND HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kgan-cedar-rapids-ia-hd/19338" lang="en" xmltv_id="KGAN21.us@HD">CBS (KGAN) Cedar Rapids, IA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kget-bakersfield-ca-hd/7562" lang="en" xmltv_id="KGETTV171.us@HD">NBC (KGET) Bakersfield, CA HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kgmb-honolulu-hi-hd/7673" lang="en" xmltv_id="KGMB91.us@HD">CBS (KGMB) Honolulu, HI HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kgns-laredo-tx-hd/9482" lang="en" xmltv_id="KGNSTV81.us@HD">NBC (KGNS) Laredo, TX HD</channel>
-  <channel site="tvpassport.com" site_id="abc-kgo-san-francisco-ca-hd/5716" lang="en" xmltv_id="KGODT1.us@SD">ABC (KGO) San Francisco, CA HD</channel>
   <channel site="tvpassport.com" site_id="abc-kgun-tucson-az-hd/5754" lang="en" xmltv_id="KGUNTV91.us@HD">ABC (KGUN) Tucson, AZ HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kgw-portland-or-hd/3729" lang="en" xmltv_id="KGWDT1.us@SD">NBC (KGW) Portland, OR HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kgwn-cheyenne-wy-hd/7546" lang="en" xmltv_id="KGWNTV51.us@HD">CBS (KGWN) Cheyenne, WY HD</channel>
-  <channel site="tvpassport.com" site_id="fox-khmt-hardin-mt-hd/7276" lang="en" xmltv_id="KHMT41.us@HD">FOX (KHMT) Hardin, MT HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-khnl-honolulu-hi-hd/7674" lang="en" xmltv_id="KHNL131.us@HD">NBC (KHNL) Honolulu, HI HD</channel>
-  <channel site="tvpassport.com" site_id="fox-khon-honolulu-hi/2649" lang="en" xmltv_id="KHONTV21.us@HD">FOX (KHON) Honolulu, HI</channel>
   <channel site="tvpassport.com" site_id="cbs-khqa-quincy-mo-hd/8016" lang="en" xmltv_id="KHQATV71.us@HD">CBS (KHQA) Quincy, MO HD</channel>
   <channel site="tvpassport.com" site_id="abc-khqa-dt2-quincy-mo-hd/8014" lang="en" xmltv_id="KHQATV72.us@HD">ABC (KHQA-DT2) Quincy, MO HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-khq-spokane-wa-hd/6270" lang="en" xmltv_id="KHQDT1.us@SD">NBC (KHQ) Spokane, WA HD</channel>
   <channel site="tvpassport.com" site_id="cbs-khsl-chico-ca-hd/13462" lang="en" xmltv_id="KHSLTV121.us@HD">CBS (KHSL) Chico, CA HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kidy-san-angelo-tx-hd/17157" lang="en" xmltv_id="KIDY61.us@HD">FOX (KIDY) San Angelo, TX HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kiem-eureka-ca-hd/6982" lang="en" xmltv_id="KIEMTV31.us@HD">NBC (KIEM) Eureka, CA HD</channel>
   <channel site="tvpassport.com" site_id="abc-kiii-corpus-christi-tx-hd/6649" lang="en" xmltv_id="KIII31.us@HD">ABC (KIII) Corpus Christi, TX HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kima-yakima-wa-hd/7985" lang="en" xmltv_id="KIMATV291.us@HD">CBS (KIMA) Yakima, WA HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kimt-mason-city-ia-hd/7868" lang="en" xmltv_id="KIMT31.us@HD">CBS (KIMT) Mason City, IA HD</channel>
@@ -700,170 +663,80 @@
   <channel site="tvpassport.com" site_id="abc-kitv-honolulu-hi/2653" lang="en" xmltv_id="KITV41.us@HD">ABC (KITV) Honolulu, HI</channel>
   <channel site="tvpassport.com" site_id="metv-kitv-dt2-honolulu-hi/9902" lang="en" xmltv_id="KITV42.us@HD">MeTV (KITV-DT2) Honolulu, HI</channel>
   <channel site="tvpassport.com" site_id="abc-kivi-boise-id/3397" lang="en" xmltv_id="KIVITV61.us@HD">ABC (KIVI) Boise, ID</channel>
-  <channel site="tvpassport.com" site_id="cbs-kjnb-dt2-jonesboro-ar-hd/20007" lang="en" xmltv_id="KJNBLD2.us@SD">CBS (KJNB-DT2) Jonesboro, AR HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kjrh-tulsa-ok-hd/6271" lang="en" xmltv_id="KJRHTV21.us@HD">NBC (KJRH) Tulsa, OK HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kjtv-lubbock-tx-hd/6147" lang="en" xmltv_id="KJTVTV341.us@HD">FOX (KJTV) Lubbock, TX HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kkco-grand-junction-co-hd/6983" lang="en" xmltv_id="KKCO111.us@HD">NBC (KKCO) Grand Junction, CO HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kkfx-santa-barbara-ca-hd/8098" lang="en" xmltv_id="KKFXCD241.us@HD">FOX (KKFX) Santa Barbara, CA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-klaf-lafayette-la-hd/9927" lang="en" xmltv_id="KLAFLD141.us@HD">NBC (KLAF) Lafayette, LA HD</channel>
   <channel site="tvpassport.com" site_id="cbs-klas-las-vegas-nv-hd/6968" lang="en" xmltv_id="KLASTV81.us@HD">CBS (KLAS) Las Vegas, NV HD</channel>
   <channel site="ontvtonight.com" site_id="us#69025384/kldo-univision-27" lang="en" xmltv_id="KLDOTV271.us@HD">KLDO Univision 27</channel>
-  <channel site="tvpassport.com" site_id="cbs-klfy-lafayette-la-hd/6967" lang="en" xmltv_id="KLFYTV101.us@HD">CBS (KLFY) Lafayette, LA HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kljb-davenport-ia-hd/4490" lang="en" xmltv_id="KLJB261.us@HD">FOX (KLJB) Davenport, IA HD</channel>
   <channel site="tvpassport.com" site_id="cbs-klst-san-angelo-tx-hd/17155" lang="en" xmltv_id="KLST81.us@HD">CBS (KLST) San Angelo, TX HD</channel>
   <channel site="tvpassport.com" site_id="abc-kmbc-kansas-city-mo-hd/8877" lang="en" xmltv_id="KMBCTV91.us@HD">ABC (KMBC) Kansas City, MO HD</channel>
   <channel site="ontvtonight.com" site_id="us#69025385/kmex-univision-34" lang="en" xmltv_id="KMEXDT341.us@HD">KMEX Univision 34</channel>
-  <channel site="tvpassport.com" site_id="nbc-kmir-palm-springs-ca-hd/4934" lang="en" xmltv_id="KMIRTV361.us@HD">NBC (KMIR) Palm Springs, CA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kmol-victoria-tx-hd/17151" lang="en" xmltv_id="KMOLLD171.us@HD">NBC (KMOL) Victoria, TX HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-kmov-st-louis-mo-hd/6619" lang="en" xmltv_id="KMOV41.us@HD">CBS (KMOV) St. Louis, MO HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kmsb-tucson-az-hd/7637" lang="en" xmltv_id="KMSB111.us@HD">FOX (KMSB) Tucson, AZ HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kmss-shreveport-la-hd/7887" lang="en" xmltv_id="KMSSTV451.us@HD">FOX (KMSS) Shreveport, LA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kmtr-eugene-or-hd/19100" lang="en" xmltv_id="KMTR161.us@HD">NBC (KMTR) Eugene, OR HD</channel>
   <channel site="freeview.co.uk" site_id="64270#32870" lang="en" xmltv_id="KMTV.uk@SD">KMTV</channel>
   <channel site="tvpassport.com" site_id="cbs-kmvt-twin-falls-id-hd/10139" lang="en" xmltv_id="KMVT111.us@HD">CBS (KMVT) Twin Falls, ID HD</channel>
   <channel site="tvpassport.com" site_id="fox-kmvt-dt3-twin-falls-id/18616" lang="en" xmltv_id="KMVT113.us@SD">FOX (KMVT3) Twin Falls, ID</channel>
-  <channel site="tvpassport.com" site_id="fox-kmvu-medford-or-hd/7966" lang="en" xmltv_id="KMVUDT261.us@HD">FOX (KMVU) Medford, OR HD</channel>
-  <channel site="tvpassport.com" site_id="metv-kmvu-dt2-medfordklamath-falls-or/10325" lang="en" xmltv_id="KMVUDT262.us@SD">MeTV (KMVU-DT2) Medford/Klamath Falls, OR</channel>
-  <channel site="tvpassport.com" site_id="nbc-knbn-rapid-city-sd-hd/6182" lang="en" xmltv_id="KNBN211.us@HD">NBC (KNBN) Rapid City, SD HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kndo-tri-cities-wa-hd/8625" lang="en" xmltv_id="KNDO231.us@HD">NBC (KNDO) Tri-Cities, WA HD</channel>
   <channel site="ontvtonight.com" site_id="us#69034764/knic-hdtv" lang="en" xmltv_id="KNICDT171.us@HD">KNIC HDTV</channel>
-  <channel site="tvpassport.com" site_id="fox-knin-boise-id-hd/6286" lang="en" xmltv_id="KNINTV91.us@HD">FOX (KNIN) Boise, ID HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69025131/knin-hdtv" lang="en" xmltv_id="KNINTV91.us@HD">KNIN HDTV</channel>
   <channel site="tvpassport.com" site_id="cbs-knoe-monroe-la-hd/6621" lang="en" xmltv_id="KNOETV81.us@HD">CBS (KNOE) Monroe, LA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-knop-north-platte-ne-hd/9566" lang="en" xmltv_id="KNOPTV21.us@HD">NBC (KNOP-TV) North Platte, NE HD</channel>
-  <channel site="tvpassport.com" site_id="fox-knop-dt2-north-platte-ne/18587" lang="en" xmltv_id="KNOPTV22.us@HD">FOX (KNOP-TV2) North Platte, NE</channel>
-  <channel site="tvpassport.com" site_id="nbc-knsd-san-diego-ca-hd/6929" lang="en" xmltv_id="KNSD481.us@HD">NBC (KNSD) San Diego, CA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kntv-san-francisco-ca-hd/6871" lang="en" xmltv_id="KNTV111.us@HD">NBC (KNTV) San Francisco, CA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-knvn-chico-ca-hd/6872" lang="en" xmltv_id="KNVN241.us@HD">NBC (KNVN) Chico, CA HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69022197/knsd-hdtv" lang="en" xmltv_id="KNSD481.us@HD">KNSD HDTV</channel>
+  <channel site="ontvtonight.com" site_id="us#69022744/kntv-hdtv" lang="en" xmltv_id="KNTV111.us@HD">KNTV HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#69033137/knvo-hdtv-univision-48" lang="en" xmltv_id="KNVO481.us@HD">KNVO HDTV Univision 48</channel>
-  <channel site="tvpassport.com" site_id="nbc-knwa-ft-smith-ar-hd/6873" lang="en" xmltv_id="KNWATV511.us@HD">NBC (KNWA) Ft. Smith, AR HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-koaa-colorado-springs-co-hd/6874" lang="en" xmltv_id="KOAATV51.us@HD">NBC (KOAA) Colorado Springs, CO HD</channel>
   <channel site="tvpassport.com" site_id="cbs-koam-pittsburg-ks-hd/8143" lang="en" xmltv_id="KOAMTV71.us@HD">CBS (KOAM) Pittsburg, KS HD</channel>
   <channel site="tvpassport.com" site_id="fox-koam-dt2-joplin-mo/18572" lang="en" xmltv_id="KOAMTV72.us@HD">FOX (KOAM-DT2) Joplin, MO</channel>
   <channel site="tvpassport.com" site_id="abc-koat-albuquerque-nm-hd/5739" lang="en" xmltv_id="KOATTV71.us@HD">ABC (KOAT) Albuquerque, NM HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kob-albuquerque-nm-hd/5108" lang="en" xmltv_id="KOBDT1.us@SD">NBC (KOB) Albuquerque, NM HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kobi-medford-or-hd/10330" lang="en" xmltv_id="KOBI51.us@HD">NBC (KOBI) Medford, OR HD</channel>
   <channel site="tvpassport.com" site_id="abc-kode-joplin-mo-hd/8139" lang="en" xmltv_id="KODETV121.us@HD">ABC (KODE) Joplin, MO HD</channel>
   <channel site="tvpassport.com" site_id="cbs-koin-portland-or-hd/3728" lang="en" xmltv_id="KOIN61.us@HD">CBS (KOIN) Portland, OR HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kokh-oklahoma-city-ok-hd/8199" lang="en" xmltv_id="KOKHTV251.us@HD">FOX (KOKH) Oklahoma City, OK HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69024968/kokh-hdtv" lang="en" xmltv_id="KOKHTV251.us@HD">KOKH HDTV</channel>
   <channel site="tvpassport.com" site_id="cbs-kold-tucson-az-hd/7638" lang="en" xmltv_id="KOLDTV131.us@HD">CBS (KOLD) Tucson, AZ HD</channel>
   <channel site="tvpassport.com" site_id="cbs-koln-lincoln-ne-hd/4740" lang="en" xmltv_id="KOLN101.us@HD">CBS (KOLN) Lincoln, NE HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kolr-springfield-mo-hd/8085" lang="en" xmltv_id="KOLR101.us@HD">CBS (KOLR) Springfield, MO HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-komu-columbia-mo-hd/6877" lang="en" xmltv_id="KOMUTV81.us@HD">NBC (KOMU) Columbia, MO HD</channel>
   <channel site="ontvtonight.com" site_id="us#69033138/koro-univision-28-hdtv" lang="en" xmltv_id="KORO281.us@HD">KORO Univision 28 HDTV</channel>
   <channel site="tvpassport.com" site_id="cbs-kosa-midland-tx-hd/8000" lang="en" xmltv_id="KOSATV71.us@HD">CBS (KOSA) Midland, TX HD</channel>
   <channel site="tvpassport.com" site_id="abc-kota-rapid-city-sd-hd/5791" lang="en" xmltv_id="KOTATV71.us@HD">ABC (KOTA) Rapid City, SD HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kotv-tulsa-ok-hd/8152" lang="en" xmltv_id="KOTVDT61.us@HD">CBS (KOTV) Tulsa, OK HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-kpax-missoula-mt-hd/6299" lang="en" xmltv_id="KPAXTV81.us@HD">CBS (KPAX) Missoula, MT HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-kpix-san-francisco-ca-hd/6321" lang="en" xmltv_id="KPIXTV51.us@HD">CBS (KPIX) San Francisco, CA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kplc-lake-charles-la-hd/6878" lang="en" xmltv_id="KPLC71.us@HD">NBC (KPLC) Lake Charles, LA HD</channel>
   <channel site="ontvtonight.com" site_id="us#69025386/kpmr-hdtv-univision-38" lang="en" xmltv_id="KPMR381.us@HD">KPMR HDTV Univision 38</channel>
-  <channel site="tvpassport.com" site_id="nbc-kpnx-phoenix-az-hd/6318" lang="en" xmltv_id="KPNX121.us@HD">NBC (KPNX) Phoenix, AZ HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kprc-houston-tx-hd/7902" lang="en" xmltv_id="KPRCTV391.us@HD">NBC (KPRC) Houston, TX HD</channel>
   <channel site="tvpassport.com" site_id="fox-kpsp-dt9-palm-springs-ca/18519" lang="en" xmltv_id="KPSPCD9.us@SD">FOX (KPSP-DT9) Palm Springs, CA</channel>
-  <channel site="tvpassport.com" site_id="fox-kptm-omaha-ne-hd/4741" lang="en" xmltv_id="KPTM421.us@HD">FOX (KPTM) Omaha, NE HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kpvi-pocatello-id-hd/7555" lang="en" xmltv_id="KPVIDT61.us@HD">NBC (KPVI) Pocatello, ID HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kqfx-columbia-mo-hd/8012" lang="en" xmltv_id="KQFXLD221.us@HD">FOX (KQFX) Columbia, MO HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-krbc-abilene-tx-hd/17135" lang="en" xmltv_id="KRBCTV91.us@HD">NBC (KRBC) Abilene, TX HD</channel>
-  <channel site="tvpassport.com" site_id="fox-krbk-osage-beach-mo-hd/10111" lang="en" xmltv_id="KRBK491.us@HD">FOX (KRBK) Osage Beach, MO HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69024839/kptm-hdtv" lang="en" xmltv_id="KPTM421.us@HD">KPTM HDTV</channel>
   <channel site="tvpassport.com" site_id="cbs-krcg-jefferson-mo-hd/6301" lang="en" xmltv_id="KRCG131.us@HD">CBS (KRCG) Jefferson, MO HD</channel>
-  <channel site="tvpassport.com" site_id="abc-krdo-colorado-springs-co-hd/7996" lang="en" xmltv_id="KRDOTV131.us@HD">ABC (KRDO) Colorado Springs, CO HD</channel>
   <channel site="tvpassport.com" site_id="cbs-krem-spokane-wa-hd/6302" lang="en" xmltv_id="KREM21.us@HD">CBS (KREM) Spokane, WA HD</channel>
   <channel site="ontvtonight.com" site_id="us#69025128/kren-univision-27" lang="en" xmltv_id="KRENTV271.us@HD">KREN Univision 27</channel>
   <channel site="tvpassport.com" site_id="abc-krgv-weslaco-tx-hd/4688" lang="en" xmltv_id="KRGVTV51.us@HD">ABC (KRGV) Weslaco, TX HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kris-corpus-christi-tx-hd/4750" lang="en" xmltv_id="KRISTV61.us@HD">NBC (KRIS) Corpus Christi, TX HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-krnv-reno-nv-hd/6230" lang="en" xmltv_id="KRNVDT41.us@HD">NBC (KRNV) Reno, NV HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-krqe-albuquerque-nm-hd/6102" lang="en" xmltv_id="KRQE131.us@HD">CBS (KRQE) Albuquerque, NM HD</channel>
-  <channel site="tvpassport.com" site_id="fox-krqe-dt2-albuqerque-nm/19480" lang="en" xmltv_id="KRQE132.us@HD">FOX (KRQE-DT2) Albuqerque, NM</channel>
   <channel site="tvpassport.com" site_id="cbs-krtv-grand-falls-mt/575" lang="en" xmltv_id="KRTV31.us@HD">CBS (KRTV) Grand Falls, MT</channel>
-  <channel site="tvpassport.com" site_id="fox-krxi-reno-nv-hd/6233" lang="en" xmltv_id="KRXITV211.us@HD">FOX (KRXI) Reno, NV HD</channel>
-  <channel site="tvpassport.com" site_id="fox-ksas-lp-dodge-city-ks/30774" lang="en" xmltv_id="KSASLP171.us@HD">FOX (KSAS-LP) Dodge City, KS</channel>
-  <channel site="tvpassport.com" site_id="fox-ksas-tv-wichita-ks-hd/6746" lang="en" xmltv_id="KSASTV361.us@SD">FOX (KSAS-TV) Wichita, KS HD</channel>
-  <channel site="osn.com" site_id="9961" lang="en" xmltv_id="KSASports1.sa@SD">KSA Sports 1 HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69025009/krxi-hdtv" lang="en" xmltv_id="KRXITV211.us@HD">KRXI HDTV</channel>
+  <channel site="ontvtonight.com" site_id="us#69022764/ksas-hdtv" lang="en" xmltv_id="KSASTV361.us@SD">KSAS HDTV</channel>
   <channel site="tvpassport.com" site_id="abc-ksat-san-antonio-tx-hd/9764" lang="en" xmltv_id="KSATTV91.us@HD">ABC (KSAT) San Antonio, TX HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-ksbw-monterey-ca-hd/13483" lang="en" xmltv_id="KSBW81.us@HD">NBC (KSBW) Monterey, CA HD</channel>
-  <channel site="tvpassport.com" site_id="abc-ksbw-dt2-monterey-ca-hd/13484" lang="en" xmltv_id="KSBW82.us@HD">ABC (KSBW-DT2) Monterey, CA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-ksby-santa-barbara-ca-hd/8097" lang="en" xmltv_id="KSBY61.us@HD">NBC (KSBY) Santa Barbara, CA HD</channel>
   <channel site="ontvtonight.com" site_id="us#69033935/kscc-hdtv" lang="en" xmltv_id="KSCC381.us@HD">KSCC HDTV</channel>
-  <channel site="tvpassport.com" site_id="nbc-ksdk-st-louis-mo-hd/6623" lang="en" xmltv_id="KSDK51.us@HD">NBC (KSDK) St. Louis, MO HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-ksee-dt1-fresno-ca-hd/6624" lang="en" xmltv_id="KSEE241.us@HD">NBC (KSEE-DT1) Fresno, CA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kshb-kansas-city-mo-hd/6625" lang="en" xmltv_id="KSHBTV411.us@HD">NBC (KSHB) Kansas City, MO HD</channel>
   <channel site="tvpassport.com" site_id="cbs-ksla-shreveport-la-hd/7883" lang="en" xmltv_id="KSLA121.us@HD">CBS (KSLA) Shreveport, LA HD</channel>
   <channel site="ontvtonight.com" site_id="us#69033139/ksms-hdtv-univision-67" lang="en" xmltv_id="KSMSTV671.us@HD">KSMS HDTV Univision 67</channel>
-  <channel site="tvpassport.com" site_id="nbc-ksnb-hastings-ne-hd/6269" lang="en" xmltv_id="KSNBTV41.us@HD">NBC (KSNB) Hastings, NE HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-ksnf-joplin-mo-hd/6626" lang="en" xmltv_id="KSNF161.us@HD">NBC (KSNF) Joplin, MO HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-ksnt-topeka-ks-hd/6627" lang="en" xmltv_id="KSNT271.us@HD">NBC (KSNT) Topeka, KS HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-ksnw-wichita-ks-hd/8134" lang="en" xmltv_id="KSNW31.us@HD">NBC (KSNW) Wichita, KS HD</channel>
   <channel site="tvpassport.com" site_id="abc-kstp-st-paul-mn-hd/4773" lang="en" xmltv_id="KSTPTV51.us@HD">ABC (KSTP) St. Paul, MN HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-ksts-dt3-san-francisco-ca/18438" lang="en" xmltv_id="KSTS113.us@HD">NBC (KSTS-DT3) San Francisco, CA</channel>
-  <channel site="tvpassport.com" site_id="fox-ksvt-twin-falls-id-hd/17282" lang="en" xmltv_id="KSVTLD1.us@SD">FOX (KSVT) Twin Falls, ID HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kswb-san-diego-ca-hd/6749" lang="en" xmltv_id="KSWBTV691.us@HD">FOX (KSWB) San Diego, CA HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69022777/kswb-hdtv" lang="en" xmltv_id="KSWBTV691.us@HD">KSWB HDTV</channel>
   <channel site="tvpassport.com" site_id="cbs-ktab-abilene-tx-hd/17136" lang="en" xmltv_id="KTABTV321.us@HD">CBS (KTAB) Abilene, TX HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-ktal-shreveport-la-hd/6628" lang="en" xmltv_id="KTALTV61.us@HD">NBC (KTAL) Shreveport, LA HD</channel>
   <channel site="tvpassport.com" site_id="abc-ktbs-shreveport-la-hd/5757" lang="en" xmltv_id="KTBSTV31.us@HD">ABC (KTBS) Shreveport, LA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kten-ada-ok-hd/8044" lang="en" xmltv_id="KTEN101.us@HD">NBC (KTEN) Ada, OK HD</channel>
-  <channel site="tvpassport.com" site_id="abc-kten-dt3-ada-ok-hd/8986" lang="en" xmltv_id="KTEN103.us@HD">ABC (KTEN-DT3) Ada, OK HD</channel>
   <channel site="ontvtonight.com" site_id="us#69025359/ktff-hdtv-unimas-61" lang="en" xmltv_id="KTFFDT611.us@HD">KTFF HDTV UniMás 61</channel>
   <channel site="ontvtonight.com" site_id="us#69033123/ktfk-hdtv-unimas-64" lang="en" xmltv_id="KTFKDT641.us@HD">KTFK HDTV UniMás 64</channel>
   <channel site="ontvtonight.com" site_id="us#69033218/ktfn-hdtv-unimas-65" lang="en" xmltv_id="KTFN651.us@HD">KTFN HDTV UniMás 65</channel>
-  <channel site="tvpassport.com" site_id="nbc-ktiv-sioux-city-ia-hd/4636" lang="en" xmltv_id="KTIV41.us@HD">NBC (KTIV) Sioux City, IA HD</channel>
   <channel site="tvhebdo.com" site_id="cw/KTLA" lang="fr" xmltv_id="KTLA51.us@HD">KTLA</channel>
   <channel site="programme-tv.net" site_id="kto-68" lang="fr" xmltv_id="KTO.fr@SD">KTO</channel>
   <channel site="tvpassport.com" site_id="abc-ktrk-houston-tx-hd/5718" lang="en" xmltv_id="KTRKTV131.us@HD">ABC (KTRK) Houston, TX HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-ktsm-el-paso-tx-hd/13534" lang="en" xmltv_id="KTSMTV91.us@HD">NBC (KTSM) El Paso, TX HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kttc-rochester-mn-hd/7870" lang="en" xmltv_id="KTTC101.us@HD">NBC (KTTC) Rochester, MN HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-ktuu-anchorage-ak-hd/9443" lang="en" xmltv_id="KTUUTV21.us@HD">NBC (KTUU) Anchorage, AK HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-ktvb-boise-id-hd/10384" lang="en" xmltv_id="KTVB71.us@HD">NBC (KTVB) Boise, ID HD</channel>
-  <channel site="tvpassport.com" site_id="mnt-ktvd-denver-co/1565" lang="en" xmltv_id="KTVD201.us@HD">MNT (KTVD) Denver, CO</channel>
-  <channel site="tvpassport.com" site_id="nbc-ktve-monroe-la-hd/7900" lang="en" xmltv_id="KTVE101.us@HD">NBC (KTVE) Monroe, LA HD</channel>
-  <channel site="tvpassport.com" site_id="fox-ktve-dt2-monroe-la/11878" lang="en" xmltv_id="KTVE102.us@HD">FOX (KTVE-DT2) Monroe, LA</channel>
-  <channel site="tvpassport.com" site_id="nbc-ktvf-fairbanks-ak/5121" lang="en" xmltv_id="KTVF111.us@HD">NBC (KTVF) Fairbanks, AK</channel>
-  <channel site="tvpassport.com" site_id="nbc-ktvh-helena-mt-hd/9199" lang="en" xmltv_id="KTVHDT121.us@HD">NBC (KTVH) Helena, MT HD</channel>
   <channel site="tvpassport.com" site_id="cbs-ktvl-medford-or-hd/7963" lang="en" xmltv_id="KTVL101.us@HD">CBS (KTVL) Medford, OR HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-ktvm-butte-mt-hd/8925" lang="en" xmltv_id="KTVMTV71.us@SD">NBC (KTVM) Butte, MT HD</channel>
   <channel site="tvpassport.com" site_id="cbs-ktvn-reno-nv-hd/6229" lang="en" xmltv_id="KTVN21.us@HD">CBS (KTVN) Reno, NV HD</channel>
   <channel site="tvpassport.com" site_id="cbs-ktvq-billings-mt-hd/7549" lang="en" xmltv_id="KTVQ21.us@HD">CBS (KTVQ) Billings, MT HD</channel>
   <channel site="ontvtonight.com" site_id="us#69025387/ktvw-hdtv-univision-33" lang="en" xmltv_id="KTVWDT351.us@HD">KTVW HDTV Univision 33</channel>
-  <channel site="tvpassport.com" site_id="nbc-ktvz-bend-or-hd/8222" lang="en" xmltv_id="KTVZ211.us@HD">NBC (KTVZ) Bend, OR HD</channel>
-  <channel site="tvpassport.com" site_id="fox-ktvz-dt3-bend-or/13159" lang="en" xmltv_id="KTVZ213.us@SD">FOX (KTVZ-DT3) Bend, OR</channel>
-  <channel site="tvpassport.com" site_id="fox-ktxl-sacramento-ca-hd/6272" lang="en" xmltv_id="KTXL401.us@HD">FOX (KTXL) Sacramento, CA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kulr-billings-mt-hd/7548" lang="en" xmltv_id="KULRTV81.us@HD">NBC (KULR) Billings, MT HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kusa-denver-co-hd/8024" lang="en" xmltv_id="KUSA91.us@HD">NBC (KUSA) Denver, CO HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-kutv-salt-lake-city-ut-hd/4460" lang="en" xmltv_id="KUTV21.us@HD">CBS (KUTV) Salt Lake City, UT HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69022796/ktxl-hdtv" lang="en" xmltv_id="KTXL401.us@HD">KTXL HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#69034830/kuve-hdtv-univision-38" lang="en" xmltv_id="KUVEDT461.us@HD">KUVE HDTV Univision 38</channel>
   <channel site="ontvtonight.com" site_id="us#69025388/kuvn-hdtv-univision-23" lang="en" xmltv_id="KUVNDT491.us@HD">KUVN HDTV Univision 23</channel>
   <channel site="ontvtonight.com" site_id="us#69025389/kuvs-hdtv-univision-19" lang="en" xmltv_id="KUVSDT191.us@HD">KUVS HDTV Univision 19</channel>
-  <channel site="tvpassport.com" site_id="cbs-kval-eugene-or-hd/19104" lang="en" xmltv_id="KVALTV131.us@HD">CBS (KVAL) Eugene, OR HD</channel>
-  <channel site="tvpassport.com" site_id="telemundo-kvea-los-angeles-ca/2611" lang="en" xmltv_id="KVEA521.us@HD">Telemundo (KVEA) Los Angeles, CA</channel>
-  <channel site="tvpassport.com" site_id="nbc-kveo-brownsville-tx-hd/4686" lang="en" xmltv_id="KVEOTV231.us@HD">NBC (KVEO) Brownsville, TX HD</channel>
   <channel site="tvpassport.com" site_id="fox-kvhp-lake-charles-la-hd/6615" lang="en" xmltv_id="KVHP291.us@HD">FOX (KVHP) Lake Charles, LA HD</channel>
   <channel site="tvpassport.com" site_id="abc-kvhp-ld-jasper-tx/29748" lang="en" xmltv_id="KVHPLD1.us@SD">ABC (KVHP-LD) Jasper, TX</channel>
   <channel site="tvpassport.com" site_id="nbc-kjac-kvhp-ld2-jasper-tx/31336" lang="en" xmltv_id="KVHPLD2.us@SD">NBC KJAC (KVHP-LD2) Jasper, TX</channel>
   <channel site="tvpassport.com" site_id="metv-kvhp-ld4-jasper-tx/31307" lang="en" xmltv_id="KVHPLD4.us@SD">MeTV (KVHP-LD4) Jasper, TX</channel>
   <channel site="tvpassport.com" site_id="abc-kvia-el-paso-tx-hd/13533" lang="en" xmltv_id="KVIATV71.us@HD">ABC (KVIA) El Paso, TX HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kvly-fargo-nd-hd/7517" lang="en" xmltv_id="KVLYTV111.us@HD">NBC (KVLY) Fargo, ND HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kvoa-tucson-az-hd/7633" lang="en" xmltv_id="KVOA41.us@HD">NBC (KVOA) Tucson, AZ HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kvrr-fargo-nd-hd/7516" lang="en" xmltv_id="KVRR151.us@HD">FOX (KVRR) Fargo, ND HD</channel>
   <channel site="ontvtonight.com" site_id="us#69034099/kvsn-hdtv-univision-48" lang="en" xmltv_id="KVSNDT481.us@HD">KVSN HDTV Univision 48</channel>
   <channel site="tvpassport.com" site_id="cbs-kwch-wichita-ks-hd/8129" lang="en" xmltv_id="KWCHDT331.us@HD">CBS (KWCH) Wichita, KS HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kwes-midland-tx-hd/6161" lang="en" xmltv_id="KWESTV91.us@HD">NBC (KWES) Midland, TX HD</channel>
   <channel site="ontvtonight.com" site_id="us#69025390/kwex-hdtv-univision-41" lang="en" xmltv_id="KWEXDT411.us@HD">KWEX HDTV Univision 41</channel>
-  <channel site="tvpassport.com" site_id="fox-kwkt-waco-tx-hd/6274" lang="en" xmltv_id="KWKTTV441.us@HD">FOX (KWKT) Waco, TX HD</channel>
-  <channel site="tvpassport.com" site_id="metv-kwnl-cd2-winslow-ar/31314" lang="en" xmltv_id="KWNLCD2.us@SD">MeTV (KWNL-CD2) Winslow, AR</channel>
-  <channel site="tvpassport.com" site_id="nbc-kwqc-quad-cities-ia-hd/4487" lang="en" xmltv_id="KWQCTV61.us@HD">NBC (KWQC) Quad Cities, IA HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kwtx-waco-tx-hd/5848" lang="en" xmltv_id="KWTXTV101.us@HD">CBS (KWTX) Waco, TX HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kwwl-waterloo-ia-hd/8225" lang="en" xmltv_id="KWWL71.us@HD">NBC (KWWL) Waterloo, IA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kxan-austin-tx-hd/7913" lang="en" xmltv_id="KXANTV361.us@HD">NBC (KXAN) Austin, TX HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kxas-fort-worth-tx-hd/5415" lang="en" xmltv_id="KXASTV51.us@HD">NBC (KXAS) Fort Worth, TX HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69022811/kxas-hdtv" lang="en" xmltv_id="KXASTV51.us@HD">KXAS HDTV</channel>
   <channel site="tvpassport.com" site_id="cbs-kxii-sherman-tx-hd/8043" lang="en" xmltv_id="KXII121.us@HD">CBS (KXII) Sherman, TX HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kxlf-butte-mt-hd/8920" lang="en" xmltv_id="KXLFTV41.us@HD">CBS (KXLF) Butte, MT HD</channel>
   <channel site="ontvtonight.com" site_id="us#69025391/kxln-hdtv-univision-45" lang="en" xmltv_id="KXLNDT451.us@HD">KXLN HDTV Univision 45</channel>
-  <channel site="tvpassport.com" site_id="cbs-kxmc-minot-nd-hd/8321" lang="en" xmltv_id="KXMCTV131.us@HD">CBS (KXMC) Minot, ND HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kxrm-colorado-springs-co-hd/7994" lang="en" xmltv_id="KXRMTV211.us@HD">FOX (KXRM) Colorado Springs, CO HD</channel>
   <channel site="tvpassport.com" site_id="abc-kxtv-sacramento-ca-hd/5724" lang="en" xmltv_id="KXTV101.us@HD">ABC (KXTV) Sacramento, CA HD</channel>
-  <channel site="tvpassport.com" site_id="fox-kxva-abilene-tx-hd/17138" lang="en" xmltv_id="KXVA151.us@HD">FOX (KXVA) Abilene, TX HD</channel>
   <channel site="tvpassport.com" site_id="abc-kxxv-waco-tx-hd/5763" lang="en" xmltv_id="KXXV251.us@HD">ABC (KXXV) Waco, TX HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-kylx-ld-laredo-tx-hd/10346" lang="en" xmltv_id="KYLXLD1.us@SD">CBS (KYLX-LD) Laredo, TX HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-kytv-springfield-mo-hd/8083" lang="en" xmltv_id="KYTV331.us@HD">NBC (KYTV) Springfield, MO HD</channel>
   <channel site="tvpassport.com" site_id="cbs-kytx-tyler-tx-hd/11007" lang="en" xmltv_id="KYTX191.us@HD">CBS (KYTX) Tyler, TX HD</channel>
   <channel site="tvpassport.com" site_id="abc-kyur-anchorage-ak-hd/9458" lang="en" xmltv_id="KYUR131.us@HD">ABC (KYUR) Anchorage, AK HD</channel>
   <channel site="tv.sfr.fr" site_id="3563" lang="fr" xmltv_id="Kanaldude.fr@SD">KANALDUDE</channel>
@@ -902,22 +775,22 @@
   <channel site="tv.sfr.fr" site_id="531" lang="fr" xmltv_id="LuxeTV.lu@SD">Luxe TV</channel>
   <channel site="tv.sfr.fr" site_id="1197" lang="fr" xmltv_id="LyonCapitaleTV.fr@SD">Lyon Capitale TV</channel>
   <channel site="tv.blue.ch" site_id="249" lang="fr" xmltv_id="M6.ch@SD">M6</channel>
-  <channel site="canalplus.com" site_id="#313" lang="fr" xmltv_id="M6.fr@HD">M6</channel>
+  <channel site="programme-tv.net" site_id="m6-12" lang="fr" xmltv_id="M6.fr@HD">M6</channel>
   <channel site="programme-tv.net" site_id="m6-music-80" lang="fr" xmltv_id="M6Music.fr@SD">M6 Music</channel>
   <channel site="sky.com" site_id="GB#3401" lang="en" xmltv_id="MATVChannel.uk@SD">APNA MA TV</channel>
   <channel site="tvhebdo.com" site_id="vox/MATV" lang="fr" xmltv_id="MAtv.ca@SD">MAMTL</channel>
   <channel site="freeview.co.uk" site_id="64257#13144" lang="en" xmltv_id="MBC.uk@HD">MBC</channel>
-  <channel site="shahid.mbc.net" site_id="816764" lang="en" xmltv_id="MBC1USA.us@SD">MBC1</channel>
-  <channel site="shahid.mbc.net" site_id="816771" lang="en" xmltv_id="MBC3USA.us@SD">MBC3</channel>
-  <channel site="shahid.mbc.net" site_id="816781" lang="en" xmltv_id="MBCDramaUSA.us@SD">MBC Drama</channel>
-  <channel site="shahid.mbc.net" site_id="816776" lang="en" xmltv_id="MBCMasrUSA.us@SD">MBC Masr</channel>
+  <channel site="shahid.mbc.net" site_id="816764" lang="fr" xmltv_id="MBC1USA.us@SD">MBC1</channel>
+  <channel site="shahid.mbc.net" site_id="816771" lang="fr" xmltv_id="MBC3USA.us@SD">MBC3</channel>
+  <channel site="shahid.mbc.net" site_id="816781" lang="fr" xmltv_id="MBCDramaUSA.us@SD">MBC Drama</channel>
+  <channel site="shahid.mbc.net" site_id="816776" lang="fr" xmltv_id="MBCMasrUSA.us@SD">MBC Masr</channel>
   <channel site="programme-tv.net" site_id="mcm-top-86" lang="fr" xmltv_id="MCMTop.fr@SD">MCM Top</channel>
   <channel site="tv.sfr.fr" site_id="2353" lang="fr" xmltv_id="MGGTV.fr@SD">MGG TV</channel>
   <channel site="tvpassport.com" site_id="mgm-hd-usa/6107" lang="en" xmltv_id="MGMHD.us@SD">MGM HD (USA)</channel>
   <channel site="tvguide.com" site_id="9200006851" lang="en" xmltv_id="MGMPlusDriveIn.us@SD">MGM+ Drive-In</channel>
   <channel site="tvguide.com" site_id="9233013634" lang="en" xmltv_id="MGMPlusHits.us@East">MGM+ Hits HD</channel>
   <channel site="tvguide.com" site_id="9200020594" lang="en" xmltv_id="MGMPlusMarquee.us@SD">MGM+ Marquee HD</channel>
-  <channel site="i.mjh.nz" site_id="PlutoTV/us#5e66968a70f34c0007d050be" lang="en" xmltv_id="MLB.us@SD">MLB</channel>
+  <channel site="pluto.tv" site_id="5e66968a70f34c0007d050be" lang="en" xmltv_id="MLB.us@SD">MLB</channel>
   <channel site="tvhebdo.com" site_id="mlbn/MLBN" lang="fr" xmltv_id="MLBNetwork.us@SD">MLB Network SD</channel>
   <channel site="tvguide.com" site_id="9233001847" lang="en" xmltv_id="MNT.us@East">MyNetworkTV National</channel>
   <channel site="tvpassport.com" site_id="msg-madison-square-gardens-hd/4695" lang="en" xmltv_id="MSG.us@SD">MSG (Madison Square Gardens) HD</channel>
@@ -932,7 +805,6 @@
   <channel site="tvpassport.com" site_id="mtv-2--east/1515" lang="en" xmltv_id="MTV2.us@East">MTV 2 - East</channel>
   <channel site="tvpassport.com" site_id="mtv-classic--east/2093" lang="en" xmltv_id="MTVClassic.us@East">MTV Classic - East</channel>
   <channel site="melita.com" site_id="e9aa65aa-50b3-4045-abb7-edd2c876d593" lang="en" xmltv_id="MTVGlobal.uk@SD">MTV</channel>
-  <channel site="gatotv.com" site_id="mtv_sur" lang="es" xmltv_id="MTVLatinAmerica.us@Panregional">Canal MTV (Sur)</channel>
   <channel site="tvpassport.com" site_id="mtv-live-hd/6081" lang="en" xmltv_id="MTVLive.us@SD">MTV Live HD</channel>
   <channel site="tvpassport.com" site_id="mtv-u/2701" lang="en" xmltv_id="MTVU.us@SD">MTV U</channel>
   <channel site="sky.com" site_id="GB#1003" lang="en" xmltv_id="MUTV.uk@SD">MUTV HD</channel>
@@ -953,9 +825,9 @@
   <channel site="tv.sfr.fr" site_id="2321" lang="fr" xmltv_id="MelodydAfrique.fr@SD">Melody d&apos;Afrique</channel>
   <channel site="tv.sfr.fr" site_id="1452" lang="fr" xmltv_id="MensUPTV.fr@SD">Men&apos;s Up TV</channel>
   <channel site="tvhebdo.com" site_id="met/METEO" lang="fr" xmltv_id="MeteoMedia.ca@SD">METEO</channel>
-  <channel site="canalplus.com" site_id="#560" lang="fr" xmltv_id="Mezzo.fr@SD">MEZZO</channel>
+  <channel site="programme-tv.net" site_id="mezzo-88" lang="fr" xmltv_id="Mezzo.fr@SD">Mezzo</channel>
   <channel site="canalplus.com" site_id="#268" lang="fr" xmltv_id="MezzoLive.fr@SD">MEZZO LIVE</channel>
-  <channel site="ziggogo.tv" site_id="NL_000229_000000" lang="en" xmltv_id="MoonbugKids.uk@SD">Moonbug</channel>
+  <channel site="visionplus.id" site_id="00000000000000000057" lang="en" xmltv_id="MoonbugKids.uk@SD">Moonbug</channel>
   <channel site="sky.com" site_id="GB#3360" lang="en" xmltv_id="More4.ie@SD">More4</channel>
   <channel site="sky.com" site_id="GB#4043" lang="en" xmltv_id="More4.uk@HD">More4 HD</channel>
   <channel site="tv.sfr.fr" site_id="1700" lang="fr" xmltv_id="MosaikCristal.fr@SD">Mosaik Cristal</channel>
@@ -983,9 +855,9 @@
   <channel site="tvhebdo.com" site_id="nba/NBATV" lang="fr" xmltv_id="NBATV.us@SD">NBA TV</channel>
   <channel site="tvpassport.com" site_id="nba-tv-canada-tv-hd/3615" lang="en" xmltv_id="NBATVCanada.ca@SD">NBA TV Canada TV HD</channel>
   <channel site="tvpassport.com" site_id="nbc--network-eastern/1227" lang="en" xmltv_id="NBC.us@East">NBC - Network Eastern</channel>
-  <channel site="plex.tv" site_id="5fc70600598c41002da3dd43" lang="en" xmltv_id="NBCSportsNOW.us@SD">NBC Sports NOW</channel>
+  <channel site="xumo.tv" site_id="50#99951253" lang="en" xmltv_id="NBCSportsNOW.us@SD">NBC Sports NOW</channel>
   <channel site="tvpassport.com" site_id="nbc-universo--eastern-feed/1797" lang="en" xmltv_id="NBCUniverso.us@East">NBC Universo - Eastern feed</channel>
-  <channel site="plex.tv" site_id="61e805952502a7a6fa84d70f" lang="en" xmltv_id="NFLChannel.us@SD">NFL Channel</channel>
+  <channel site="pluto.tv" site_id="5ced7d5df64be98e07ed47b6" lang="en" xmltv_id="NFLChannel.us@SD">NFL Channel</channel>
   <channel site="tvhebdo.com" site_id="nfln/NFL" lang="fr" xmltv_id="NFLNetwork.us@SD">NFL Network</channel>
   <channel site="ontvtonight.com" site_id="ca#69034386/nfl-redzone-hdtv" lang="en" xmltv_id="NFLRedZone.us@SD">NFL RedZone HDTV</channel>
   <channel site="tvpassport.com" site_id="nfl-sunday-ticket-1/2747" lang="en" xmltv_id="NFLSundayTicket1.us@SD">NFL Sunday Ticket 1</channel>
@@ -1035,14 +907,14 @@
   <channel site="sky.com" site_id="GB#3356" lang="en" xmltv_id="NickJr.ie@SD">Nick Jr.</channel>
   <channel site="sky.com" site_id="GB#4039" lang="en" xmltv_id="NickJr.uk@HD">Nick Jr. HD</channel>
   <channel site="tvpassport.com" site_id="nick-jr--east/1969" lang="en" xmltv_id="NickJr.us@East">Nick Jr. - East</channel>
-  <channel site="mi.tv" site_id="ar#nick-jr" lang="es" xmltv_id="NickJrLatinAmerica.us@South">Nick Jr.</channel>
+  <channel site="reportv.com.ar" site_id="1226" lang="es" xmltv_id="NickJrLatinAmerica.us@Panregional">NICK JR</channel>
   <channel site="sky.com" site_id="GB#5192" lang="en" xmltv_id="NickJrToo.ie@SD">NickJrPeppa</channel>
   <channel site="sky.com" site_id="GB#4340" lang="en" xmltv_id="NickJrToo.uk@SD">NickJrPeppa</channel>
   <channel site="programme-tv.net" site_id="nickelodeon-99" lang="fr" xmltv_id="Nickelodeon.fr@SD">Nickelodéon</channel>
   <channel site="sky.com" site_id="GB#2517" lang="en" xmltv_id="Nickelodeon.ie@SD">Nickelodeon</channel>
   <channel site="sky.com" site_id="GB#4069" lang="en" xmltv_id="Nickelodeon.uk@HD">NickelodeonHD</channel>
   <channel site="tvpassport.com" site_id="nickelodeon-usa--east-feed-hd/6342" lang="en" xmltv_id="Nickelodeon.us@East">Nickelodeon USA - East Feed HD</channel>
-  <channel site="canalplus.com" site_id="#593" lang="fr" xmltv_id="NickelodeonJunior.fr@SD">NICKELODEON JUNIOR</channel>
+  <channel site="programme-tv.net" site_id="nickelodeon-junior-199" lang="fr" xmltv_id="NickelodeonJunior.fr@SD">Nickelodeon Junior</channel>
   <channel site="directv.com.uy" site_id="308#NICK" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/308.png" xmltv_id="NickelodeonLatinAmerica.us@Panregional">Nickelodeon</channel>
   <channel site="programme-tv.net" site_id="nickelodeon-teen-384" lang="fr" xmltv_id="NickelodeonTeen.fr@SD">Nickelodéon Teen</channel>
   <channel site="tv.blue.ch" site_id="1767" lang="fr" xmltv_id="Nicktoons.fr@SD">Nicktoons F</channel>
@@ -1054,6 +926,7 @@
   <channel site="tv.sfr.fr" site_id="2343" lang="fr" xmltv_id="NollywoodTVEpic.fr@SD">Nollywood TV Epic</channel>
   <channel site="sky.com" site_id="GB#3715" lang="en" xmltv_id="NoorTV.uk@SD">Noor TV</channel>
   <channel site="tvhebdo.com" site_id="v/NVSMT" lang="fr" xmltv_id="Noovo.ca@SD">NVSMT</channel>
+  <channel site="tv-programme.telecablesat.fr" site_id="1833" lang="fr" xmltv_id="Notele.be@SD">NoTélé</channel>
   <channel site="programme-tv.net" site_id="novelas-tv-400" lang="fr" xmltv_id="NovelasTV.fr@SD">Novelas TV</channel>
   <channel site="sky.com" site_id="GB#3403" lang="en" xmltv_id="Now70s.uk@SD">NOW 70s</channel>
   <channel site="sky.com" site_id="GB#4541" lang="en" xmltv_id="Now80s.uk@SD">NOW 80s</channel>
@@ -1077,6 +950,7 @@
   <channel site="sky.com" site_id="GB#1041" lang="en" xmltv_id="PanjabTV.uk@SD">Panjab TV</channel>
   <channel site="tvguide.com" site_id="9233013810" lang="en" xmltv_id="ParamountNetwork.us@East">Paramount Network</channel>
   <channel site="programme-tv.net" site_id="paris-premiere-15" lang="fr" xmltv_id="ParisPremiere.fr@SD">Paris Première</channel>
+  <channel site="gatotv.com" site_id="pasiones_estados_unidos" lang="es" xmltv_id="Pasiones.us@SD">Canal Pasiones (Estados Unidos)</channel>
   <channel site="ziggogo.tv" site_id="NL_000171_019313" lang="en" xmltv_id="PenthouseGold.us@SD">Penthouse Gold</channel>
   <channel site="tv.nu" site_id="penthouse-hd-2" lang="en" xmltv_id="PenthouseHD2.us@SD">Penthouse HD 2</channel>
   <channel site="telenet.tv" site_id="penthousehd" lang="en" xmltv_id="PenthousePassion.us@SD">Penthouse Passion</channel>
@@ -1096,9 +970,9 @@
   <channel site="pluto.tv" site_id="62cd74e38f6f0d000798cd93" lang="en" xmltv_id="PlutoTVSport.se@SE">Pluto TV Sport</channel>
   <channel site="programme-tv.net" site_id="polarplus-401" lang="fr" xmltv_id="PolarPlus.fr@SD">Polar+</channel>
   <channel site="sky.com" site_id="GB#3421" lang="en" xmltv_id="PoliticsPunjab.uk@SD">PoliticsPunjab</channel>
-  <channel site="zee5.com" site_id="0-9-9z5910525" lang="en" xmltv_id="Pop.uk@SD">POP</channel>
+  <channel site="freeview.co.uk" site_id="64257#16272" lang="en" xmltv_id="Pop.uk@SD">POP</channel>
   <channel site="tvpassport.com" site_id="pop--east/10165" lang="en" xmltv_id="Pop.us@East">POP - East</channel>
-  <channel site="freeview.co.uk" site_id="64257#27424" lang="en" xmltv_id="PopUp.uk@SD">POP UP</channel>
+  <channel site="zee5.com" site_id="0-9-9z5910527" lang="en" xmltv_id="PopUp.uk@SD">POP UP</channel>
   <channel site="tvpassport.com" site_id="positiv/4456" lang="en" xmltv_id="PositivTV.us@SD">PosiTiV</channel>
   <channel site="sky.com" site_id="GB#1192" lang="en" xmltv_id="PremierSports1.ie@HD">Premier 1 HD</channel>
   <channel site="singtel.com" site_id="5118" lang="en" xmltv_id="PremierSports1Asia.ie@SD">Premier Sports</channel>
@@ -1120,7 +994,7 @@
   <channel site="tvhebdo.com" site_id="rds2/RDS2" lang="fr" xmltv_id="RDS2.ca@SD">RDS2</channel>
   <channel site="tvhebdo.com" site_id="ris/RDSI" lang="fr" xmltv_id="RDSInfo.ca@SD">RDS Info</channel>
   <channel site="tvhebdo.com" site_id="rev/REV" lang="fr" xmltv_id="REVTVCanada.ca@SD">REV</channel>
-  <channel site="canalplus.com" site_id="#557" lang="fr" xmltv_id="RFMTV.fr@SD">RFM TV</channel>
+  <channel site="programme-tv.net" site_id="rfm-tv-85" lang="fr" xmltv_id="RFMTV.fr@SD">RFM TV</channel>
   <channel site="programme-tv.net" site_id="rmc-decouverte-205" lang="fr" xmltv_id="RMCDecouverte.fr@SD">RMC Découverte</channel>
   <channel site="tv.blue.ch" site_id="93" lang="fr" xmltv_id="RMCLife.fr@SD">RMC Life</channel>
   <channel site="programme-tv.net" site_id="rmc-sport-1-452" lang="fr" xmltv_id="RMCSport1.fr@SD">RMC Sport 1</channel>
@@ -1157,6 +1031,7 @@
   <channel site="riahstudio.github.io" site_id="RiahTV.us" lang="en" xmltv_id="RiahTV.us@HD">Riah TV</channel>
   <channel site="nowplayer.now.com" site_id="679" lang="en" xmltv_id="RugbyPassTV.uk@SD">Premier Sports</channel>
   <channel site="sky.com" site_id="GB#2296" lang="en" xmltv_id="S4C.uk@HD">S4C HD</channel>
+  <channel site="programtv.onet.pl" site_id="sbn-630" lang="en" xmltv_id="SBNTVInternational.us@SD">SBN</channel>
   <channel site="tvpassport.com" site_id="sec-network-hd/13712" lang="en" xmltv_id="SECNetwork.us@SD">SEC Network HD</channel>
   <channel site="startimestv.com" site_id="445" lang="en" xmltv_id="STSportsArena.cn@SD">ST SPORTS ARENA</channel>
   <channel site="startimestv.com" site_id="266" lang="en" xmltv_id="STSportsFocus.cn@SD">ST SPORTS FOCUS</channel>
@@ -1216,7 +1091,7 @@
   <channel site="sky.com" site_id="GB#1165" lang="en" xmltv_id="SkyNature.uk@HD">Sky Nature HD</channel>
   <channel site="sky.com" site_id="GB#4054" lang="en" xmltv_id="SkyNews.ie@HD">Sky News HD</channel>
   <channel site="tv.sfr.fr" site_id="368" lang="fr" xmltv_id="SkyNews.uk@SD">Sky News</channel>
-  <channel site="horizon.tv" site_id="10197" lang="en" xmltv_id="SkyNewsInternational.uk@SD">Sky News</channel>
+  <channel site="singtel.com" site_id="5151" lang="en" xmltv_id="SkyNewsInternational.uk@SD">Sky News HD</channel>
   <channel site="sky.com" site_id="GB#1400" lang="en" xmltv_id="SkyOne.uk@SD">Sky One HD</channel>
   <channel site="sky.com" site_id="GB#4074" lang="en" xmltv_id="SkySciFi.uk@HD">Sky Sci-Fi HD</channel>
   <channel site="tv.blue.ch" site_id="1285" lang="en" xmltv_id="SkySport.de@UHD">Sky Sport</channel>
@@ -1263,11 +1138,11 @@
   <channel site="tvguide.com" site_id="9233002112" lang="en" xmltv_id="SmithsonianChannel.us@East">Smithsonian</channel>
   <channel site="visionplus.id" site_id="00000000000000000115" lang="en" xmltv_id="SoccerChannel.id@SD">Soccer Channel</channel>
   <channel site="tv.sfr.fr" site_id="1538" lang="fr" xmltv_id="SonyMax.uk@SD">Sony Max</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_1_HD" lang="en" xmltv_id="SonySportsTen1.in@HD">SONY SPORTS TEN 1 HD</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_2_HD" lang="en" xmltv_id="SonySportsTen2.in@HD">SONY SPORTS TEN 2 HD</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_3_HD" lang="en" xmltv_id="SonySportsTen3Hindi.in@HD">SONY SPORTS TEN 3 HINDI HD</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_4" lang="en" xmltv_id="SonySportsTen4.in@Tamil">SONY SPORTS TEN 4 TAMIL</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_5_HD" lang="en" xmltv_id="SonySportsTen5.in@HD">SONY SPORTS TEN 5 HD</channel>
+  <channel site="dishtv.in" site_id="159126" lang="en" xmltv_id="SonySportsTen1.in@HD">Sony Sports Ten 1 HD</channel>
+  <channel site="dishtv.in" site_id="159127" lang="en" xmltv_id="SonySportsTen2.in@HD">Sony Sports Ten 2 HD</channel>
+  <channel site="dishtv.in" site_id="159128" lang="en" xmltv_id="SonySportsTen3Hindi.in@HD">Sony Sports Ten 3 Hindi HD</channel>
+  <channel site="dishtv.in" site_id="143805" lang="en" xmltv_id="SonySportsTen4.in@Tamil">Sony Sports Ten 4 Tamil</channel>
+  <channel site="tataplay.com" site_id="35" lang="en" xmltv_id="SonySportsTen5.in@HD">SONY SPORTS TEN 5 HD</channel>
   <channel site="tv.sfr.fr" site_id="2837" lang="fr" xmltv_id="SportenFrance.fr@SD">Sport en France</channel>
   <channel site="plex.tv" site_id="6490e78518a55242eea95999" lang="en" xmltv_id="SportsGrid.us@SD">SportsGrid</channel>
   <channel site="tvhebdo.com" site_id="spmn/SPMN" lang="fr" xmltv_id="SportsmanChannelCanada.ca@SD">Sportsman Canada</channel>
@@ -1278,21 +1153,22 @@
   <channel site="visionplus.id" site_id="00000000000000000112" lang="en" xmltv_id="Sportstars.id@SD">Sportstars</channel>
   <channel site="visionplus.id" site_id="00000000000000000113" lang="en" xmltv_id="Sportstars2.id@SD">Sportstars 2</channel>
   <channel site="visionplus.id" site_id="00000000000000000114" lang="en" xmltv_id="Sportstars3.id@SD">Sportstars 3</channel>
-  <channel site="mi.tv" site_id="ar#fox" lang="es" xmltv_id="StarChannelLatinAmerica.us@South">Star Channel</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_HD" lang="en" xmltv_id="StarSports1.in@HD">Star Sports 1 HD</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_HD_HINDI" lang="en" xmltv_id="StarSports1Hindi.in@HD">Star Sports Hindi 1 HD</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_KANNADA" lang="en" xmltv_id="StarSports1Kannada.in@SD">Star Sports 1 Kannada</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_TAMIL_HD" lang="en" xmltv_id="StarSports1Tamil.in@HD">Star Sports 1 Tamil HD</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_TELUGU_HD" lang="en" xmltv_id="StarSports1Telugu.in@HD">Star Sports 1 Telugu HD</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_2_HD" lang="en" xmltv_id="StarSports2.in@HD">Star Sports 2 HD</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SPORTS18_SYMHYP_1_HD" lang="en" xmltv_id="StarSports2Hindi.in@HD">Star Sports 2 Hindi HD</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_FIRST" lang="en" xmltv_id="StarSports2Kannada.in@SD">Star Sports 2 Kannada</channel>
+  <channel site="mncvision.id" site_id="88" lang="en" xmltv_id="Sportstars4.id@SD">Sportstars 4</channel>
+  <channel site="directv.com.uy" site_id="204#STAR" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/204.png" xmltv_id="StarChannelLatinAmerica.us@South">STAR Channel</channel>
+  <channel site="dishtv.in" site_id="143837" lang="en" xmltv_id="StarSports1.in@HD">Star Sports 1 HD</channel>
+  <channel site="dishtv.in" site_id="143838" lang="en" xmltv_id="StarSports1Hindi.in@HD">Star Sports 1 HD Hindi</channel>
+  <channel site="dishtv.in" site_id="143840" lang="en" xmltv_id="StarSports1Kannada.in@SD">Star Sports 1 Kannada</channel>
+  <channel site="dishtv.in" site_id="158299" lang="en" xmltv_id="StarSports1Tamil.in@HD">Star Sports 1 Tamil HD</channel>
+  <channel site="dishtv.in" site_id="158300" lang="en" xmltv_id="StarSports1Telugu.in@HD">Star Sports 1 Telugu HD</channel>
+  <channel site="dishtv.in" site_id="143845" lang="en" xmltv_id="StarSports2.in@HD">Star Sports 2 HD</channel>
+  <channel site="dishtv.in" site_id="143808" lang="en" xmltv_id="StarSports2Hindi.in@HD">Star Sports 2 Hindi HD</channel>
+  <channel site="dishtv.in" site_id="143847" lang="en" xmltv_id="StarSports2Kannada.in@SD">Star Sports 2 Kannada</channel>
   <channel site="dishtv.in" site_id="179407" lang="en" xmltv_id="StarSports2Tamil.in@HD">Star Sports 2 Tamil HD</channel>
   <channel site="dishtv.in" site_id="179406" lang="en" xmltv_id="StarSports2Telugu.in@HD">Star Sports 2 Telugu HD</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_3" lang="en" xmltv_id="StarSports3.in@SD">Star Sports 3</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL" lang="en" xmltv_id="StarSportsKhel.in@SD">STAR SPORTS KHEL</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_SELECT_1_HD" lang="en" xmltv_id="StarSportsSelect1.in@HD">Star Sports Select 1 HD</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_SELECT_2_HD" lang="en" xmltv_id="StarSportsSelect2.in@HD">Star Sports Select 2 HD</channel>
+  <channel site="dishtv.in" site_id="143846" lang="en" xmltv_id="StarSports3.in@SD">Star Sports 3</channel>
+  <channel site="dishtv.in" site_id="143809" lang="en" xmltv_id="StarSportsKhel.in@SD">Star Sports Khel</channel>
+  <channel site="dishtv.in" site_id="143849" lang="en" xmltv_id="StarSportsSelect1.in@HD">Star Sports Select 1 HD</channel>
+  <channel site="dishtv.in" site_id="143851" lang="en" xmltv_id="StarSportsSelect2.in@HD">Star Sports Select 2 HD</channel>
   <channel site="tvpassport.com" site_id="starz--eastern/583" lang="en" xmltv_id="Starz.us@East">Starz - Eastern</channel>
   <channel site="tvhebdo.com" site_id="stz/STZ" lang="fr" xmltv_id="Starz1.ca@East">STARZ1</channel>
   <channel site="tvguide.com" site_id="9233008357" lang="en" xmltv_id="StarzCinema.us@East">STARZ Cinema</channel>
@@ -1330,7 +1206,7 @@
   <channel site="dstv.com" site_id="zaf#215" lang="en" xmltv_id="SuperSportMotorsport.za@SD">MOTORSPORT</channel>
   <channel site="dstv.com" site_id="zaf#202" lang="en" xmltv_id="SuperSportPSL.za@SD">PSL</channel>
   <channel site="dstv.com" site_id="zaf#211" lang="en" xmltv_id="SuperSportRugby.za@SD">RUGBY</channel>
-  <channel site="plex.tv" site_id="61f04d2bb01a6e8df3f72902" lang="en" xmltv_id="SwerveSports.us@SD">Swerve Combat</channel>
+  <channel site="pluto.tv" site_id="683df56f5195c2a60a3f5559" lang="en" xmltv_id="SwerveSports.us@SD">Swerve Sports</channel>
   <channel site="programme-tv.net" site_id="syfy-110" lang="fr" xmltv_id="Syfy.fr@SD">Syfy</channel>
   <channel site="tvpassport.com" site_id="syfy--eastern-feed/596" lang="en" xmltv_id="Syfy.us@East">Syfy - Eastern Feed</channel>
   <channel site="tv.sfr.fr" site_id="4139" lang="fr" xmltv_id="T18.fr@HD">T18</channel>
@@ -1358,7 +1234,7 @@
   <channel site="programme-tv.net" site_id="tmc-21" lang="fr" xmltv_id="TMC.fr@SD">TMC</channel>
   <channel site="tvpassport.com" site_id="tnt--eastern-feed/347" lang="en" xmltv_id="TNT.us@East">TNT - Eastern Feed</channel>
   <channel site="gatotv.com" site_id="tnt_mexico" lang="es" xmltv_id="TNTLatinAmerica.us@Mexico">Canal TNT (México)</channel>
-  <channel site="mi.tv" site_id="gt#tnt" lang="es" xmltv_id="TNTSeriesLatinAmerica.us@Panregional">TNT</channel>
+  <channel site="siba.com.co" site_id="524" lang="es" xmltv_id="TNTSeriesLatinAmerica.us@Panregional">TNT SERIES</channel>
   <channel site="sky.com" site_id="GB#1120" lang="en" xmltv_id="TNTSports1.uk@HD">TNTSports1 HD</channel>
   <channel site="sky.com" site_id="GB#5386" lang="en" xmltv_id="TNTSports10.uk@SD">TNT Sports 10</channel>
   <channel site="sky.com" site_id="GB#3627" lang="en" xmltv_id="TNTSports2.uk@HD">TNTSports2 HD</channel>
@@ -1392,7 +1268,7 @@
   <channel site="gatotv.com" site_id="tudn_estados_unidos" lang="es" xmltv_id="TUDN.us@SD">Canal TUDN (Estados Unidos)</channel>
   <channel site="tv.sfr.fr" site_id="2373" lang="fr" xmltv_id="TV2COM.fr@SD">TV2COM</channel>
   <channel site="startimestv.com" site_id="381" lang="fr" xmltv_id="TV5MondeAfrica.fr@SD">TV5 MONDE</channel>
-  <channel site="starhubtvplus.com" site_id="0c28c445-abad-467d-9559-211174718745" lang="en" xmltv_id="TV5MondeAsia.fr@SD">TV5MONDE HD</channel>
+  <channel site="nowplayer.now.com" site_id="714" lang="en" xmltv_id="TV5MondeAsia.fr@SD">TV5MONDE ASIE</channel>
   <channel site="tv.blue.ch" site_id="635" lang="fr" xmltv_id="TV5MondeEurope.fr@SD">TV5 MONDE EUROPE</channel>
   <channel site="programme-tv.net" site_id="tv5monde-128" lang="fr" xmltv_id="TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD">TV5MONDE</channel>
   <channel site="nowplayer.now.com" site_id="713" lang="en" xmltv_id="TV5MondeStyle.fr@SD">TV5MONDE Style</channel>
@@ -1439,9 +1315,8 @@
   <channel site="tvhebdo.com" site_id="nino/NINOS" lang="fr" xmltv_id="TeleNinos.ca@SD">TLN Ninos</channel>
   <channel site="tvpassport.com" site_id="telemundo--eastern-feed/1521" lang="en" xmltv_id="Telemundo.us@East">Telemundo - Eastern Feed</channel>
   <channel site="tv.sfr.fr" site_id="491" lang="fr" xmltv_id="Telenantes.fr@SD">Télé Nantes</channel>
-  <channel site="tv-programme.telecablesat.fr" site_id="383" lang="fr" xmltv_id="Telesambre.be@SD">Télé Sambre</channel>
   <channel site="tvhebdo.com" site_id="ttf/TOONF" lang="fr" xmltv_id="TeletoonFrench.ca@SD">TOONF</channel>
-  <channel site="mon-programme-tv.be" site_id="90/programme-television-teletoon-" lang="fr" xmltv_id="TeletoonPlus.fr@SD">TELETOON +</channel>
+  <channel site="programme-tv.net" site_id="teletoonplus-131" lang="fr" xmltv_id="TeletoonPlus.fr@SD">TéléToon+</channel>
   <channel site="tvpassport.com" site_id="the-tennis-channel-hd/7051" lang="en" xmltv_id="TennisChannel.us@SD">The Tennis Channel HD</channel>
   <channel site="programme-tv.net" site_id="teva-23" lang="fr" xmltv_id="Teva.fr@SD">Téva</channel>
   <channel site="freeview.co.uk" site_id="64377#30657" lang="en" xmltv_id="Thats20thCentury.uk@MCRFreeview">That&apos;s 20th Century MCR</channel>
@@ -1451,7 +1326,7 @@
   <channel site="freeview.co.uk" site_id="64257#27936" lang="en" xmltv_id="ThatsTV.uk@SD">That&apos;s TV (UK)</channel>
   <channel site="freeview.co.uk" site_id="64257#23152" lang="en" xmltv_id="ThatsTV2.uk@SD">That&apos;s TV 2</channel>
   <channel site="tvguide.com" site_id="9233011398" lang="en" xmltv_id="TheCW.us@SD">CW Network National</channel>
-  <channel site="singtel.com" site_id="5693" lang="en" xmltv_id="TheFilipinoChannelAsia.us@SD">The Filipino Channel</channel>
+  <channel site="nowplayer.now.com" site_id="725" lang="en" xmltv_id="TheFilipinoChannelAsia.us@SD">TFC</channel>
   <channel site="tvguide.com" site_id="9233015305" lang="en" xmltv_id="TheMovieChannel.us@East">The Movie</channel>
   <channel site="tvguide.com" site_id="9233011536" lang="en" xmltv_id="TheMovieChannelXtra.us@East">The Movie Xtra</channel>
   <channel site="tvpassport.com" site_id="the-nest/14118" lang="en" xmltv_id="TheNest.us@SD">The Nest</channel>
@@ -1459,7 +1334,7 @@
   <channel site="tvpassport.com" site_id="the-weather-channel-hd/5599" lang="en" xmltv_id="TheWeatherChannel.us@SD">The Weather Channel HD</channel>
   <channel site="tvhebdo.com" site_id="wthr/WTHR" lang="fr" xmltv_id="TheWeatherNetwork.ca@SD">WTHR</channel>
   <channel site="programme-tv.net" site_id="tiji-115" lang="fr" xmltv_id="TiJi.fr@SD">TIJI</channel>
-  <channel site="zee5.com" site_id="0-9-9z5910526" lang="en" xmltv_id="TinyPop.uk@SD">Tiny Pop</channel>
+  <channel site="freeview.co.uk" site_id="64257#16280" lang="en" xmltv_id="TinyPop.uk@SD">Tiny Pop</channel>
   <channel site="programme-tv.net" site_id="tipik-143" lang="fr" xmltv_id="Tipik.be@SD">Tipik</channel>
   <channel site="sky.com" site_id="GB#1872" lang="en" xmltv_id="TogetherTV.uk@SD">Together</channel>
   <channel site="tv.blue.ch" site_id="1330" lang="fr" xmltv_id="Toonami.fr@SD">WarnerTV Next</channel>
@@ -1473,9 +1348,9 @@
   <channel site="tv.sfr.fr" site_id="2744" lang="fr" xmltv_id="TraceLatina.fr@SD">Trace Latina</channel>
   <channel site="programme-tv.net" site_id="trace-sport-stars-197" lang="fr" xmltv_id="TraceSportStars.fr@HD">TRACE Sport Stars</channel>
   <channel site="tv.sfr.fr" site_id="1948" lang="fr" xmltv_id="TraceToca.fr@SD">Trace Toca</channel>
-  <channel site="programme-tv.net" site_id="trace-urban-127" lang="fr" xmltv_id="TraceUrban.fr@SD">Trace Urban</channel>
+  <channel site="canalplus.com" site_id="#585" lang="fr" xmltv_id="TraceUrban.fr@SD">TRACE URBAN</channel>
   <channel site="tvguide.com" site_id="9233000035" lang="en" xmltv_id="TravelChannel.us@East">Travel</channel>
-  <channel site="melita.com" site_id="20a97618-b583-4c7c-8e16-df68d0a6384e" lang="en" xmltv_id="TravelChannelEMEA.uk@SD">Travel HD</channel>
+  <channel site="teliatv.ee" site_id="en#1222" lang="en" xmltv_id="TravelChannelEMEA.uk@SD">Travel Channel</channel>
   <channel site="tvhebdo.com" site_id="tree/TREE" lang="fr" xmltv_id="TreehouseTV.ca@SD">TREE</channel>
   <channel site="programme-tv.net" site_id="trek-269" lang="fr" xmltv_id="Trek.fr@SD">Trek</channel>
   <channel site="sky.com" site_id="GB#1142" lang="en" xmltv_id="TrueCrime.uk@SD">TRUE CRIME</channel>
@@ -1492,8 +1367,8 @@
   <channel site="sky.com" site_id="GB#2305" lang="en" xmltv_id="UYesterday.uk@SD">U&amp;Yesterday</channel>
   <channel site="ontvtonight.com" site_id="us#371340530/unimas-east" lang="en" xmltv_id="UniMas.us@East">UniMás (East)</channel>
   <channel site="tvhebdo.com" site_id="unis/UNIS" lang="fr" xmltv_id="Unis.ca@SD">UNIS</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_CAFE_HD" lang="en" xmltv_id="Unite8Sports1.in@HD">Unite8 Sports 1 HD</channel>
-  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SYMANDFLIX_HD" lang="en" xmltv_id="Unite8Sports2.in@HD">Unite8 Sports 2 HD</channel>
+  <channel site="dishtv.in" site_id="144441" lang="en" xmltv_id="Unite8Sports1.in@HD">Unite8 Sports 1 HD</channel>
+  <channel site="dishtv.in" site_id="142636" lang="en" xmltv_id="Unite8Sports2.in@HD">Unite8 Sports 2 HD</channel>
   <channel site="gatotv.com" site_id="universal_premiere" lang="es" xmltv_id="UniversalPremiere.us@East">Canal Universal Premiere</channel>
   <channel site="tvpassport.com" site_id="univision--eastern-feed-hd/8136" lang="en" xmltv_id="Univision.us@East">Univision - Eastern Feed HD</channel>
   <channel site="gatotv.com" site_id="univision_tlnovelas" lang="es" xmltv_id="UnivisionTlnovelas.us@SD">Canal Univision TLNovelas</channel>
@@ -1511,7 +1386,9 @@
   <channel site="mon-programme-tv.be" site_id="541/programme-television-vtm3" lang="fr" xmltv_id="VTM3.be@SD">VTM3</channel>
   <channel site="mon-programme-tv.be" site_id="688/programme-television-vtm4" lang="fr" xmltv_id="VTM4.be@SD">VTM4</channel>
   <channel site="mon-programme-tv.be" site_id="1170/programme-television-vtm-kids" lang="fr" xmltv_id="VTMKids.be@SD">VTM KIDS</channel>
+  <channel site="tv-programme.telecablesat.fr" site_id="391" lang="fr" xmltv_id="Vedia.be@SD">VEDIA</channel>
   <channel site="tv.sfr.fr" site_id="1738" lang="fr" xmltv_id="Via93.fr@SD">vià93</channel>
+  <channel site="tv-programme.telecablesat.fr" site_id="1140" lang="fr" xmltv_id="ViaGuadeloupe.fr@SD">ATV Guadeloupe</channel>
   <channel site="tv-programme.telecablesat.fr" site_id="1531" lang="fr" xmltv_id="ViaGuyane.fr@SD">ATV Guyane</channel>
   <channel site="sky.com" site_id="GB#1316" lang="en" xmltv_id="VirginMediaFour.ie@HD">Virgin Four HD</channel>
   <channel site="sky.com" site_id="GB#3881" lang="en" xmltv_id="VirginMediaOne.ie@HD">Virgin One HD</channel>
@@ -1534,117 +1411,71 @@
   <channel site="programme-tv.net" site_id="w9-24" lang="fr" xmltv_id="W9.fr@SD">W9</channel>
   <channel site="tv.blue.ch" site_id="653" lang="fr" xmltv_id="W9Switzerland.ch@SD">W9</channel>
   <channel site="tvpassport.com" site_id="abc-waay-huntsville-al-hd/5758" lang="en" xmltv_id="WAAYTV311.us@HD">ABC (WAAY) Huntsville, AL HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wach-columbia-sc-hd/4766" lang="en" xmltv_id="WACH571.us@HD">FOX (WACH) Columbia, SC HD</channel>
+  <channel site="tvpassport.com" site_id="abc-wabg-greenville-ms-hd/8809" lang="en" xmltv_id="WABGTV61.us@HD">ABC (WABG) Greenville, MS HD</channel>
+  <channel site="tvpassport.com" site_id="fox-wabg-dt2-greenville-ms-hd/18820" lang="en" xmltv_id="WABGTV62.us@HD">FOX (WABG-DT2) Greenville, MS HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69023155/wach-hdtv" lang="en" xmltv_id="WACH571.us@HD">WACH HDTV</channel>
   <channel site="tvpassport.com" site_id="cbs-wafb-baton-rouge-la-hd/7062" lang="en" xmltv_id="WAFB91.us@HD">CBS (WAFB) Baton Rouge, LA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-waff-hunstville-al-hd/6724" lang="en" xmltv_id="WAFF481.us@HD">NBC (WAFF) Hunstville, AL HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wagt-augusta-ga-hd/6683" lang="en" xmltv_id="WAGTCD261.us@HD">NBC (WAGT) Augusta, GA HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wala-mobile-al-hd/6276" lang="en" xmltv_id="WALATV101.us@HD">FOX (WALA) Mobile, AL HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-walb-albany-ga-hd/6364" lang="en" xmltv_id="WALB101.us@HD">NBC (WALB) Albany, GA HD</channel>
-  <channel site="tvpassport.com" site_id="abc-walb-dt2-albany-ga-hd/9316" lang="en" xmltv_id="WALB102.us@HD">ABC (WALB-DT2) Albany, GA HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69022819/wala-hdtv" lang="en" xmltv_id="WALATV101.us@HD">WALA HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#69025362/wami-hdtv-unimas-69" lang="en" xmltv_id="WAMIDT691.us@HD">WAMI HDTV UniMás 69</channel>
-  <channel site="tvpassport.com" site_id="nbc-wand-decatur-il-hd/4585" lang="en" xmltv_id="WAND171.us@HD">NBC (WAND) Decatur, IL HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wane-fort-wayne-in-hd/6565" lang="en" xmltv_id="WANETV151.us@HD">CBS (WANE) Fort Wayne, IN HD</channel>
   <channel site="tvpassport.com" site_id="abc-wapt-jackson-ms-hd/15053" lang="en" xmltv_id="WAPT161.us@HD">ABC (WAPT) Jackson, MS HD</channel>
   <channel site="tvpassport.com" site_id="abc-wate-knoxville-tn-hd/5746" lang="en" xmltv_id="WATETV61.us@HD">ABC (WATE) Knoxville, TN HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wave-louisville-ky-hd/6725" lang="en" xmltv_id="WAVE581.us@HD">NBC (WAVE) Louisville, KY HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wavy-hampton-roads-va-hd/6365" lang="en" xmltv_id="WAVYTV101.us@HD">NBC (WAVY) Hampton Roads, VA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wbal-baltimore-md-hd/6366" lang="en" xmltv_id="WBALTV111.us@HD">NBC (WBAL) Baltimore, MD HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wbbh-fort-myers-fl-hd/4807" lang="en" xmltv_id="WBBHTV201.us@HD">NBC (WBBH) Fort Myers, FL HD</channel>
+  <channel site="tvpassport.com" site_id="abc-wbay-green-bay-wi-hd/4897" lang="en" xmltv_id="WBAYTV21.us@HD">ABC (WBAY) Green Bay, WI HD</channel>
   <channel site="tvpassport.com" site_id="abc-wbbj-dt2-dvs-jackson-tn/17489" lang="en" xmltv_id="WBBJDT2.us@SD">ABC (WBBJ-DT2) DVS Jackson, TN</channel>
   <channel site="tvpassport.com" site_id="abc-wbbj-jackson-tn-hd/5790" lang="en" xmltv_id="WBBJTV71.us@HD">ABC (WBBJ) Jackson, TN HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wbir-knoxville-tn-hd/6367" lang="en" xmltv_id="WBIRTV101.us@HD">NBC (WBIR) Knoxville, TN HD</channel>
   <channel site="tvpassport.com" site_id="abc-wbko-bowling-green-ky-hd/5792" lang="en" xmltv_id="WBKO131.us@HD">ABC (WBKO) Bowling Green, KY HD</channel>
   <channel site="tvpassport.com" site_id="fox-wbko-dt2-bowling-green-ky-hd/5003" lang="en" xmltv_id="WBKO132.us@HD">FOX (WBKO-DT2) Bowling Green, KY HD</channel>
   <channel site="tvpassport.com" site_id="metv-wbnd-ld2-michiana-in/11798" lang="en" xmltv_id="WBNDLD572.us@HD">MeTV (WBND-LD2) Michiana, IN</channel>
   <channel site="tvpassport.com" site_id="cbs-wbns-columbus-oh-hd/3686" lang="en" xmltv_id="WBNSTV101.us@HD">CBS (WBNS) Columbus, OH HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wboc-salisbury-md-hd/7523" lang="en" xmltv_id="WBOCTV161.us@HD">CBS (WBOC) Salisbury, MD HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wboy-clarksburg-wv-hd/6368" lang="en" xmltv_id="WBOYTV121.us@HD">NBC (WBOY) Clarksburg, WV HD</channel>
-  <channel site="tvpassport.com" site_id="abc-wboy-dt2-clarksburg-wv-hd/7491" lang="en" xmltv_id="WBOYTV122.us@HD">ABC (WBOY-DT2) Clarksburg, WV HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wbre-wilkes-barre-pa-hd/6369" lang="en" xmltv_id="WBRETV281.us@HD">NBC (WBRE) Wilkes-Barre, PA HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69025186/wbre-hdtv" lang="en" xmltv_id="WBRETV281.us@HD">WBRE HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#4042599682/wbre-rewind-tv" lang="en" xmltv_id="WBRETV283.us@SD">WBRE Rewind TV</channel>
   <channel site="tvpassport.com" site_id="abc-wbrz-baton-rouge-la-hd/5764" lang="en" xmltv_id="WBRZTV21.us@HD">ABC (WBRZ) Baton Rouge, LA HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wbtw-myrtle-beach-sc-hd/5228" lang="en" xmltv_id="WBTW211.us@HD">CBS (WBTW) Myrtle Beach, SC HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wcau-philadelphia-pa-hd/6370" lang="en" xmltv_id="WCAU621.us@HD">NBC (WCAU) Philadelphia, PA HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69021388/wcau-hdtv" lang="en" xmltv_id="WCAU621.us@HD">WCAU HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#69026497/wcau-cozi-tv" lang="en" xmltv_id="WCAU622.us@SD">WCAU Cozi TV</channel>
   <channel site="tvpassport.com" site_id="cbs-wcav-charlottesville-va-hd/3645" lang="en" xmltv_id="WCAV271.us@HD">CBS (WCAV) Charlottesville, VA HD</channel>
   <channel site="tvhebdo.com" site_id="cbs/WCAX" lang="fr" xmltv_id="WCAXTV31.us@HD">WCAX</channel>
-  <channel site="tvpassport.com" site_id="nbc-wcbd-charleston-sc-hd/6690" lang="en" xmltv_id="WCBDTV21.us@HD">NBC (WCBD) Charleston, SC HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wcbi-colombus-ms-hd/18786" lang="en" xmltv_id="WCBITV41.us@HD">CBS (WCBI) Colombus, MS HD</channel>
   <channel site="ontvtonight.com" site_id="ca#69028095/wcgtv" lang="en" xmltv_id="WCGtv.ca@SD">WCGtv</channel>
   <channel site="tvpassport.com" site_id="abc-wchs-charleston-wv-hd/5751" lang="en" xmltv_id="WCHSTV81.us@HD">ABC (WCHS) Charleston, WV HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wcia-champaign-il-hd/4588" lang="en" xmltv_id="WCIA31.us@HD">CBS (WCIA) Champaign, IL HD</channel>
   <channel site="tvpassport.com" site_id="metv-wciv-dt3-charleston-sc-hd/16316" lang="en" xmltv_id="WCIV43.us@SD">MeTV (WCIV-DT3) Charleston, SC HD</channel>
   <channel site="tvpassport.com" site_id="abc-wcjb-gainesville-fl-hd/5430" lang="en" xmltv_id="WCJBTV201.us@HD">ABC (WCJB) Gainesville, FL HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wcmh-columbus-oh-hd/3685" lang="en" xmltv_id="WCMHTV41.us@HD">NBC (WCMH) Columbus, OH HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wcnc-charlotte-nc-hd/5257" lang="en" xmltv_id="WCNCTV361.us@HD">NBC (WCNC) Charlotte, NC HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wcov-montgomery-al-hd/6573" lang="en" xmltv_id="WCOVTV201.us@HD">FOX (WCOV) Montgomery, AL HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wcsc-charleston-sc-hd/7933" lang="en" xmltv_id="WCSCTV51.us@HD">CBS (WCSC) Charleston, SC HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wcsh-portland-me-hd/4760" lang="en" xmltv_id="WCSH61.us@HD">NBC (WCSH) Portland, ME HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wctv-tallahassee-fl-hd/8550" lang="en" xmltv_id="WCTV61.us@HD">CBS (WCTV) Tallahassee, FL HD</channel>
   <channel site="ontvtonight.com" site_id="us#69025297/wctx-hdtv" lang="en" xmltv_id="WCTX81.us@HD">WCTX HDTV</channel>
-  <channel site="tvpassport.com" site_id="cw-wcwj-jacksonville-fl/2046" lang="en" xmltv_id="WCWJ41.us@HD">CW (WCWJ) Jacksonville, FL</channel>
-  <channel site="tvpassport.com" site_id="nbc-wcyb-bristol-va-hd/6894" lang="en" xmltv_id="WCYBTV51.us@HD">NBC (WCYB) Bristol, VA HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wdaf-kansas-city-mo-hd/4848" lang="en" xmltv_id="WDAFTV41.us@HD">FOX (WDAF) Kansas City, MO HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wdam-laurel-ms-hd/6895" lang="en" xmltv_id="WDAMTV71.us@HD">NBC (WDAM) Laurel, MS HD</channel>
-  <channel site="tvpassport.com" site_id="abc-wdam-dt2-laurel-ms-hd/19170" lang="en" xmltv_id="WDAMTV72.us@HD">ABC (WDAM-DT2) Laurel, MS HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69022331/wdaf-hdtv" lang="en" xmltv_id="WDAFTV41.us@HD">WDAF HDTV</channel>
   <channel site="tvpassport.com" site_id="abc-wday-fargo-nd-hd/7515" lang="en" xmltv_id="WDAYTV61.us@HD">ABC (WDAY) Fargo, ND HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wdbd-jackson-ms-hd/6574" lang="en" xmltv_id="WDBD401.us@HD">FOX (WDBD) Jackson, MS HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wdbj-roanoke-va-hd/3733" lang="en" xmltv_id="WDBJ71.us@HD">CBS (WDBJ) Roanoke, VA HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wdfx-dothan-al-hd/6575" lang="en" xmltv_id="WDFXTV341.us@HD">FOX (WDFX) Dothan, AL HD</channel>
   <channel site="tvpassport.com" site_id="abc-wdhn-dothan-al-hd/7165" lang="en" xmltv_id="WDHN181.us@HD">ABC (WDHN) Dothan, AL HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wdiv-detroit-mi-dv/3946" lang="en" xmltv_id="WDIVTV41.us@HD">NBC (WDIV) Detroit, MI DV</channel>
-  <channel site="tvpassport.com" site_id="fox-wdky-lexington-ky-hd/6576" lang="en" xmltv_id="WDKYTV561.us@HD">FOX (WDKY) Lexington, KY HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wdrb-louisville-ky-hd/6577" lang="en" xmltv_id="WDRB411.us@HD">FOX (WDRB) Louisville, KY HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wdsu-new-orleans-la-hd/6896" lang="en" xmltv_id="WDSU61.us@HD">NBC (WDSU) New Orleans, LA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wdtn-dayton-oh-hd/7415" lang="en" xmltv_id="WDTN431.us@SD">NBC (WDTN) Dayton, OH HD</channel>
+  <channel site="ontvtonight.com" site_id="ca#69022851/wdiv-hdtv" lang="en" xmltv_id="WDIVTV41.us@HD">WDIV HDTV</channel>
   <channel site="tvpassport.com" site_id="abc-wear-pensacola-fl-hd/5749" lang="en" xmltv_id="WEARTV31.us@HD">ABC (WEAR) Pensacola, FL HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-weau-eau-claire-wi-hd/8248" lang="en" xmltv_id="WEAU131.us@HD">NBC (WEAU) Eau Claire, WI HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wecp-panama-city-fl-hd/10879" lang="en" xmltv_id="WECPLD211.us@HD">CBS (WECP) Panama City, FL HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wect-wilmington-nc-hd/4800" lang="en" xmltv_id="WECT61.us@HD">NBC (WECT) Wilmington, NC HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-week-bloomington-il-hd/4602" lang="en" xmltv_id="WEEKTV251.us@HD">NBC (WEEK) Bloomington, IL HD</channel>
-  <channel site="tvpassport.com" site_id="abc-week-dt2-peoria-il-hd/4596" lang="en" xmltv_id="WEEKTV252.us@HD">ABC (WEEK-DT2) Peoria, IL HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wemt-tri-cities-tnva-hd/6579" lang="en" xmltv_id="WEMT391.us@HD">FOX (WEMT) Tri-Cities, TN/VA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wetm-elmira-ny-hd/7021" lang="en" xmltv_id="WETMTV181.us@HD">NBC (WETM) Elmira, NY HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wevv-evansville-in-hd/7032" lang="en" xmltv_id="WEVVTV441.us@HD">CBS (WEVV) Evansville, IN HD</channel>
   <channel site="tvhebdo.com" site_id="fox/WFFFH" lang="fr" xmltv_id="WFFFTV441.us@HD">WFFF</channel>
-  <channel site="tvpassport.com" site_id="fox-wfft-fort-wayne-in-hd/6581" lang="en" xmltv_id="WFFTTV551.us@HD">FOX (WFFT) Fort Wayne, IN HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wfie-evansville-in-hd/7019" lang="en" xmltv_id="WFIE141.us@HD">NBC (WFIE) Evansville, IN HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wfla-tampa-bay-fl-hd/6699" lang="en" xmltv_id="WFLATV81.us@HD">NBC (WFLA) Tampa Bay, FL HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wflx-west-palm-beach-fl-hd/8257" lang="en" xmltv_id="WFLX291.us@HD">FOX (WFLX) West Palm Beach, FL HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wfmj-youngstown-oh-hd/6700" lang="en" xmltv_id="WFMJTV211.us@HD">NBC (WFMJ) Youngstown, OH HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69022883/wflx-hdtv" lang="en" xmltv_id="WFLX291.us@HD">WFLX HDTV</channel>
   <channel site="tvpassport.com" site_id="cbs-wfmy-greensboro-nc-hd/4718" lang="en" xmltv_id="WFMYTV21.us@HD">CBS (WFMY) Greensboro, NC HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wfor-miami-fl-hd/7033" lang="en" xmltv_id="WFORTV41.us@HD">CBS (WFOR) Miami, FL HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wfox-jacksonville-fl-hd/16343" lang="en" xmltv_id="WFOXTV301.us@HD">FOX (WFOX) Jacksonville, FL HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-wfrv-green-bay-wi-hd/4898" lang="en" xmltv_id="WFRVTV51.us@HD">CBS (WFRV) Green Bay, WI HD</channel>
   <channel site="tvpassport.com" site_id="abc-wftv-orlando-fl-hd/5725" lang="en" xmltv_id="WFTV91.us@HD">ABC (WFTV) Orlando, FL HD</channel>
   <channel site="ontvtonight.com" site_id="us#69033220/wfut-hdtv-unimas-68" lang="en" xmltv_id="WFUTDT681.us@HD">WFUT HDTV UniMás 68</channel>
   <channel site="ontvtonight.com" site_id="us#1768444550/wfut-true-crime-network-hdtv" lang="en" xmltv_id="WFUTDT682.us@SD">WFUT True Crime Network HDTV</channel>
-  <channel site="tvpassport.com" site_id="fox-wfxb-lumberton-nc-hd/7059" lang="en" xmltv_id="WFXB431.us@HD">FOX (WFXB) Lumberton, NC HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wfxg-augusta-ga-hd/6684" lang="en" xmltv_id="WFXG541.us@HD">FOX (WFXG) Augusta, GA HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wfxp-erie-pa-hd/6372" lang="en" xmltv_id="WFXP661.us@HD">FOX (WFXP) Erie, PA HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wfxr-roanoke-va-hd/3738" lang="en" xmltv_id="WFXR271.us@HD">FOX (WFXR) Roanoke, VA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wgal-lancaster-pa-hd/6701" lang="en" xmltv_id="WGAL81.us@HD">NBC (WGAL) Lancaster, PA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wgba-green-bay-wi-hd/4899" lang="en" xmltv_id="WGBATV261.us@HD">NBC (WGBA) Green Bay, WI HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wgbc-meridian-ms-hd/6375" lang="en" xmltv_id="WGBC301.us@HD">FOX (WGBC) Meridian, MS HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wgbc-dt2-meridian-ms-hd/6702" lang="en" xmltv_id="WGBC302.us@HD">NBC (WGBC-DT2) Meridian, MS HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69022889/wfxg-hdtv" lang="en" xmltv_id="WFXG541.us@HD">WFXG HDTV</channel>
   <channel site="ontvtonight.com" site_id="ca#69024702/wgbh-hdtv" lang="en" xmltv_id="WGBHTV441.us@HD">WGBH HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#69025392/wgbo-hdtv-univision-66" lang="en" xmltv_id="WGBODT661.us@HD">WGBO HDTV Univision 66</channel>
-  <channel site="tvpassport.com" site_id="nbc-wgem-quincy-il-hd/8015" lang="en" xmltv_id="WGEMTV101.us@HD">NBC (WGEM) Quincy, IL HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wghp-greensboro-nc-hd/4717" lang="en" xmltv_id="WGHP81.us@HD">FOX (WGHP) Greensboro, NC HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wgmb-baton-rouge-la-hd/8068" lang="en" xmltv_id="WGMBTV441.us@HD">FOX (WGMB) Baton Rouge, LA HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wgme-portland-me-hd/7037" lang="en" xmltv_id="WGMETV231.us@SD">CBS (WGME) Portland, ME HD</channel>
   <channel site="tvhebdo.com" site_id="wgn9/WGN" lang="fr" xmltv_id="WGNDT1.us@SD">WGN TV 9</channel>
   <channel site="tvhebdo.com" site_id="wgn9/WGN9" lang="fr" xmltv_id="WGNHD.us@SD">WGN9 HD</channel>
   <channel site="tvpassport.com" site_id="abc-wgno-new-orleans-la-hd/5737" lang="en" xmltv_id="WGNO261.us@HD">ABC (WGNO) New Orleans, LA HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wgrz-buffalo-ny-hd/3582" lang="en" xmltv_id="WGRZ21.us@HD">NBC (WGRZ) Buffalo, NY HD</channel>
+  <channel site="ontvtonight.com" site_id="ca#69022901/wgrz-hdtv" lang="en" xmltv_id="WGRZ21.us@HD">WGRZ HDTV</channel>
   <channel site="ontvtonight.com" site_id="ca#69029292/wgrz-antenna-tv" lang="en" xmltv_id="WGRZ22.us@SD">WGRZ Antenna TV</channel>
+  <channel site="tvpassport.com" site_id="fox-wgxa-macon-ga-hd/8124" lang="en" xmltv_id="WGXA241.us@HD">FOX (WGXA) Macon, GA HD</channel>
+  <channel site="tvpassport.com" site_id="abc-wgxa-dt2-macon-ga-hd/8861" lang="en" xmltv_id="WGXA242.us@HD">ABC (WGXA-DT2) Macon, GA HD</channel>
   <channel site="tvpassport.com" site_id="abc-wham-rochester-ny-hd/5261" lang="en" xmltv_id="WHAMTV131.us@HD">ABC (WHAM) Rochester, NY HD</channel>
   <channel site="tvpassport.com" site_id="abc-whas-louisville-ky-hd/5741" lang="en" xmltv_id="WHASTV111.us@HD">ABC (WHAS) Louisville, KY HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-whbf-rock-island-il-hd/4488" lang="en" xmltv_id="WHBFTV41.us@HD">CBS (WHBF) Rock Island, Il HD</channel>
   <channel site="ontvtonight.com" site_id="ca#69022905/whdh-hdtv" lang="en" xmltv_id="WHDH71.us@HD">WHDH HDTV</channel>
-  <channel site="tvpassport.com" site_id="nbc-whec-rochester-ny-hd/13762" lang="en" xmltv_id="WHECTV101.us@HD">NBC (WHEC) Rochester, NY HD</channel>
+  <channel site="ontvtonight.com" site_id="ca#69025280/whec-hdtv" lang="en" xmltv_id="WHECTV101.us@HD">WHEC HDTV</channel>
   <channel site="tvpassport.com" site_id="cbs-whio-dayton-oh-hd/8791" lang="en" xmltv_id="WHIOTV71.us@HD">CBS (WHIO) Dayton, OH HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-whiz-zanesville-oh-hd/7416" lang="en" xmltv_id="WHIZTV181.us@HD">NBC (WHIZ) Zanesville, OH HD</channel>
   <channel site="tvpassport.com" site_id="cbs-whlt-laurel-ms-hd/19171" lang="en" xmltv_id="WHLT221.us@HD">CBS (WHLT) Laurel, MS HD</channel>
   <channel site="tvpassport.com" site_id="cbs-whnt-huntsville-al-hd/6719" lang="en" xmltv_id="WHNTTV191.us@HD">CBS (WHNT) Huntsville, AL HD</channel>
   <channel site="tvpassport.com" site_id="cbs-whp-harrisburg-pa-hd/6720" lang="en" xmltv_id="WHPDT1.us@SD">CBS (WHP) Harrisburg, PA HD</channel>
@@ -1653,26 +1484,21 @@
   <channel site="tvpassport.com" site_id="abc-wisn-milwaukee-wi-hd/6857" lang="en" xmltv_id="WISNTV121.us@HD">ABC (WISN) Milwaukee, WI HD</channel>
   <channel site="tvpassport.com" site_id="abc-wivt-binghamton-ny-hd/4745" lang="en" xmltv_id="WIVT341.us@HD">ABC (WIVT) Binghamton, NY HD</channel>
   <channel site="tvpassport.com" site_id="nbc-wivt-dt2-binghampton-ny/17722" lang="en" xmltv_id="WIVT342.us@HD">NBC (WIVT-DT2) Binghampton, NY</channel>
-  <channel site="tvpassport.com" site_id="nbc-wjac-johnstown-pa-hd/6394" lang="en" xmltv_id="WJACTV61.us@HD">NBC (WJAC) Johnstown, PA HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wjax-jacksonville-fl-hd/6358" lang="en" xmltv_id="WJAXTV471.us@HD">CBS (WJAX) Jacksonville, FL HD</channel>
   <channel site="tvpassport.com" site_id="abc-wjbf-augusta-ga-hd/5772" lang="en" xmltv_id="WJBF61.us@HD">ABC (WJBF) Augusta, GA HD</channel>
   <channel site="tvpassport.com" site_id="abc-wjcl-savannah-ga-hd/7371" lang="en" xmltv_id="WJCL221.us@HD">ABC (WJCL) Savannah, GA HD</channel>
   <channel site="tvpassport.com" site_id="abc-wjet-erie-pa-hd/7372" lang="en" xmltv_id="WJETTV241.us@HD">ABC (WJET) Erie, PA HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wjhl-tri-cities-tnva-hd/6897" lang="en" xmltv_id="WJHLTV111.us@HD">CBS (WJHL) Tri-Cities, TN/VA HD</channel>
   <channel site="tvpassport.com" site_id="abc-wjrt-flint-mi-hd/5752" lang="en" xmltv_id="WJRTTV121.us@HD">ABC (WJRT) Flint, MI HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wjw-cleveland-oh-hd/3679" lang="en" xmltv_id="WJWDT1.us@SD">FOX (WJW) Cleveland, OH HD</channel>
   <channel site="tvpassport.com" site_id="abc-wjxx-jacksonville-fl-hd/5713" lang="en" xmltv_id="WJXX251.us@HD">ABC (WJXX) Jacksonville, FL HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wkbn-youngstown-oh-hd/8522" lang="en" xmltv_id="WKBNTV331.us@HD">CBS (WKBN) Youngstown, OH HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wkbt-la-crosse-wi-hd/6900" lang="en" xmltv_id="WKBTDT81.us@HD">CBS (WKBT) La Crosse, WI HD</channel>
   <channel site="tvpassport.com" site_id="abc-wkbw-buffalo-ny-hd/3581" lang="en" xmltv_id="WKBWTV71.us@HD">ABC (WKBW) Buffalo, NY HD</channel>
   <channel site="ontvtonight.com" site_id="ca#69032386/wkbw-bounce-tv" lang="en" xmltv_id="WKBWTV72.us@SD">WKBW Bounce TV</channel>
-  <channel site="tvpassport.com" site_id="cw-wkcf-orlando-fl/2515" lang="en" xmltv_id="WKCF21.us@HD">CW (WKCF) Orlando, FL</channel>
   <channel site="tvpassport.com" site_id="cbs-wkmg-orlando-fl-hd/6901" lang="en" xmltv_id="WKMGTV61.us@HD">CBS (WKMG) Orlando, FL HD</channel>
   <channel site="tvpassport.com" site_id="abc-wkow-madison-wi-hd/5759" lang="en" xmltv_id="WKOW271.us@HD">ABC (WKOW) Madison, WI HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wkrg-mobile-al-hd/7601" lang="en" xmltv_id="WKRGTV551.us@HD">CBS (WKRG) Mobile, AL HD</channel>
   <channel site="tvpassport.com" site_id="abc-wkrn-nashville-tn-hd/5731" lang="en" xmltv_id="WKRNTV301.us@HD">ABC (WKRN) Nashville, TN HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-wkyt-lexington-ky-hd/6241" lang="en" xmltv_id="WKYTTV271.us@HD">CBS (WKYT) Lexington, KY HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wlax-la-crosse-wi-hd/8004" lang="en" xmltv_id="WLAX251.us@HD">FOX (WLAX) La Crosse, WI HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wlfi-lafayette-in-hd/11346" lang="en" xmltv_id="WLFITV181.us@HD">CBS (WLFI) Lafayette, IN HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wlky-louisville-ky-hd/8269" lang="en" xmltv_id="WLKY321.us@HD">CBS (WLKY) Louisville, KY HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wlns-lansing-mi-hd/19159" lang="en" xmltv_id="WLNSTV61.us@HD">CBS (WLNS) Lansing, MI HD</channel>
@@ -1683,7 +1509,7 @@
   <channel site="ontvtonight.com" site_id="us#69022960/wmaq-hdtv" lang="en" xmltv_id="WMAQTV51.us@HD">WMAQ HDTV</channel>
   <channel site="tvpassport.com" site_id="cbs-wmbd-central-illinois-il-hd/4600" lang="en" xmltv_id="WMBDTV311.us@HD">CBS (WMBD) Central Illinois, IL HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wmdn-meridian-ms-hd/19174" lang="en" xmltv_id="WMDN241.us@HD">CBS (WMDN) Meridian, MS HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wmsn-madison-wi-hd/9099" lang="en" xmltv_id="WMSNTV471.us@HD">FOX (WMSN) Madison, WI HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69025308/wmsn-hdtv" lang="en" xmltv_id="WMSNTV471.us@HD">WMSN HDTV</channel>
   <channel site="tvpassport.com" site_id="abc-wmur-manchester-nh-hd/3655" lang="en" xmltv_id="WMURTV91.us@HD">ABC (WMUR) Manchester, NH HD</channel>
   <channel site="tvpassport.com" site_id="metv-wmur-dt2-manchers-nh/11273" lang="en" xmltv_id="WMURTV92.us@SD">MeTV (WMUR-DT2) Manchers, NH</channel>
   <channel site="ontvtonight.com" site_id="us#69022354/wnbc-hdtv" lang="en" xmltv_id="WNBC471.us@HD">WNBC HDTV</channel>
@@ -1698,112 +1524,75 @@
   <channel site="ontvtonight.com" site_id="us#69022971/wnep-hdtv" lang="en" xmltv_id="WNEPTV441.us@HD">WNEP HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#69033814/wnju-hdtv" lang="en" xmltv_id="WNJU471.us@HD">WNJU HDTV</channel>
   <channel site="ontvtonight.com" site_id="ca#69025501/wnlo-hdtv" lang="en" xmltv_id="WNLO41.us@HD">WNLO HDTV</channel>
-  <channel site="tvpassport.com" site_id="mnt-wnyo-buffalo-ny/324" lang="en" xmltv_id="WNYOTV71.us@HD">MNT (WNYO) Buffalo, NY</channel>
+  <channel site="ontvtonight.com" site_id="ca#69027044/wnyo-hdtv" lang="en" xmltv_id="WNYOTV71.us@HD">WNYO HDTV</channel>
   <channel site="tvhebdo.com" site_id="wtn/WTN" lang="fr" xmltv_id="WNetwork.ca@East">WTN</channel>
-  <channel site="tvpassport.com" site_id="nbc-woai-san-antonio-tx-hd/4871" lang="en" xmltv_id="WOAITV41.us@HD">NBC (WOAI) San Antonio, TX HD</channel>
   <channel site="tvpassport.com" site_id="abc-woi-des-moines-ia-hd/5755" lang="en" xmltv_id="WOIDT1.us@SD">ABC (WOI) Des Moines, IA HD</channel>
   <channel site="tvpassport.com" site_id="cbs-woio-cleveland-oh-hd/3677" lang="en" xmltv_id="WOIO431.us@HD">CBS (WOIO) Cleveland, OH HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wolf-hazleton-pa-hd/7531" lang="en" xmltv_id="WOLFTV561.us@HD">FOX (WOLF) Hazleton, PA HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69025257/wolf-hdtv" lang="en" xmltv_id="WOLFTV561.us@HD">WOLF HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#9951079803/wolf-charge" lang="en" xmltv_id="WOLFTV564.us@SD">WOLF Charge</channel>
   <channel site="tvpassport.com" site_id="abc-wolo-columbia-sc-hd/4765" lang="en" xmltv_id="WOLOTV251.us@HD">ABC (WOLO) Columbia, SC HD</channel>
   <channel site="tvpassport.com" site_id="metv-wolo-dt4-columbia-sc-hd/10475" lang="en" xmltv_id="WOLOTV254.us@SD">MeTV (WOLO-DT4) Columbia, SC HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wowk-huntington-wv-hd/7422" lang="en" xmltv_id="WOWKTV131.us@HD">CBS (WOWK) Huntington, WV HD</channel>
   <channel site="tvpassport.com" site_id="abc-wpbf-west-palm-beach-fl-hd/5733" lang="en" xmltv_id="WPBF251.us@HD">ABC (WPBF) West Palm Beach, FL HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wpgx-panama-city-fl-hd/6715" lang="en" xmltv_id="WPGX281.us@HD">FOX (WPGX) Panama City, FL HD</channel>
-  <channel site="tvpassport.com" site_id="mnt-wphl-philadelphia-pa-hd/7168" lang="en" xmltv_id="WPHLTV651.us@HD">MNT (WPHL) Philadelphia, PA HD</channel>
-  <channel site="tvpassport.com" site_id="antenna-wpix-dt2-new-york-ny-hd/8737" lang="en" xmltv_id="WPIX112.us@HD">Antenna (WPIX-DT2) New York, NY HD</channel>
   <channel site="ontvtonight.com" site_id="us#5756234110/wpix-rewind-tv" lang="en" xmltv_id="WPIX114.us@HD">WPIX Rewind TV</channel>
   <channel site="tvhebdo.com" site_id="wpix/WPIX" lang="fr" xmltv_id="WPIX71.us@HD">WPIX</channel>
   <channel site="ontvtonight.com" site_id="us#11551192637/wpix-qvc" lang="en" xmltv_id="WPIXDT5.us@SD">WPIX QVC</channel>
-  <channel site="tvpassport.com" site_id="abc-wplg-miami-fl-hd/5722" lang="en" xmltv_id="WPLG101.us@HD">ABC (WPLG) Miami, FL HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wpmt-harrisburg-pa-hd/6717" lang="en" xmltv_id="WPMT431.us@HD">FOX (WPMT) Harrisburg, PA HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69023306/wpmt-hdtv" lang="en" xmltv_id="WPMT431.us@HD">WPMT HDTV</channel>
   <channel site="tvpassport.com" site_id="cbs-wpri-e-providence-ri-hd/7760" lang="en" xmltv_id="WPRITV121.us@HD">CBS (WPRI) E. Providence, RI HD</channel>
   <channel site="tvhebdo.com" site_id="nbc/WPTZ" lang="fr" xmltv_id="WPTZ51.us@HD">WPTZ</channel>
-  <channel site="tvpassport.com" site_id="fox-wqrf-rockford-il-hd/19137" lang="en" xmltv_id="WQRFTV391.us@HD">FOX (WQRF) Rockford, IL HD</channel>
-  <channel site="tvpassport.com" site_id="metv-wraz2-raleigh-durham-nc/9989" lang="en" xmltv_id="WRAZ502.us@HD">MeTV (WRAZ2) Raleigh-Durham, NC</channel>
-  <channel site="tvpassport.com" site_id="dabl-wraz3-raleigh-durham-nc/35201" lang="en" xmltv_id="WRAZ503.us@SD">DABL (WRAZ3) Raleigh-Durham, NC</channel>
-  <channel site="tvpassport.com" site_id="fox-wraz-raleigh-durham-nc-hd/4823" lang="en" xmltv_id="WRAZ541.us@SD">FOX (WRAZ) Raleigh-Durham, NC HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-wrbl-columbus-ga-hd/6486" lang="en" xmltv_id="WRBL31.us@HD">CBS (WRBL) Columbus, GA HD</channel>
+  <channel site="tvpassport.com" site_id="abc-wqad-quad-cities-ia-hd/4492" lang="en" xmltv_id="WQADTV81.us@HD">ABC (WQAD) Quad Cities, IA HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wrdw-augusta-ga-hd/6682" lang="en" xmltv_id="WRDWTV121.us@HD">CBS (WRDW) Augusta, GA HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wreg-memphis-tn-hd/5188" lang="en" xmltv_id="WREGTV31.us@HD">CBS (WREG) Memphis, TN HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-wrgb-albany-ny-hd/3704" lang="en" xmltv_id="WRGB61.us@HD">CBS (WRGB) Albany, NY HD</channel>
   <channel site="tvpassport.com" site_id="abc-wric-richmond-va-hd/5747" lang="en" xmltv_id="WRICTV81.us@HD">ABC (WRIC) Richmond, VA HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wrlh-richmond-va-hd/8195" lang="en" xmltv_id="WRLHTV351.us@HD">FOX (WRLH) Richmond, VA HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-wroc-rochester-ny-hd/6487" lang="en" xmltv_id="WROCTV81.us@HD">CBS (WROC) Rochester, NY HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wrsp-springfield-il-hd/4587" lang="en" xmltv_id="WRSPTV551.us@HD">FOX (WRSP) Springfield, IL HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-wsaw-wausau-wi-hd/19903" lang="en" xmltv_id="WSAWTV71.us@HD">CBS (WSAW) Wausau, WI HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69026432/wrlh-hdtv" lang="en" xmltv_id="WRLHTV351.us@HD">WRLH HDTV</channel>
+  <channel site="ontvtonight.com" site_id="ca#69025189/wroc-hdtv" lang="en" xmltv_id="WROCTV81.us@HD">WROC HDTV</channel>
+  <channel site="ontvtonight.com" site_id="us#69025898/wrsp-hdtv" lang="en" xmltv_id="WRSPTV551.us@HD">WRSP HDTV</channel>
   <channel site="tvpassport.com" site_id="abc-wsb-atlanta-ga-hd/5717" lang="en" xmltv_id="WSBDT1.us@SD">ABC (WSB) Atlanta, GA HD</channel>
   <channel site="tvhebdo.com" site_id="wsbk/WSBK" lang="fr" xmltv_id="WSBKTV381.us@HD">WSBK</channel>
-  <channel site="tvpassport.com" site_id="cbs-wsee-erie-pa-hd/6489" lang="en" xmltv_id="WSEETV351.us@HD">CBS (WSEE) Erie, PA HD</channel>
   <channel site="tvpassport.com" site_id="abc-wset-lynchburg-va-hd/3734" lang="en" xmltv_id="WSETTV241.us@HD">ABC (WSET) Lynchburg, VA HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-wshm-springfield-ma-hd/6490" lang="en" xmltv_id="WSHMLD331.us@HD">CBS (WSHM) Springfield, MA HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wsmh-flint-mi-hd/9278" lang="en" xmltv_id="WSMH661.us@HD">FOX (WSMH) Flint, MI HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69028817/wsmh-hdtv" lang="en" xmltv_id="WSMH661.us@HD">WSMH HDTV</channel>
   <channel site="tvpassport.com" site_id="abc-wsoc-charlotte-nc-hd/4708" lang="en" xmltv_id="WSOCTV91.us@HD">ABC (WSOC) Charlotte, NC HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wsvf-harrisonburg-va/11646" lang="en" xmltv_id="WSVFCD431.us@HD">FOX (WSVF) Harrisonburg, VA</channel>
-  <channel site="tvpassport.com" site_id="fox-wsym-lansing-mi-hd/9279" lang="en" xmltv_id="WSYMTV471.us@HD">FOX (WSYM) Lansing, MI HD</channel>
   <channel site="tvpassport.com" site_id="abc-wsyr-syracuse-ny-hd/4789" lang="en" xmltv_id="WSYRTV91.us@HD">ABC (WSYR) Syracuse, NY HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wsyt-syracuse-ny-hd/4802" lang="en" xmltv_id="WSYT681.us@HD">FOX (WSYT) Syracuse, NY HD</channel>
   <channel site="startimestv.com" site_id="1296220504" lang="en" xmltv_id="WSport.za@SD">W-Sport</channel>
-  <channel site="tvpassport.com" site_id="cbs-wtaj-altoona-pa-hd/6357" lang="en" xmltv_id="WTAJTV101.us@HD">CBS (WTAJ) Altoona, PA HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wtat-charleston-sc-hd/7375" lang="en" xmltv_id="WTATTV41.us@HD">FOX (WTAT) Charleston, SC HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wtgs-savannah-ga-hd/7373" lang="en" xmltv_id="WTGS281.us@HD">FOX (WTGS) Savannah, GA HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-wthi-terre-haute-in-hd/6359" lang="en" xmltv_id="WTHITV101.us@HD">CBS (WTHI) Terre Haute, IN HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wthi-dt2-terre-haute-in-hd/9713" lang="en" xmltv_id="WTHITV102.us@HD">FOX (WTHI-DT2) Terre Haute, IN HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69024708/wtgs-hdtv" lang="en" xmltv_id="WTGS281.us@HD">WTGS HDTV</channel>
   <channel site="tvpassport.com" site_id="abc-wtnh-dt1-hd-new-haven-ct/2054" lang="en" xmltv_id="WTNH81.us@HD">ABC (WTNH-DT1) HD New Haven, CT</channel>
   <channel site="ontvtonight.com" site_id="us#69025719/wtnh-rewind-tv" lang="en" xmltv_id="WTNH82.us@SD">WTNH Rewind TV</channel>
-  <channel site="tvpassport.com" site_id="fox-wtnz-knoxville-tn-hd/6734" lang="en" xmltv_id="WTNZ431.us@HD">FOX (WTNZ) Knoxville, TN HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69023398/wtnz-hdtv" lang="en" xmltv_id="WTNZ431.us@HD">WTNZ HDTV</channel>
   <channel site="tvpassport.com" site_id="abc-wtok-meridian-ms-hd/5793" lang="en" xmltv_id="WTOKTV111.us@HD">ABC (WTOK) Meridian, MS HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-wtol-toledo-oh-hd/4753" lang="en" xmltv_id="WTOL111.us@HD">CBS (WTOL) Toledo, OH HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wtov-steubenville-oh-hd/6850" lang="en" xmltv_id="WTOVTV91.us@HD">NBC (WTOV) Steubenville, OH HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wtov-dt2-steubenville-oh-hd/17115" lang="en" xmltv_id="WTOVTV92.us@HD">FOX (WTOV-DT2) Steubenville, OH HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wtrf-wheeling-wv-hd/6361" lang="en" xmltv_id="WTRFTV71.us@HD">CBS (WTRF) Wheeling, WV HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wttg-district-of-columbia-hd/3740" lang="en" xmltv_id="WTTG51.us@HD">FOX (WTTG) District of Columbia HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-wttv-indianapolis-in-hd/7677" lang="en" xmltv_id="WTTV41.us@HD">CBS (WTTV) Indianapolis, IN HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69023031/wttg-hdtv" lang="en" xmltv_id="WTTG51.us@HD">WTTG HDTV</channel>
   <channel site="tvpassport.com" site_id="abc-wtvc-chattanooga-tn-hd/5760" lang="en" xmltv_id="WTVC91.us@HD">ABC (WTVC) Chattanooga, TN HD</channel>
   <channel site="tvpassport.com" site_id="fox-wtvc-dt2-chattanooga-tn-hd/6578" lang="en" xmltv_id="WTVC92.us@HD">FOX (WTVC-DT2) Chattanooga, TN HD</channel>
   <channel site="tvpassport.com" site_id="abc-wtvg-toledo-oh-hd/3684" lang="en" xmltv_id="WTVG131.us@HD">ABC (WTVG) Toledo, OH HD</channel>
   <channel site="tvpassport.com" site_id="abc-wtvm-columbus-ga-hd/5780" lang="en" xmltv_id="WTVM91.us@HD">ABC (WTVM) Columbus, GA HD</channel>
   <channel site="tvpassport.com" site_id="abc-wtvo-rockford-il-hd/5783" lang="en" xmltv_id="WTVO171.us@HD">ABC (WTVO) Rockford, IL HD</channel>
   <channel site="tvpassport.com" site_id="abc-wtvq-lexington-ky-hd/5750" lang="en" xmltv_id="WTVQDT361.us@HD">ABC (WTVQ) Lexington, KY HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-wtvy-dothan-al-hd/7934" lang="en" xmltv_id="WTVY41.us@HD">CBS (WTVY) Dothan, AL HD</channel>
-  <channel site="tvpassport.com" site_id="nbc-wtvy-dt4-dothan-al/11885" lang="en" xmltv_id="WTVY44.us@SD">NBC (WTVY-DT4) Dothan, AL</channel>
   <channel site="tvpassport.com" site_id="abc-wtxl-tallahassee-fl-hd/5768" lang="en" xmltv_id="WTXLTV271.us@HD">ABC (WTXL) Tallahassee, FL HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wuhf-rochester-ny-hd/6499" lang="en" xmltv_id="WUHF81.us@HD">FOX (WUHF) Rochester, NY HD</channel>
+  <channel site="ontvtonight.com" site_id="ca#69026001/wuhf-hdtv" lang="en" xmltv_id="WUHF81.us@HD">WUHF HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#69032511/wuni-hdtv-univision-27" lang="en" xmltv_id="WUNI661.us@HD">WUNI HDTV Univision 27</channel>
-  <channel site="tvpassport.com" site_id="fox-wupw-toledo-oh-hd/4759" lang="en" xmltv_id="WUPW361.us@HD">FOX (WUPW) Toledo, OH HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wutv-buffalo-ny-hd/3584" lang="en" xmltv_id="WUTV491.us@HD">FOX (WUTV) Buffalo, NY HD</channel>
+  <channel site="ontvtonight.com" site_id="ca#69026784/wutv-hdtv" lang="en" xmltv_id="WUTV491.us@HD">WUTV HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#69033127/wuvc-hdtv-univision-40" lang="en" xmltv_id="WUVCDT401.us@HD">WUVC HDTV Univision 40</channel>
   <channel site="ontvtonight.com" site_id="us#69025368/wuvg-hdtv-univision-34" lang="en" xmltv_id="WUVGDT341.us@HD">WUVG HDTV Univision 34</channel>
   <channel site="ontvtonight.com" site_id="us#69029203/wuvn-hdtv-univision-46" lang="en" xmltv_id="WUVN471.us@HD">WUVN HDTV Univision 46</channel>
   <channel site="ontvtonight.com" site_id="us#69033133/wuvp-hdtv-univision-65" lang="en" xmltv_id="WUVPDT651.us@HD">WUVP HDTV Univision 65</channel>
-  <channel site="tvpassport.com" site_id="fox-wvbt-hampton-roads-va-hd/7215" lang="en" xmltv_id="WVBT431.us@HD">FOX (WVBT) Hampton Roads, VA HD</channel>
   <channel site="tvpassport.com" site_id="abc-wvec-norfolk-va-hd/5736" lang="en" xmltv_id="WVEC131.us@HD">ABC (WVEC) Norfolk, VA HD</channel>
   <channel site="ontvtonight.com" site_id="us#69025369/wven-hdtv-univision-26" lang="en" xmltv_id="WVENTV431.us@HD">WVEN HDTV Univision 26</channel>
   <channel site="ontvtonight.com" site_id="us#69023487/wvit-hdtv" lang="en" xmltv_id="WVIT301.us@HD">WVIT HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#69026564/wvit-cozi-tv" lang="en" xmltv_id="WVIT302.us@SD">WVIT Cozi TV</channel>
-  <channel site="tvpassport.com" site_id="cbs-wvlt-knoxville-tn-hd/6730" lang="en" xmltv_id="WVLTTV81.us@HD">CBS (WVLT) Knoxville, TN HD</channel>
   <channel site="tvhebdo.com" site_id="abc/WVNYH" lang="fr" xmltv_id="WVNY221.us@HD">WVNDT</channel>
-  <channel site="tvpassport.com" site_id="abc-wway-wilmington-nc-hd/4797" lang="en" xmltv_id="WWAY31.us@HD">ABC (WWAY) Wilmington, NC HD</channel>
-  <channel site="tvpassport.com" site_id="mnt-wwor-new-york-ny/1612" lang="en" xmltv_id="WWORTV91.us@HD">MNT (WWOR) New York, NY</channel>
+  <channel site="ontvtonight.com" site_id="us#69022215/wwor-hdtv" lang="en" xmltv_id="WWORTV91.us@HD">WWOR HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#69045801/wwor-buzzr" lang="en" xmltv_id="WWORTV93.us@SD">WWOR Buzzr</channel>
-  <channel site="tvpassport.com" site_id="cbs-wwtv-cadillac-mi-hd/11452" lang="en" xmltv_id="WWTV91.us@HD">CBS (WWTV) Cadillac, MI HD</channel>
   <channel site="ontvtonight.com" site_id="us#69025371/wxft-hdtv-unimas-60" lang="en" xmltv_id="WXFTDT71.us@HD">WXFT HDTV UniMás 60</channel>
-  <channel site="tvpassport.com" site_id="fox-wxin-indianapolis-in-hd/7679" lang="en" xmltv_id="WXIN591.us@HD">FOX (WXIN) Indianapolis, IN HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wxix-cincinnati-oh-hd/3671" lang="en" xmltv_id="WXIXTV191.us@HD">FOX (WXIX) Cincinnati, OH HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69023057/wxin-hdtv" lang="en" xmltv_id="WXIN591.us@HD">WXIN HDTV</channel>
+  <channel site="ontvtonight.com" site_id="us#69023058/wxix-hdtv" lang="en" xmltv_id="WXIXTV191.us@HD">WXIX HDTV</channel>
   <channel site="tvpassport.com" site_id="abc-wxlv-winston-salem-nc-hd/4719" lang="en" xmltv_id="WXLVTV481.us@HD">ABC (WXLV) Winston-Salem, NC HD</channel>
   <channel site="ontvtonight.com" site_id="us#69025395/wxtv-hdtv-univision-41" lang="en" xmltv_id="WXTVDT681.us@HD">WXTV HDTV Univision 41</channel>
-  <channel site="tvpassport.com" site_id="fox-wxtx-columbus-ga-hd/6497" lang="en" xmltv_id="WXTX541.us@HD">FOX (WXTX) Columbus, GA HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wxxa-albany-ny-hd/3705" lang="en" xmltv_id="WXXATV231.us@HD">FOX (WXXA) Albany, NY HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wyfx-youngstown-oh-hd/7152" lang="en" xmltv_id="WYFXLD621.us@HD">FOX (WYFX) Youngstown, OH HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-wymt-hazard-ky-hd/6117" lang="en" xmltv_id="WYMTTV571.us@HD">CBS (WYMT) Hazard, KY HD</channel>
-  <channel site="tvpassport.com" site_id="cbs-wyou-scranton-pa-hd/7535" lang="en" xmltv_id="WYOU221.us@HD">CBS (WYOU) Scranton, PA HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69024693/wxxa-hdtv" lang="en" xmltv_id="WXXATV231.us@HD">WXXA HDTV</channel>
+  <channel site="ontvtonight.com" site_id="us#69025264/wyou-hdtv" lang="en" xmltv_id="WYOU221.us@HD">WYOU HDTV</channel>
   <channel site="ontvtonight.com" site_id="us#4044136931/wyou-ion-mystery" lang="en" xmltv_id="WYOU222.us@SD">WYOU ION Mystery</channel>
   <channel site="ontvtonight.com" site_id="us#5739936960/wyou-cozi-tv" lang="en" xmltv_id="WYOU224.us@SD">WYOU COZI TV</channel>
-  <channel site="tvpassport.com" site_id="fox-wyzz-bloomington-il-hd/4598" lang="en" xmltv_id="WYZZTV431.us@HD">FOX (WYZZ) Bloomington, IL HD</channel>
-  <channel site="tvpassport.com" site_id="fox-wzaw-wausau-wi-hd/6373" lang="en" xmltv_id="WZAWLD331.us@HD">FOX (WZAW) Wausau, WI HD</channel>
-  <channel site="tvpassport.com" site_id="metv-wzaw-ld2-wausau-wi/17310" lang="en" xmltv_id="WZAWLD332.us@SD">MeTV (WZAW-LD2) Wausau, WI</channel>
   <channel site="ontvtonight.com" site_id="us#298762267/wzme-metv" lang="en" xmltv_id="WZME491.us@SD">WZME MeTV+</channel>
-  <channel site="tvpassport.com" site_id="fox-wztv-nashville-tn-hd/6727" lang="en" xmltv_id="WZTV171.us@HD">FOX (WZTV) Nashville, TN HD</channel>
+  <channel site="ontvtonight.com" site_id="us#69023188/wztv-hdtv" lang="en" xmltv_id="WZTV171.us@HD">WZTV HDTV</channel>
   <channel site="tvpassport.com" site_id="abc-wzzm-grand-rapids-mi-hd/9335" lang="en" xmltv_id="WZZM131.us@HD">ABC (WZZM) Grand Rapids, MI HD</channel>
   <channel site="programme-tv.net" site_id="warner-tv-403" lang="fr" xmltv_id="WarnerTV.fr@SD">Warner TV</channel>
   <channel site="tv.sfr.fr" site_id="2040" lang="fr" xmltv_id="WarnerTVNext.fr@SD">Warner TV Next</channel>
@@ -1811,7 +1600,7 @@
   <channel site="tvpassport.com" site_id="weathernation/13501" lang="en" xmltv_id="WeatherNation.us@SD">WeatherNation</channel>
   <channel site="tvhebdo.com" site_id="wild/WILD" lang="fr" xmltv_id="WildTV.ca@SD">Wild</channel>
   <channel site="plex.tv" site_id="66fbf9cf128ab3f65b259bcb" lang="en" xmltv_id="WillowSports.us@SD">Willow Sports</channel>
-  <channel site="plex.tv" site_id="630fa9e577ec3866def38fa2" lang="en" xmltv_id="WomensSportsNetwork.us@SD">Women&apos;s Sports Network</channel>
+  <channel site="pluto.tv" site_id="686d8dd294a028da3ac59566" lang="en" xmltv_id="WomensSportsNetwork.us@SD">Women&apos;s Sports Network</channel>
   <channel site="plex.tv" site_id="68b9f334fc12601028c5651e" lang="en" xmltv_id="WorldBilliards.pl@SD">World Billiards TV</channel>
   <channel site="tvpassport.com" site_id="pbs-world/10214" lang="en" xmltv_id="WorldChannel.us@SD">PBS World</channel>
   <channel site="worldfishingnetwork.com" site_id="#" lang="en" xmltv_id="WorldFishingNetwork.us@SD">World Fishing Network</channel>
@@ -1826,7 +1615,6 @@
   <channel site="zee5.com" site_id="0-9-9z5825786" lang="en" xmltv_id="ZeeOne.uk@UK">Zee One</channel>
   <channel site="zee5.com" site_id="0-9-channel_1017420475" lang="en" xmltv_id="ZeeTVCanada.ca@SD">Zee TV HD Canada</channel>
   <channel site="sky.com" site_id="GB#1016" lang="en" xmltv_id="ZeeTVUK.uk@HD">Zee TV HD</channel>
-  <channel site="zee5.com" site_id="0-9-channel_1586895760" lang="en" xmltv_id="ZeeTVUSA.us@SD">Zee TV USA</channel>
   <channel site="tvhebdo.com" site_id="zest/ZESTE" lang="fr" xmltv_id="Zeste.ca@SD">Zeste</channel>
   <channel site="ziggogo.tv" site_id="NL_000154_020078" lang="en" xmltv_id="Zing.uk@SD">Zing</channel>
   <channel site="tvhebdo.com" site_id="myst/ADDIK" lang="fr" xmltv_id="addikTV.ca@SD">addikTV</channel>
@@ -1835,7 +1623,7 @@
   <channel site="beinsports.com" site_id="67DD49E9-E3A2-4B3A-94B8-88C620A4DFB1" lang="en" xmltv_id="beIN4K.qa@SD">beIN 4K</channel>
   <channel site="elcinema.com" site_id="1309" lang="en" xmltv_id="beINDrama1.qa@SD">beIN Drama</channel>
   <channel site="elcinema.com" site_id="1322" lang="en" xmltv_id="beINMovies1Premiere.qa@SD">BEIN MOVIES PRE...</channel>
-  <channel site="bein.com" site_id="entertainment#2" lang="en" xmltv_id="beINMovies2Action.qa@SD">beINMOVIES2</channel>
+  <channel site="elcinema.com" site_id="1323" lang="en" xmltv_id="beINMovies2Action.qa@SD">BEIN MOVIES ACTION</channel>
   <channel site="bein.com" site_id="entertainment#3" lang="en" xmltv_id="beINMovies3Drama.qa@SD">beINMOVIES3</channel>
   <channel site="bein.com" site_id="entertainment#4" lang="en" xmltv_id="beINMovies4Family.qa@SD">beINMOVIES4</channel>
   <channel site="tv.sfr.fr" site_id="2756" lang="fr" xmltv_id="beINMoviesTurk.tr@SD">BEIN MOVIES</channel>
@@ -1843,11 +1631,11 @@
   <channel site="beinsports.com" site_id="5223E3D7-FB4E-4155-885A-9165996B22FA" lang="en" xmltv_id="beINSPORTSXTRAenEspanol.us@SD">beIN SPORTS XTRA ñ</channel>
   <channel site="tvhebdo.com" site_id="beis/BEIS" lang="fr" xmltv_id="beINSports.qa@Canada">Be In Sports</channel>
   <channel site="canalplus.com" site_id="#381" lang="fr" xmltv_id="beINSports1.qa@France">BEIN SPORTS 1</channel>
-  <channel site="programme-tv.net" site_id="bein-sports-2-184" lang="fr" xmltv_id="beINSports2.qa@France">beIN SPORTS 2</channel>
+  <channel site="canalplus.com" site_id="#384" lang="fr" xmltv_id="beINSports2.qa@France">BEIN SPORTS 2</channel>
   <channel site="programme-tv.net" site_id="bein-sports-3-265" lang="fr" xmltv_id="beINSports3.qa@France">beIN SPORTS 3</channel>
-  <channel site="bein.com" site_id="sports#4" lang="en" xmltv_id="beINSports4.qa@MENA">beINSPORT4</channel>
+  <channel site="visionplus.id" site_id="00000000000000000125" lang="en" xmltv_id="beINSports4.qa@MENA">beIN SPORTS 4</channel>
   <channel site="bein.com" site_id="sports#26" lang="en" xmltv_id="beINSports4KHDR.qa">beINSPORTS4KHDR</channel>
-  <channel site="bein.com" site_id="sports#5" lang="en" xmltv_id="beINSports5.qa@MENA">beINSPORTS5</channel>
+  <channel site="visionplus.id" site_id="00000000000000000126" lang="en" xmltv_id="beINSports5.qa@MENA">beIN SPORTS 5</channel>
   <channel site="bein.com" site_id="sports#6" lang="en" xmltv_id="beINSports6.qa@MENA">beINSPORTS6</channel>
   <channel site="bein.com" site_id="sports#7" lang="en" xmltv_id="beINSports7.qa@MENA">beINSPORTS7</channel>
   <channel site="bein.com" site_id="sports#8" lang="en" xmltv_id="beINSports8.qa@MENA">beINSPORTS8</channel>
