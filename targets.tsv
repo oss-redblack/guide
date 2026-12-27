@@ -131,17 +131,16 @@ ABX.be	ABX.be|TS: ABX ᴿᴬᵂ
 ABXPLORE.be	ABXPLORE|BE: ABXPLORE 4K
 ACC.Digital.Network.us2	ACC Digital Network|PRIME: ACC DIGITAL NETWORK ᴿᴬᵂ|RK: ACC DIGITAL NETWORK ᴿᴬᵂ
 ACC.Network.us2	ACC Network|TV: ACC NETWORK ᴿᴬᵂ
+ACCDigitalNetwork.us	US - ACC Digital Network|AT&T: ACC DIGITAL NETWORK ᴿᴬᵂ
 ACCNetwork.us	US - ACC NETWORK|US: ACC NETWORK HD
 ACTION!(VIZCKBK).us	ACTION!|AT&T: ION ᴿᴬᵂ
 ADDIK(ADDIK).ca	ADDIK|CA: ADDIK TV|CA FR: ADDIK TV HD
 AFNNews.us	US - AFN News|AT&T: FOX NEWS ᴿᴬᵂ
 ALF(ALF).us	ALF|PRIME: ALF ᴿᴬᵂ
-AMC+.us2	AMC+|AT&T: AMC + ᴿᴬᵂ
-AMC.HD.us2	AMC HD|PRIME: AMC ᴿᴬᵂ|PRIME: AMC + ᴿᴬᵂ
+AMC.HD.us2	AMC HD|PRIME: AMC ᴿᴬᵂ|RK: AMC ᴿᴬᵂ
 AMC.ca	CA - AMC|CA: AMC
 AMC.us	US - AMC|US: AMC HD|LA: AMC
 AMCCUPID(AMCCUPID).uk	AMC CUPID|UK: AMC 4K ◉|UK: AMC + 4K
-AMCPlus.us	US - AMCPLUS|US: AMC PLUS
 AMCReality(AMCREAL).uk	AMC Reality|UK: CBS REALITY ◉
 AMCThrillers(AMCRSH).us	AMC Thrillers|PRIME: AMC THRILLERS ᴿᴬᵂ|RK: AMC THRILLERS ᴿᴬᵂ
 AMCThrillers.us	US - AMC Thrillers|US: AMC THRILLERS 4K
@@ -152,15 +151,17 @@ AMITvEast.ca	AMITV EAST.ca|CA: FAMILY EAST
 APTN.ca	CA - APTN|CA: APTN|CA EN: APTN HD (CA)
 ARTE(ARTEGRH).fr	ARTE|VIP: ARTE ᴿᴬᵂ|FR: ARTE HEVC
 ASPiRE.HD.us2	ASPiRE HD|TV: ASPIRE (HD) ᴿᴬᵂ
-ASTV.fr	ASTV|AF: PACIS TV|AF: SSM TV
+ASPiRE.us	US - ASPiRE|US: ASPIRE HD|AT&T: ASPIRETV ᴿᴬᵂ
 ATN.uk	UK - ATN|UK: ATN ◉
 ATNMusicChannel(ATNMTVI).ca	ATN Music Channel|CA EN: OLYMPIC CHANNEL ᴿᴬᵂ
 ATNNews(ATNEWS).us	ATN News|AT&T: HUM NEWS ᴿᴬᵂ|AT&T: KNOCK NEWS ᴿᴬᵂ
 ATNNews18(ATNNW18).us	ATN News 18|AT&T: NEWS18 ᴿᴬᵂ
 ATNSports(ATNSPRT).ca	ATN Sports|CA EN: SPORTSMAN HD
 ATRESseries.us	US - A3 Series|AT&T: A3 SERIES ᴿᴬᵂ
+AWE.A.Wealth.of.Entertainment.HD.us2	AWE A Wealth of Entertainment HD|US: A WEALTH OF ENTERTAINMENT (AWE)|AT&T: A WEALTH OF ENTERTAINMENT ᴿᴬᵂ
 AWE.Plus.us2	AWE Plus|PRIME: AWE PLUS ᴿᴬᵂ
 AWE.us	US - AWE|US: AWE HD
+AWEPlus.us	US - AWE Plus|AT&T: AWE PLUS ᴿᴬᵂ
 AXS.TV.us2	AXS TV|TV: AXS TV ᴿᴬᵂ
 AXSTV.us	US - AXS TV|US: AXS TV HD
 AXSTVNOW.us	US - AXS TV NOW|US: AXS TV NOW
@@ -177,12 +178,10 @@ ActionNewsJax(WJAXSTR).us	Action News Jax|PRIME: ACTION NEWS JAX (CBS47 / FOX30)
 AdithyaTV(ADTYA).us	Adithya TV|AT&T: DIYA TV ᴿᴬᵂ
 AdultSwim(ADSM).ca	Adult Swim|PRIME: ADULT SWIM ᴿᴬᵂ|CA EN: ADULT SWIM HD
 AdultSwim(IPFeed)(ASIP).us	Adult Swim (IP Feed)|US: ADULT SWIM HD
-Africa.24.fr	Africa 24|FR: AFRICA 24
-AfricaChannel.us	US - Africa Channel|AT&T: TRIBECA CHANNEL ᴿᴬᵂ
-Africable.fr	FR - Africâble|AF: AFRICABLE
 AghaniAghani(AGHNI2).us	Aghani Aghani|AT&T: AGHANI AGHANI ᴿᴬᵂ
 AghapyTV(AGHAPY).us	Aghapy TV|LA: PARAGUAY TV
 Air.and.Space.us2	Air and Space|US: GAVIN AND STACEY 4K
+AirAndSpaceChannel.us	US - Air & Space Channel|AT&T: AIR & SPACE CHANNEL ᴿᴬᵂ
 AkaalChannel(AKAAL).uk	Akaal Channel|UK: TRAVEL CHANNEL ◉
 Al.Jazeera.HD.be	Al Jazeera HD|BE-VIP: AL JAZEERA ENGLISH ᴿᴬᵂ
 AlArabiya(ARABIYA).us	Al Arabiya|AT&T: AL ARABIYA BUSINESS ᴿᴬᵂ
@@ -193,6 +192,7 @@ AlEkhbariya(ALEKH).us	Al Ekhbariya|AT&T: AL EKHBARIYA ᴿᴬᵂ
 AlHadathNews(HADATH).us	Al Hadath News|AT&T: AL HADATH ᴿᴬᵂ
 AlJazeera(ALJAZ).fr	Al Jazeera|VIP: AL JAZEERA ENG
 AlJazeera(ALJAZ).uk	Al Jazeera|UK: AL JAZEERA EN HD ◉
+AlJazeera.us	US - Al Jazeera|US: AL JAZEERA ENGLISH|AT&T: AL JAZEERA ARABIC ᴿᴬᵂ
 AlJazeeraEnglish(ALJSTR).us	Al Jazeera English|AT&T: AL JAZEERA ENGLISH ᴿᴬᵂ
 AlMaghrabiyaHD(ALMAGHD).us	Al Maghrabiya HD|AT&T: AL ARABIYA ᴿᴬᵂ
 AlMamlaka(ALMAM).us	Al Mamlaka|AT&T: AL MAMLAKA ᴿᴬᵂ
@@ -205,16 +205,15 @@ AllDayDrama(PPLUSDRAMA).us	All Day Drama|PRIME: ALL DAY DRAMA ᴿᴬᵂ
 AllRealityWEtv(WEREAL).us	All Reality WE tv|PRIME: ALL REALITY WE TV ᴿᴬᵂ|RK: ALL REALITY WE TV ᴿᴬᵂ
 AllWeddingsbyWEtv.us	US - All Weddings by WEtv|AT&T: ALL WEDDINGS WE TV ᴿᴬᵂ
 AlmajdHolyQuran(ALHQN).us	Almajd Holy Quran|AT&T: ALMAJD HOLY QURAN ᴿᴬᵂ
-AlticeStudio.fr	FR - Altice Studio|FR: ALTICE STUDIO HEVC
 AltitudeSports.us	US - Altitude Sports|US: ALTITUDE SPORTS HD
 AltitudeSports2.us	US - Altitude Sports 2|US: ALTITUDE SPORTS 2 HD
 AlwaysChristmas(XMASALL).us	Always Christmas|PRIME: ALWAYS CHRISTMAS ᴿᴬᵂ
 AlwaysFunny(ALWFV).us	Always Funny|PRIME: ALWAYS FUNNY ᴿᴬᵂ|TV: ALWAYS FUNNY ᴿᴬᵂ
 AlwaysFunny.us	US - Always Funny|TUBI: ALWAYS FUNNY ᴿᴬᵂ
 AmasianTV(AMASTV).us	Amasian TV|AT&T: AMASIAN TV ᴿᴬᵂ
-AmazonMovies.us	US - Amazon Movies|24/7: AMAZING STORIES
 America'sDumbestCriminals(XMVADC).us	America's Dumbest Criminals|PRIME: AMERICA'S DUMBEST CRIMINALS ᴿᴬᵂ
 America'sFunniestHomeVideos(AFHV2).us	America's Funniest Home Videos|TV: AMERICA'S FUNNIEST HOME VIDEOS ᴿᴬᵂ
+America'sGotTalent(XMVAGT).us	America's Got Talent|AT&T: AMERICA'S GOT TALENT ᴿᴬᵂ|TV: AMERICA'S GOT TALENT ᴿᴬᵂ
 America'sTestKitchen(COMATK).us	America's Test Kitchen|PRIME: AMERICA'S TEST KITCHEN ᴿᴬᵂ|RK: AMERICA'S TEST KITCHEN ᴿᴬᵂ
 American.Heroes.Channel.HD.us2	American Heroes Channel HD|TV: AMERICAN HEROES ᴿᴬᵂ
 AmericanClassics(XALAMCL).us	American Classics|PRIME: AMERICAN GLADIATORS ᴿᴬᵂ
@@ -223,6 +222,7 @@ AmericanHeroesChannel.ca	CA - AHC|CA: AHC
 AmericasVoice(VIZAMRV).us	Americas Voice|RK: AMERICA'S VOICE ᴿᴬᵂ
 America’s.Test.Kitchen.us2	America’s Test Kitchen|TUBI: AMERICA'S TEST KITCHEN ᴿᴬᵂ|AT&T: AMERICA'S TEST KITCHEN ᴿᴬᵂ
 AmoresVerdaderos(AMOVE).us	Amores Verdaderos|RK: CRÍMENES VERDADEROS ᴿᴬᵂ
+Amorreal(AMORR).us	Amor real|AT&T: AMOR REAL ᴿᴬᵂ
 AnHuiTV(ANHTV).us	An Hui TV|AT&T: HUM TV ᴿᴬᵂ
 AngerManagement.us	US - Anger Management|TUBI: ANGER MANAGEMENT ᴿᴬᵂ|AT&T: ANGER MANAGEMENT ᴿᴬᵂ
 AngersSCO.fr	FR - Angers SCO|FR: ANGELO ᴿᴬᵂ
@@ -235,7 +235,7 @@ AnimalPlanet.us	US - Animal Planet|US: ANIMAL PLANET HD|LA: ANIMAL PLANET HD
 AnimalPlanetPacific.us	US - ANIMAL PLANET WEST|US: ANIMAL PLANET WEST HD
 Animation+.us	US - Animation+|AT&T: Z NATION ᴿᴬᵂ
 Animaux(ANIMX).fr	Animaux|VIP: ANIMAUX ᴴᴰ|FR: ANIMAUX HEVC
-AntenneA.fr	FR - Antenne A|AF:  ANTENNE A
+AntennaTV.us	US - ANTENNA TV|US: ANTENNA TV
 AntiquesRoadshowUK(ARUK).us	Antiques Roadshow UK|PRIME: ANTIQUES ROADSHOW UK ᴿᴬᵂ|RK: ANTIQUES ROADSHOW UK ᴿᴬᵂ
 AntiquesRoadtrip(ART).us	Antiques Roadtrip|PRIME: ANTIQUES ROAD TRIP ᴿᴬᵂ
 AquíyAhora(AYAA).us	Aquí y Ahora|PRIME: AQUI Y AHORA ᴿᴬᵂ
@@ -252,6 +252,7 @@ ArtAmerica(ARTAMER).us	Art America|AT&T: WAPA AMERICA ᴿᴬᵂ
 Arte.Allemand.fr	Arte Allemand|VIP: ARTE ALLEMAND ᴴᴰ
 Arte.fr	Arte|VIP: ARTE ᴴᴰ
 ArteBelgique.be	BE - Arte Belgique|BE: ARTE BELGIQUE HD
+AssembléeNationaleHD(ANATHD).ca	Assemblée Nationale HD|CA FR: LE CANAL DE L ASSEMBLEE
 AtHomewithFamilyHandyman(ATHFHM).us	At Home with Family Handyman|PRIME: AT HOME WITH FAMILY HANDYMAN ᴿᴬᵂ|RK: AT HOME WITH FAMILY HANDYMAN ᴿᴬᵂ
 AtHomewithFamilyHandyman.us	US - At Home with Family Handyman|AT&T: AT HOME WITH FAMILY HANDYMAN ᴿᴬᵂ
 AtlantaNewsFirstWANF.us	US - Atlanta News First WANF Atlanta GA|TV: ATLANTA, GA WANF IND 46 A3 HD ATLANTA ᶜᶦᵗʸ ᴿᴬᵂ
@@ -264,7 +265,6 @@ AutoMotorSport.HD.be	AutoMotorSport HD|BE-VIP: AUTOMOTORSPORT ᴿᴬᵂ
 Automoto(AUTOM).be	Automoto|BE: AUTOMOTO 4K|BE: AUTOMOTO HD  ◉
 AxMen(AXMNINT).uk	Ax Men|PRIME: AX MEN ᴿᴬᵂ
 AxMen(VIZAXM).us	Ax Men|PRIME: AX MEN ᴿᴬᵂ|RK: AX MEN ᴿᴬᵂ
-AyozatTV.uk	UK - Ayozat TV|UK: Ayozat TV
 AztecaInternacional(AZINTL).us	Azteca Internacional|RK: AZTECA INTERNACIONAL ᴿᴬᵂ
 AztecaInternacional.us	US - Azteca Internacional|AT&T: TELEMICRO INTERNACIONAL ᴿᴬᵂ|AT&T: TV ESPAÑOLA INTERNACIONAL ᴿᴬᵂ
 B4UMusic(B4UMUSV).uk	B4U Music|UK: 4 MUSIC
@@ -376,7 +376,6 @@ BBCTwo.uk	UK - BBC Two|UK: BBC 2 HD ◉|UK: BBC 2 4K ◉
 BBCTwoEngland.uk	UK - BBC Two England|UK: BBC TWO ENGLAND ᴿᴬᵂ
 BBCTwoNIHD(BBC2NIV).uk	BBC Two NI HD|UK: BBC TWO NI ᴿᴬᵂ
 BBCWorldNews.ca	CA - BBC WORLD NEWS|CA: BBC WORLD NEWS|CA EN: BBC WORLD NEWS HD
-BBCWorldNews.us	US - BBC WORLD NEWS|US: BBC WORLD NEWS|LA: BBC WORLD NEWS
 BBLACK.Caribbean.fr	BBLACK Caribbean|FR: BBLACK CARIBBEAN
 BE.1.be	BE 1|BE: BE 1 4K ◉
 BEINMOVIES.fr	FR - BEIN MOVIES|FR: BEIN KDS ᴿᴬᵂ
@@ -413,11 +412,14 @@ BabyFirst.us	US - BABY FIRST|US: BABY FIRST HD
 BabyShark(VIZBBSK).us	Baby Shark|RK: BABY SHARK TV ᴿᴬᵂ
 BabyTV(BABYTV).uk	Baby TV|UK: BABY TV ᴿᴬᵂ|UK: BABY TV 4K
 BabyTV.uk	UK - Baby TV|UK; Baby TV HEVC 4K
+BabyTV.us	US - BABY TV|US: BABY TV HD|LA: BABY TV
+BabyTVEspanol.us	US - BabyTV Español|AT&T: BABYTV ESPAÑOL ᴿᴬᵂ
 BadGirlsClub(BGCL).us	Bad Girls Club|PRIME: BAD GIRLS CLUB ᴿᴬᵂ|RK: BAD GIRLS CLUB ᴿᴬᵂ
 BadenTV(BADEN).fr	Baden TV|AF: MANDE TV
-Bahia.TV.fr	Bahia TV|FR: TAHITI TV 4K
+BallySPortsSoCal.us	US - FanDuel Sports Network SoCal|US: BALLY SPORTS SOCAL HD
+BallySportsNewOrleans.us	US - FanDuel Sports Network New Orleans|US: BALLY SPORTS NEW ORLEANS HD
 Bandamax.us	US - BANDAMAX|US: BATMAN 4K
-BarRescue(PTVBAR).us	Bar Rescue|US: BAR RESCUE 4K|24/7: BAR RESCUE
+BarRescue(PTVBAR).us	Bar Rescue|US: BAR RESCUE 4K
 BarkTV(BARK).ca	Bark TV|CA: VRAK TV
 BarkTV(BARK).us	Bark TV|RK: SPARK TV ᴿᴬᵂ
 Be1+1h.be	BE - Be 1+1h|BE: BE 1 +1 4K ◉
@@ -442,14 +444,11 @@ BigBrotherCamera1.us	US - Big Brother Camera 1|US: BIG BROTHER 1 4K
 BigBrotherCamera2.us	US - Big Brother Camera 2|US: BIG BROTHER 2 4K
 BigBrotherCamera3.us	US - Big Brother Camera 3|US: BIG BROTHER 3 4K
 BigBrotherCamera4.us	US - Big Brother Camera 4|US: BIG BROTHER 4 4K
-BigBrotherClassics(BBCLASS).us	Big Brother Classics|24/7: BIG BROTHER
 BigBrotherQuadView(CelebrityBigBrotherLiveFeed5)(BBQV5).us	Big Brother Quad View (Celebrity Big Brother Live Feed 5)|US: BIG BROTHER QUAD VIEW 4K
 BigTen.us	US - Big Ten Network|US: BIG TEN NETWORK HD
 BigTen2.us	US - Big Ten Network 2|US: TVG NETWORK 2
 BillboardTV(BLBRDTV).us	Billboard TV|AT&T: BILLIARD TV ᴿᴬᵂ
 Billiard.TV.us2	Billiard TV|PRIME: BILLIARD TV ᴿᴬᵂ|TV: BILLIARD TV ᴿᴬᵂ
-BilliardTV.us	US - Billiard TV|US: BILLIARD TV
-Billiards(BILLSKY).us	Billiards|US: BALLARD ᴿᴬᵂ
 BingeTV.us	US - Binge TV|AT&T: BINGETV ᴿᴬᵂ
 BionicWoman(XAZBW).uk	Bionic Woman|PRIME: BIONIC WOMAN ᴿᴬᵂ
 BizarreFoodswithAndrewZimmern(WBTVBFZ).us	Bizarre Foods with Andrew Zimmern|PRIME: BIZARRE FOODS WITH ANDREW ZIMMERN ᴿᴬᵂ|RK: BIZARRE FOODS WITH ANDREW ZIMMERN ᴿᴬᵂ
@@ -465,7 +464,7 @@ BloombergOriginals(BLQUANZ).us	Bloomberg Originals|PRIME: BLOOMBERG ORIGINALS �
 BloombergOriginals.us	US - Bloomberg Originals|TUBI: BLOOMBERG ORIGINALS ᴿᴬᵂ
 BloombergTV(DBLMIS).us	Bloomberg TV|PRIME: BLOOMBERG TV+ ᴿᴬᵂ|TV: BLOOMBERG TV ᴿᴬᵂ
 BloombergTVHD(UK)(BLOMUK).uk	Bloomberg TV HD (UK)|PRIME: BLOOMBERG TV+ ᴿᴬᵂ
-Bonanza-BilliesTV(BONBITV).us	Bonanza-Billies TV|US: BONANZA 4K|US: 24/7 BONANZA
+Bonanza-BilliesTV(BONBITV).us	Bonanza-Billies TV|US: BONANZA 4K
 BondiRescue(BNDIRSC).uk	Bondi Rescue|PRIME: BONDI RESCUE ᴿᴬᵂ
 BondiRescue(Independent)(BNDRSC).us	Bondi Rescue|PRIME: BONDI RESCUE ᴿᴬᵂ
 Boomerang(BOOMF).fr	Boomerang|PRIME: BOOMERANG ᴿᴬᵂ|VIP: BOOMERANG ᴴᴰ
@@ -481,6 +480,7 @@ BounceXL.us	US - Bounce XL|US: BOUNCE XL
 BravesVision.us	US - BravesVision|LA: CUBAVISION
 Bravo.HD.us2	Bravo HD|TV: BRAVO ᴿᴬᵂ
 Bravo.ca	CA - Bravo|CA: BRAVO
+Bravo.us	US - BRAVO|US: BRAVO HD|US: NBC BRAVO (EAST) (D) ᴿᴬᵂ
 BravoCanada(BRAVOC).ca	Bravo Canada|PRIME: BRAVO ᴿᴬᵂ
 BravoPacific.us	US - BRAVO WEST|US: BRAVO WEST HD|US: BRAVO EAST HD
 BravoVault(BRVVLT).us	Bravo Vault|PRIME: BRAVO VAULT ᴿᴬᵂ|RK: BRAVO VAULT ᴿᴬᵂ
@@ -511,9 +511,10 @@ CANAL+LIVE.8.fr	CANAL+LIVE 8|VIP: CANAL+ LIVE 8 ᴿᴬᵂ|FR: CANAL+ LIVE 8 ᴿ�
 CANAL+LIVE.9.fr	CANAL+LIVE 9|VIP: CANAL+ LIVE 9 ᴿᴬᵂ|FR: CANAL+ LIVE 9 ᴿᴬᵂ
 CANAL+PREMIERLEAGUE.fr	FR - CANAL+ PREMIER LEAGUE|FR: CANAL+ PREMIER LEAGUE ᴿᴬᵂ
 CANAL+SPORT360.fr	FR - CANAL+ SPORT 360|FR: CANAL+ SPORT 360 ᴿᴬᵂ
-CANAL+TOP14.fr	FR - CANAL+ TOP 14|FR: CANAL TOP 14 HEVC
+CARACOL.INTERNATIONAL.us2	CARACOL INTERNATIONAL|AT&T: CARACOL TV INTERNACIONAL ᴿᴬᵂ
 CASA.ca	CA - CASATV|CA FR: ARTV
 CASAHD(CASATV).ca	CASA HD|CA FR: CASA|CA FR: CASA HD
+CAYTV.ca	YTV EAST HD.ca|CA EN: YTV EAST HD
 CBBC(CBBC).uk	CBBC|UK: CBBC 4K ◉
 CBCCalgary(CBC)(CBRT).ca	CBC Calgary|CA: CBC CALGARY
 CBCCalgary.ca	CBC CALGARY HD CBRT.ca|CA EN: CBC CALGARY HD
@@ -525,13 +526,13 @@ CBCMontreal-CBMT.ca	CA - CBC MONTREAL|CA: CBC MONTREAL
 CBCNEWS(VIZCBCN).us	CBC NEWS|PRIME: CBC NEWS ᴿᴬᵂ|RK: CBC NEWS ᴿᴬᵂ
 CBCNewsNetwork(CBNEWS).ca	CBC News Network|CA: CBC NEWS
 CBCOttawa(CBC)(CBOT).ca	CBC Ottawa|CA: CBC OTTAWA
-CBCPrinceEdwardIsland-CBCT.ca	CA - CBC Charlottetown Prince Edward Island|CA EN: CBC CHARLOTTETOWN (HD)
+CBCPrinceEdwardIsland-CBCT.ca	CA - CBC Charlottetown, Prince Edward Island|CA EN: CBC CHARLOTTETOWN (HD)
 CBCREGINAHD.ca	CBC REGINA HD.ca|CA EN: CBC REGINA(HD)
 CBCStJohnS.ca	CBC ST JOHNS HD CBNT.ca|CA EN: CBC ST JOHN'S (HD)
 CBCTelevisionWindsor9.ca	CBC WINDSOR HD CBET.ca|CA EN: CBC WINDSOR NEWS HD
 CBCToronto(CBC)(CBLT).ca	CBC Toronto|CA: CBC TORONTO
 CBCTorontoON.ca	CBC TORONTO HD CBLT.ca|CA EN: CBC TORONTO HD
-CBCWinnipeg(CBC)(CBWT).ca	CBC Winnipeg|CA EN: CTV WINNIPEG HD
+CBCVancouver(CBC)(CBUT).ca	CBC Vancouver|CA: CBC VANCOUVER
 CBCWinnipeg.ca	CBC WINNIPEG HD CBWT.ca|CA EN: CBC WINNIPEG HD
 CBCYELLOWKNIFEHD.ca	CBC YELLOWKNIFE HD CFYK.ca|CA EN: CBC YELLOWKNIFE
 CBS.Justice.uk	CBS Justice|UK: CBS JUSTICE ◉
@@ -679,31 +680,29 @@ CBSWWTV.us	US - CBS WWTV Cadillac Traverse City MI|US: CBS 9 (WWTV) CADILLAC HD
 CBSWXVT.us	US - CBS WXVT Cleveland MS|TV: GREENWOOD-GREENVILLE, MS WXVT CBS 15 A3 HD TAMPA ᶜᶦᵗʸ ᴿᴬᵂ
 CBSWYMT.us	US - CBS WYMT Hazard KY|US: CBS 57 (WYMT-DT) HAZARD HD
 CBSWYOU.us	US - CBS WYOU Wilkes-Barre PA|US: CBS 22 (WYOU) SCRANTON HD
+CBUFT-DT(SRC)(CBUFTDT).ca	CBUFT-DT|CA FR: ICI VANCOUVER
 CCTVOperaChannel(CCOPR).us	CCTV Opera Channel|RK: TVOAI CHANNEL ᴿᴬᵂ
 CDIRECT.fr	CDIRECT|AF: CDIRECT
+CFAP(NOOVO)(CFAP).ca	CFAP|CA FR: NOOVO V-TELE HD
 CFAP-DT(NOOVO)(CFAPDT).ca	CFAP-DT|CA FR: APTN
-CFCNL-DT(CTV)(CFCNLDT).ca	CFCNL-DT|CA FR: CANAL D HD
 CFPLAChannelLondon.ca	CTV 2 LONDON HD CFPL.ca|CA EN: CTV2 LONDON HD(R)
 CFRB(CFRB).ca	CFRB|CA FR: BET
-CFRS(NOOVO)(CFRS).ca	CFRS|CA FR: RDS|CA FR: RDS HD
+CGTN.ca	CA - CGTN|CA FR: CGTN
 CGTNDocumentaryHD(CGTNDEU).uk	CGTN Documentary HD|UK: 24/7 NETFLIX DOCUMENTARY 4K
 CHCH(Independent)(CHCH).ca	CHCH|CA: CHCH
 CHEKVancouverIslandBC.ca	CHEK VANCOUVER.ca|CA EN: CBC VANCOUVER HD
 CHSN.Chicago.Sports.Network.us2	CHSN Chicago Sports Network|US: NBC SPORTS CHICAGO (A) ᴿᴬᵂ
 CHSN.Plus.us2	CHSN Plus|US: NBC SPORTS CHICAGO PLUS (A) ᴿᴬᵂ
-CHSTV.uk	UK - CHSTV|UK: CHELSEA TV ᴴᴰ ◉
 CINEDEHORROR(CINEHOR).us	CINE DE HORROR|AT&T: CINE DE ORO ᴿᴬᵂ
 CINEEstrella(CINEES).us	CINE Estrella|RK: CINE ESTRELLATV ᴿᴬᵂ
 CINEVAULT.us2	CINEVAULT|PRIME: CINEVAULT ᴿᴬᵂ|RK: CINEVAULT ᴿᴬᵂ
 CINEVAULTWesterns.us	US - CINEVAULT Westerns|TUBI: CINEVAULT: WESTERNS ᴿᴬᵂ|AT&T: CINEVAULT WESTERNS ᴿᴬᵂ
 CINÉ+Family(CFAMSTR).fr	CINÉ+ Family|PRIME: CINE+ FAMILY ᴿᴬᵂ|VIP: CINE+ FAMILLY
 CINÉ+Festival(CFESTSTR).fr	CINÉ+ Festival|PRIME: CINE+ FESTIVAL ᴿᴬᵂ|VIP: CINE+ FESTIVAL
-CJAXFMRadio(CJAX).ca	CJAX FM Radio|CA FR: RDI HD
 CKSHDT.ca	ICI Estrie CKSH-DT.ca|CA FR: ICI TELE ESTRIE HD
+CKTM-DT(SRC)(CKTMDT).ca	CKTM-DT|CA FR: ICI TELE MAURICIE HD
 CLUB.RTL.be	CLUB RTL|BE: CLUB RTL|BE: CLUB RTL HD  ◉
 CMT.HD.us2	CMT HD|TV: CMT ᴿᴬᵂ
-CMT.ca	CA - CMT|CA: CMT CANADA
-CMT.us	US - CMT|US: CMT HD|AT&T: CMT ᴿᴬᵂ
 CMTV(CMTVPOR).ca	CMTV|CA EN: MTV HD
 CMTV(CMTVPOR).fr	CMTV|AF: LMTV
 CNBC(CNBCEU).fr	CNBC|VIP: CNBC
@@ -729,7 +728,6 @@ CPACFR.ca	CPAC FR.ca|CA FR: V  HD
 CPACFrench.ca	CA - CPAC FRENCH|CA: CPAC FRENCH
 CPACOttawa.ca	CPAC Ottawa.ca|CA EN: CBC OTTAWA HD
 CRTV(CRTVFR).fr	CRTV|AF: CRTV
-CRTV.fr	FR - CRTV|FR: CRTV NEWS HD
 CSI(PPLUSCSI).us	CSI|PRIME: CSI ᴿᴬᵂ|RK: CSI ᴿᴬᵂ
 CSPAN.us2	CSPAN|TV: CSPAN ᴿᴬᵂ
 CSPAN2.us2	CSPAN2|TV: CSPAN 2 ᴿᴬᵂ
@@ -737,7 +735,6 @@ CSPAN3.us	US - C-SPAN 3|US: C-SPAN 3 HD
 CSTAR(CSTAR).be	CSTAR|BE: CSTAR 4K
 CSTAR(CSTAR).fr	CSTAR|VIP: CSTAR ᴴᴰ|VIP: CSTAR HITS FRANCE
 CSTAR.be	CSTAR|TS: C STAR ᴿᴬᵂ
-CTN.us	US - CTN|LA: CGTN
 CTV2Ottawa-CHRO.ca	CA - CTV 2 OTTAWA|CA: CTV 2 OTTAWA
 CTV2WindsorON.ca	CTV 2 WINDSOR HD CHWI.ca|CA EN: CTV2 WINDSOR HD
 CTVCalgary(CTV)(CFCN).ca	CTV Calgary|CA EN: CTV CALARY NEWS
@@ -747,7 +744,6 @@ CTVHalifax-CJCH.ca	CA - CTV HALIFAX|CA EN: CTV HALIFAX
 CTVKITCHNERHD.ca	CTV KITCHNER HD.ca|CA EN: CTV KITCHENER HD
 CTVLETHBRIDGE.ca	CA - CTV LETHBRIDGE|CA: CTV LETHBRIDGE
 CTVMoncton-CKCW.ca	CA - CTV MONCTON|CA EN: CTV ATLENTIC (ATV MONCTON)
-CTVMovies(CTVMV).us	CTV Movies|US: 24/7 JCVD MOVIES
 CTVNature(NAT).ca	CTV Nature|CA: CTV NATURE CANADA
 CTVNewsChannel.ca	CA - CTV NEWS|CA: CTV News Edmonton HD|CA: CTV NEWS MONTREAL
 CTVSUDBURYHD.ca	CTV SUDBURY HD CICI.ca|CA EN: CTV Sudbury HD
@@ -757,6 +753,7 @@ CTVTimmins-CITO.ca	CA - CTV TIMMINS|CA: CTV Timmins HD
 CTVToronto(CTV)(CFTO).ca	CTV Toronto|CA: CTV TORONTO
 CTVTwo-Atlantic(CTV2)(ASN).ca	CTV Two - Atlantic|CA EN: CTV2 ATLANTIC HD
 CTVTwoBarrie.ca	CTV 2 BARRIE HD CKVR.ca|CA EN: CTV2 BARRIE HD
+CTVWINNIPEGHD.ca	CTV WINNIPEG HD CKY.ca|CA EN: CTV WINNIPEG HD
 CTVWild(CWLD).ca	CTV Wild|CA EN: CTV WILD HD
 CW.us2	CW|US: CW HD
 CWForever(CWF).us	CW Forever|PRIME: CW FOREVER ᴿᴬᵂ|RK: CW FOREVER ᴿᴬᵂ
@@ -769,9 +766,10 @@ CWKOCB.us	US - CW KOCB Oklahoma City OK|US: CW (KOCB)
 CWKPAXDT2.us	US - CW KPAX-DT2 Missoula MT|US: CW 8  HD [MISSOULA]
 CWKPXJ.us	US - CW KPXJ Shreveport LA|US: CW 21 SHREVEPORT LA (KPXJ) HD
 CWKQCA.us	US - CW KQCA Sacramento CA|US: CW SACRAMENTO HD
+CWKTLA.us	US - CW KTLA Los Angeles CA|US: KTLA LOS ANGELES HD
 CWKUNS.us	US - CW KUNS Seatle Tacoma WA|US: CW SEATTLE HD
 CWKWGN.us	US - CW KWGN Denver CO|US: CW 2 (KWGN) DERVER
-CWKYLXLD2.us	US - CW KYLX-LD2 Laredo TX|US: CW 13 HD [LAREDO]
+CWKYLXLD2.us	US - CW KYLX-LD2  Laredo TX|US: CW 13 HD [LAREDO]
 CWWBMM.us	US - CW WBMM Montgomery AL|US: CW 22 HD [MONTGOMERY]
 CWWCWG.us	US - CW WCWG Greensboro NC|US: CW 20 HD GREENSBORO/HIGH POINT/WINSTON-SALEM AREA
 CWWCWJ.us	US - CW WCWJ Jacksonville FL|US: CW 17 HD [JACKSONVILLE]
@@ -799,18 +797,19 @@ Canal+Series(CANSER).fr	Canal+ Series|VIP: CANAL+ SERIES ᴿᴬᵂ|FR: CANAL+ SE
 Canal+Sport(CANPSPO).fr	Canal+ Sport|VIP: CANAL+ SPORT ᴿᴬᵂ|FR: CANAL+ SPORT HEVC
 Canal+Sport360HD(CLPS360HD).fr	Canal+ Sport360 HD|FR: CANAL+SPORT360 HD
 Canal21.fr	FR - Canal 21|FR: CANAL 10
-CanalD(CANALD).ca	Canal D|CA: CANAL D
+CanalD(CANALD).ca	Canal D|CA: CANAL D|CA FR: CANAL D HD
 CanalEvasion(EVAS).ca	Canal Evasion|CA FR: EVASION HD
 CanalEvasion.ca	CA - ÉVASION|CA: EVASION
 CanalJHD(CANJHD).fr	Canal J HD|PRIME: CANAL J ᴿᴬᵂ|VIP: CANAL J ᴴᴰ
 CanalOnce.us	US - Canal Once|AT&T: CANAL ONCE ᴿᴬᵂ
+CanalSur.us	US - Canal Sur|AT&T: CANAL SUR ᴿᴬᵂ
 CanalVixUS(CAVIUS).us	Canal Vix US|RK: CANAL VIX ᴿᴬᵂ
 CanaleIV(CANIV).ca	Canale IV|CA EN: AMI TV HD
 Canela.TVClasicos(CACLAS).us	Canela.TV Clasicos|RK: CANELA.TV CLÁSICOS ᴿᴬᵂ
 Canela.TVDeportes(CADEPO).us	Canela.TV Deportes|RK: CANELA.TV DEPORTES ᴿᴬᵂ
 Canela.TVHollywoodyMas(CAHOMA).us	Canela.TV Hollywood y Mas|RK: CANELA.TV HOLLYWOOD Y MÁS ᴿᴬᵂ
 Canela.TVNarco-Drama(CANADR).us	Canela.TV Narco-Drama|RK: CANELA.TV NARCO-DRAMA ᴿᴬᵂ
-CarChase.us	US - Car Chase|US: ARCHER 4K|US: 24/7 ARCHER
+CarChase.us	US - Car Chase|US: ARCHER 4K
 Cartoon.Network.HD.us2	Cartoon Network HD|TV: CARTOON NETWORK ᴿᴬᵂ
 Cartoon.Netwrk.uk	Cartoon Netwrk|NOW: CARTOON NETWORK ᴿᴬᵂ|NOW: CARTOON NETWORK ᴴᴰ
 CartoonNetwork(CRTOON).uk	Cartoon Network|UK: CARTOON NETWORK 4K|UK: CARTOON NETWORK HEVC HD
@@ -823,10 +822,6 @@ Cartoonito(CRTONVM).uk	Cartoonito|UK: CARTOONITO
 Carwow(CARWOW).uk	Carwow|UK: 24/7 ARROW 4K
 CasoCerrado(CASOCER).us	Caso Cerrado|PRIME: CASO CERRADO ᴿᴬᵂ
 CatchyComedy.us	US - Catchy Comedy|US: CATCHY COMEDY HD
-CatholicTV.us	US - CatholicTV|AT&T: ¡HOLA! TV ᴿᴬᵂ
-CaughtinProvidence(CIPROV).us	Caught in Providence|RK: CAUGHT IN PROVIDENCE ᴿᴬᵂ
-Central(ACCNSAS).ca	Central|CA EN: TLC
-CentralEast(OCYKTN).ca	Central East|CA EN: YTV EAST HD
 CentroamericaTV.us	US - Centroamérica TV|AT&T: CENTROAMERICA TV ᴿᴬᵂ
 Challenge(CHALL).uk	Challenge|UK: CHALLENGE ◉
 Challenge.uk	Challenge|UK: CHALLENGE ◉
@@ -850,6 +845,7 @@ CheddarU(CHEDRSD).us	Cheddar U|TUBI: CHEDDAR ᴿᴬᵂ
 Cherie25.fr	FR - Chérie 25|VIP: CHERIE 25 ᴴᴰ|FR: Cherie 25 HEVC
 ChicagoSportsNetwork.us	US - Chicago Sports Network|US: CHICAGO SPORTS NETWORK 4K|TV: CHICAGO SPORTS NETWORK ᴿᴬᵂ
 ChicagoSportsNetworkPlus.us	US - Chicago Sports Network Plus|TV: CHICAGO SPORTS NETWORK PLUS ᴿᴬᵂ
+Choppertown.us	US - Choppertown|PRIME: CHOPPERTOWNTV ᴿᴬᵂ
 ChrisHansen'sTruBluCrimeNetwork(CHTBCN).us	Chris Hansen's TruBlu Crime Network|PRIME: CHRIS HANSEN'S TRUBLU CRIME NETWORK ᴿᴬᵂ
 Chérie.25.fr	Chérie 25|VIP: CHERIE 25 ᴿᴬᵂ
 Cine+ClassicHD(CINPCLAB).be	Cine+ Classic HD|BE: CINE+ C HD
@@ -857,11 +853,11 @@ Cine+ClassicHD(CINPCLH).fr	Cine+ Classic HD|PRIME: CINE+ CLASSIC ᴿᴬᵂ|VIP: 
 Cine+Club.fr	FR - Ciné+ Club|VIP: CINE+ CLUB|FR: CINE+ CLUB HEVC
 Cine+Emotion.fr	FR - Ciné+ Emotion|FR: CINE+ EMOTION HEVC|FR: CINE+ EMOTION 4K
 Cine+Famiz.fr	FR - Ciné+ Famiz|FR: CINE+ FAMIZ HEVC|FR: CINE+ Famiz 4K
-Cine+Festival.fr	FR - Ciné+ Festival|FR: CINE+FESTIVAL
 Cine+FrissonHD(CNFRIHD).fr	Cine+ Frisson HD|PRIME: CINE+ FRISSON ᴿᴬᵂ|VIP: CINE+ FRISSON
 Cine+Premier.fr	FR - Ciné+ Premier|FR: CINE PREMIER HEVC|FR: CINE+ Premier 4K
 Cine.Latino.US.us2	Cine Latino US|AT&T: CINELATINO ᴿᴬᵂ
 CineEstelar.us	US - Cine Estelar|TUBI: CINE ESTRELLATV ᴿᴬᵂ
+CineMAXPacific.us	US - CINEMAX WEST|PRIME: CINEMAX WEST ᴿᴬᵂ|US: CINEMAX WEST HD
 CinePop.ca	CA - CINEPOP|CA: CINEPOP
 CineRetro(CINEREA).us	Cine Retro|PRIME: CINE RETRO ᴿᴬᵂ
 CineRomántico(XMVCR).us	Cine Romántico|RK: CINE ROMANTICO ᴿᴬᵂ
@@ -869,15 +865,9 @@ CineSONY.us	US - CINE SONY|US: CINE SONY
 Cinema(ARTCN).us	Cinema|US: CINEMANIA HOLLYWOOD 1 4K|US: CINEMANIA HOLLYWOOD 2 4K
 Cinema.Dinamita.(HD.Feed).us2	Cinema Dinamita (HD Feed)|AT&T: CINEMA DINAMITA ᴿᴬᵂ
 CinemaDinamita.us	US - Cinema Dinamita|US: CINEMA DINAMITA 4K
-Cinemax.Action.us2	Cinemax Action|TV: CINEMAX ACTION ᴿᴬᵂ
-Cinemax.Classics.us2	Cinemax Classics|TV: CINEMAX CLASSICS ᴿᴬᵂ
-Cinemax.HD.us2	Cinemax HD|PRIME: CINEMAX EAST ᴿᴬᵂ|PRIME: CINEMAX WEST ᴿᴬᵂ
-Cinemax.Hits.us2	Cinemax Hits|TV: CINEMAX HITS ᴿᴬᵂ
-CinemaxAction.us	US - Cinemax Action|US: ONEPLAY ACTION ᴿᴬᵂ
-CinemaxActionPacific.us	US - Cinemax Action West|US: CINEMAX ACTION EAST HD|AT&T: CINEMAX ACTION ᴿᴬᵂ
-CinemaxClassics.us	US - Cinemax Classics|TUBI: CINEVAULT: CLASSICS ᴿᴬᵂ|AT&T: CINEVAULT CLASSICS ᴿᴬᵂ
-CinemaxClassicsPacific.us	US - Cinemax Classics West|AT&T: CINEMAX CLASSICS ᴿᴬᵂ
-CinemaxHitsPacific.us	US - Cinemax Hits West|AT&T: CINEMAX HITS ᴿᴬᵂ
+Cinemax.HD.us2	Cinemax HD|TV: CINEMÁX ᴿᴬᵂ
+CinemaxAction.us	US - Cinemax Action|US: CINEMAX ACTION EAST HD|AT&T: CINEMAX ACTION ᴿᴬᵂ
+CinemaxHits.us	US - Cinemax Hits|US: CINEMAX MOREMAX HDAR|AT&T: CINEMAX HITS ᴿᴬᵂ
 Cinevault.Classics.us2	Cinevault Classics|PRIME: CINEVAULT CLASSICS ᴿᴬᵂ|RK: CINEVAULT: CLASSICS ᴿᴬᵂ
 Cinevault.us	US - Cinevault|TUBI: CINEVAULT ᴿᴬᵂ
 Ciné+EmotionHD(CNPEMHD).fr	Ciné+ Emotion HD|PRIME: CINE+ EMOTION ᴿᴬᵂ|VIP: CINE+ EMOTION
@@ -895,6 +885,7 @@ CityTvSaskatchewan.ca	CA - CityTV Saskatchewan|CA: CITY TV SASKATCHEWAN HD
 CityTvWinnipeg-CHMI.ca	CA - CITY TV Winnipeg|CA: CITY TV  WINNIPEG HD
 CitytvEdmonton(Independent)(CKEM).ca	Citytv Edmonton|PRIME: CITYTV EDMONTON ᴿᴬᵂ
 CitytvVancouverHD(CITYDT)(CKVUDT).ca	Citytv Vancouver HD|CA EN: CTV VANCOUVER HD
+Clarity4K(TVPCLAR).us	Clarity 4K|AT&T: CHARITY TV ᴿᴬᵂ
 ClassicCinema(WBTVCLC).us	Classic Cinema|PRIME: CLASSIC CINEMA ᴿᴬᵂ|TV: CLASSIC CINEMA ᴿᴬᵂ
 ClassicCinema.us	US - Classic Cinema|TUBI: CLASSIC CINEMA ᴿᴬᵂ
 ClassicDoctorWho.us	US - Classic Doctor Who|TUBI: CLASSIC DOCTOR WHO ᴿᴬᵂ
@@ -904,6 +895,7 @@ ClublandTV(CLUBLAND).uk	Clubland TV|UK: CLUBLAND TV
 ColdCaseFiles(COLD).us	Cold Case Files|PRIME: COLD CASE FILES ᴿᴬᵂ|RK: COLD CASE FILES ᴿᴬᵂ
 ColdCaseFilesByAandE.us	US - Cold Case Files by A&E|TUBI: COLD CASE FILES ᴿᴬᵂ|US: COLD CASE 4K
 CombatWarChannel(XMVCWC).us	Combat War Channel|PRIME: COMBAT WAR CHANNEL ᴿᴬᵂ
+CombatWarChannel.us	US - Combat War Channel|AT&T: COMBAT WAR CHANNEL ᴿᴬᵂ
 ComeDineWithMe(CDWMUS).us	Come Dine With Me|PRIME: COME DINE WITH ME ᴿᴬᵂ
 Comedie+.HD.be	Comedie+ HD|TS: COMÉDIE+ ᴿᴬᵂ
 Comedie+HD(COMEDHD).fr	Comedie+ HD|VIP: COMEDIE+ ᴴᴰ|VIP: COMEDIE+ ᴿᴬᵂ
@@ -918,30 +910,29 @@ ComedyCentralPlutoTV(PTVCCP).us	Comedy Central Pluto TV|RK: COMEDY CENTRAL PLUTO
 ComedyDynamics(COMCLN).uk	Comedy Dynamics|UK: 24/7 COMEDY MOVIES 4K
 ComedyDynamics(COMCLN).us	Comedy Dynamics|PRIME: COMEDY DYNAMICS ᴿᴬᵂ|RK: COMEDY DYNAMICS ᴿᴬᵂ
 ComedyDynamics.us	US - Comedy Dynamics|TUBI: COMEDY DYNAMICS ᴿᴬᵂ|AT&T: COMEDY DYNAMICS ᴿᴬᵂ
-ComedyMovies(PPLUSCOMM).us	Comedy Movies|US: 24/7  COMEDY MOVIES
 ComedyTV.us	US - COMEDY.TV|US: COMEDY TV HD
-Comet.us	US - COMET|US: COMET HD
+Comet.us	US - COMET|US: COMET HD|AT&T: COMET ᴿᴬᵂ
 ConfessByNosey.us	US - Confess by Nosey|PRIME: CONFESS BY NOSEY ᴿᴬᵂ|US: CONFESS BY NOSEY ᴿᴬᵂ
-Continuum(CWCON).us	Continuum|US: CONTINUUM 4K|24/7: CONTINUUM
+Continuum(CWCON).us	Continuum|US: CONTINUUM 4K
 Cook'sCountryChannel(CCFAST).ca	Cook's Country Channel|CA: COOKING CHANNEL
 Cook'sCountryChannel(CCFAST).us	Cook's Country Channel|PRIME: COOK'S COUNTRY ᴿᴬᵂ
 Cooking.Channel.HD.us2	Cooking Channel HD|TV: COOKING CHANNEL ᴿᴬᵂ
 CookingChannelPacific.us	US - Cooking Channel West|AT&T: COOKING CHANNEL ᴿᴬᵂ
 Corazón(CORAZ).us	Corazón|RK: CORAZÓN ᴿᴬᵂ
-CornerGas(WAZCGAS).us	Corner Gas|PRIME: CORNER GAS ᴿᴬᵂ
-Cortos(CORTOS).us	Cortos|US: CROSS ᴿᴬᵂ
 CosmicFrontiers(SSNEST1).us	Cosmic Frontiers|TV: COSMIC FRONTIERS ᴿᴬᵂ
+CosmicFrontiers.us	US - Cosmic Frontiers|AT&T: COSMIC FRONTIERS ᴿᴬᵂ
 CottageLife(COTT).ca	Cottage Life|CA: COTTAGE LIFE
+CougarTown(DISCOUG).us	Cougar Town|US: COUGAR TOWN 4K
 CouplesCourt(COCRT).us	Couples Court|PRIME: COUPLES COURT ᴿᴬᵂ
 Court.TV.us2	Court TV|PRIME: COURT TV ᴿᴬᵂ|RK: COURT TV ᴿᴬᵂ
 CourtTV(COURTUK).uk	Court TV|UK: COURT TV ◉
 CowboyChannel(COWBOY).us	Cowboy Channel|TV: COWBOY CHANNEL ᴿᴬᵂ
 CoziTV.us	US - COZI TV|US: COZI
-CraftExtra.uk	UK - Craft Extra|UK: CRAFT EXTRA ◉
+Crave1(CRV1).ca	Crave1|CA: CRAVE 1 / TMN 1
 Crave1.ca	CA - CRAVE 1|CA EN: CRAVE1 HD
-Crave2(CRV2).ca	Crave2|CA EN: CRAVE2 HD
-Crave3(CRV3).ca	Crave3|CA EN: CRAVE3 HD
-Crave4(CRV4).ca	Crave4|CA EN: CRAVE4 HD
+Crave2(CRV2).ca	Crave2|CA: CRAVE 2 / TMN 2|CA EN: CRAVE2 HD
+Crave3(CRV3).ca	Crave3|CA: CRAVE 3 / TMN 3|CA EN: CRAVE3 HD
+Crave4(CRV4).ca	Crave4|CA: CRAVE 4 / TMN 4|CA EN: CRAVE4 HD
 CreateandCraft(CREATEC).uk	Create and Craft|UK: CREATE AND CRAFT 4K ◉
 Crime+Investigation+1.uk	UK - Crime + Investigation +1|UK: CRIME INVESTIGATION +1 ◉
 Crime+Investigation.be	BE - Crime + Investigation|BE-VIP: CRIME+INVESTIGATION ᴿᴬᵂ|BE: CRIME+INVESTIGATION ◉
@@ -949,9 +940,11 @@ Crime+Investigation.uk	UK - Crime+Investigation|UK: CRIME INVESTIGATION 4K ◉|U
 Crime360(VIZCRME).us	Crime 360|TV: CRIME 360 ᴿᴬᵂ
 CrimeCultsKillersByAandE.us	US - Crime Cults Killers by A&E|TUBI: CRIME CULTS KILLERS ᴿᴬᵂ|AT&T: CRIMES CULTS KILLERS ᴿᴬᵂ
 CrimeDistrict(CRIDISF).fr	Crime District|PRIME: CRIME DISTRICT ᴿᴬᵂ|VIP: CRIME DISTRICT ᴴᴰ
+CrimeHunters(CHUNTER).us	Crime Hunters|AT&T: CRIME HUNTERS ᴿᴬᵂ
 CrimePlusInvestigationHD(CI).us	Crime Plus Investigation HD|US: CSI: CRIME SCENE INVESTIGATION 4K
 CrimeScenes(WBTV5S).us	Crime Scenes|PRIME: CRIME SCENES ᴿᴬᵂ|RK: CRIME SCENES ᴿᴬᵂ
 CrimeThrillHer(THRILLR).us	Crime ThrillHer|PRIME: CRIME THRILLHER ᴿᴬᵂ|TUBI: CRIME THRILLHER ᴿᴬᵂ
+CrimeZone(CRIMEZN).us	Crime Zone|PRIME: CRIMEN ᴿᴬᵂ
 CrimeandInvestigationNetwork.us	US - CRIME + INVESTIGATION|US: CRIME & INVESTIGATION HD
 Cruise1stTV(CRUI1ST).uk	Cruise1st TV|UK: CRUISE 1ST  TV
 Crunchyroll(CRUNCHY).us	Crunchyroll|PRIME: CRUNCHYROLL ᴿᴬᵂ|RK: CRUNCHYROLL ᴿᴬᵂ
@@ -960,17 +953,12 @@ Curiosity.NOW.us2	Curiosity NOW|TV: CURIOSITY NOW ᴿᴬᵂ
 DAZN.1.be	DAZN 1|BE: DAZN 1|BE: DAZN 3
 DAZN.1.fr	DAZN 1|FR: DAZN 1 ᴿᴬᵂ
 DAZN1.ca	CA - DAZN 1|CA: DAZN 1 PPV|CA: DAZN 10 PPV
-DAZN1.fr	FR - DAZN 1|FR: DAZN 2 ᴿᴬᵂ|FR: DAZN 3 ᴿᴬᵂ
 DAZN10.uk	UK - DAZN 10|UK: DAZN PPV 10 ᴿᴬᵂ
 DAZN2(ELEVSPH).be	DAZN 2|BE: DAZN 2
 DAZN2.ca	CA - DAZN 2|CA: DAZN 2 PPV|CA: DAZN 20 PPV
-DAZN2.uk	UK - DAZN 2|UK: DAZN PPV 2 ᴿᴬᵂ|UK: DAZN PPV 20 ᴿᴬᵂ
 DAZN3.ca	CA - DAZN 3|CA: DAZN 3 PPV|CA: DAZN 30 PPV
-DAZN3.uk	UK - DAZN 3|UK: DAZN PPV 3 ᴿᴬᵂ|UK: DAZN PPV 30 ᴿᴬᵂ
 DAZN4.ca	CA - DAZN 4|CA: DAZN 4 PPV|CA: DAZN 40 PPV
-DAZN4.uk	UK - DAZN 4|UK: DAZN PPV 4 ᴿᴬᵂ|UK: DAZN PPV 40 ᴿᴬᵂ
 DAZN5.ca	CA - DAZN 5|CA: DAZN 5 PPV|CA: DAZN 50 PPV
-DAZN5.uk	UK - DAZN 5|UK: DAZN PPV 5 ᴿᴬᵂ|UK: DAZN PPV 50 ᴿᴬᵂ
 DAZN6.ca	CA - DAZN 6|CA: DAZN 6 PPV
 DAZN6.uk	UK - DAZN 6|UK: DAZN PPV 6 ᴿᴬᵂ
 DAZN7.ca	CA - DAZN 7|CA: DAZN 7 PPV
@@ -984,14 +972,12 @@ DAZNProLeague2FR.be	BE - DAZN Pro League 2 FR|BE: DAZN PRO LEAGUE 2 FR
 DAZNRingside(DAZNRSD).us	DAZN Ringside|RK: DAZN RINGSIDE ᴿᴬᵂ|TV: DAZN RINGSIDE ᴿᴬᵂ
 DAZNRingside.us	US - DAZN Ringside|US: DAZN RISE
 DAZNWomen'sFootball(DAZNWF).uk	DAZN Women's Football|UK: DAZN HD|UK: DAZN 4K
-DICITVALPES.fr	FR - DICI TV ALPES|FR: DUCK TALES ᴿᴬᵂ
 DISCOVERYTURBO(MT).us	DISCOVERY TURBO|TV: DISCOVERY TURBO ᴿᴬᵂ
 DMAX(DMAXE).uk	DMAX|UK: DMAX ◉|UK: DMAX
 DNUAutopistaalCielo(XSLAC).us	DNU Autopista al Cielo|RK: FILMRISE AUTOPISTA AL CIELO ᴿᴬᵂ
 DOG.TV.us2	DOG TV|US: DOG TV HD
 DPWorldTour(DPWRLDT).uk	DP World Tour|PRIME: DP WORLD TOUR ᴿᴬᵂ
 DTOUR(DTOUR).ca	DTOUR|PRIME: DTOUR ᴿᴬᵂ|CA: DTOUR
-DTV.ARANG.us2	DTV ARANG|24/7: DARK ANGEL
 Dabl.us	US - DABL|US: DABL
 Danbi.Christian.TV.us2	Danbi Christian TV|PRIME: XITE CHRISTIAN HITS ᴿᴬᵂ
 DangerTV.us2	DangerTV|RK: DANGER TV ᴿᴬᵂ|TV: DANGER TV ᴿᴬᵂ
@@ -1000,7 +986,6 @@ DateLine(DATELIN).be	Date Line|BE: MATELE ◉
 DateLine(DATELIN).uk	Date Line|PRIME: DATELINE 24/7 ᴿᴬᵂ
 Dateline(PK12).us	Dateline|PRIME: DATELINE 24/7 ᴿᴬᵂ|US: DATELINE 24/7 ᴿᴬᵂ
 Datelineenespañol(DATLNES).us	Dateline en español|AT&T: CINE EN ESPAÑOL ᴿᴬᵂ
-Dawson'sCreek(TVPDAWS).us	Dawson's Creek|24/7: DAWSON'S CREEK
 Daystar(DAYSTR).uk	Daystar|UK: DAYSTAR HD ◉
 Daystar.Español.us2	Daystar Español|TV: DAYSTAR ESPANOL ᴿᴬᵂ
 Daystar.Television.Network.HD.[CHARTER].us2	Daystar Television Network HD [CHARTER]|TV: DAYSTAR ᴿᴬᵂ
@@ -1016,10 +1001,8 @@ DescriptiveVideo-MeteoMedia(DVMM).ca	Descriptive Video - MeteoMedia|CA FR: METEO
 Destination.America.HD.us2	Destination America HD|TV: DESTINATION AMERICA ᴿᴬᵂ
 DestinationAmerica.us	US - Destination America|US: DESTINATION AMERICA HD
 DestinationAmericaPacific.us	US - Destination America West|AT&T: DESTINATION AMERICA ᴿᴬᵂ
-DetroitSportsNet(DSN).us	Detroit SportsNet|24/7: DETROIT STEEL
 DharmSandesh(DHARMSAN).us	Dharm Sandesh|AT&T: DHARM SANDESH ᴿᴬᵂ
 DickVanDyke.us	US - Dick Van Dyke|US: DICK VAN DYKE SHOW 4K|US: DICK VAN DYKE SHOW
-DiscoPolo(DISCOPL).us	Disco Polo|24/7: MARCO POLO
 Discovery+(DSCPLS).us	Discovery+|TV: DISCOVERY ᴿᴬᵂ
 Discovery+1.uk	Discovery+1|UK: DISCOVERY +1 ◉
 Discovery.Family.Channel.HD.us2	Discovery Family Channel HD|TV: DISCOVERY FAMILY CHANNEL ᴿᴬᵂ
@@ -1032,6 +1015,7 @@ DiscoveryChannel.ca	CA - DISCOVERY|CA: DISCOVERY CANADA
 DiscoveryChannel.us	US - Discovery Channel|US: DISCOVERY HD|LA: DISCOVERY CHANNEL
 DiscoveryChannelPacific.us	US - DISCOVERY WEST|US: DISCOVERY WEST HD|US: DISCOVERY EAST HD
 DiscoveryEnEspanol.us	US - DISCOVERY EN ESPANOL|AT&T: DISCOVERY EN ESPAÑOL ᴿᴬᵂ
+DiscoveryFamiliaEnEspanol.us	US - Discovery Familia En Español|AT&T: DISCOVER PAKISTAN ᴿᴬᵂ
 DiscoveryHistory(DISHIST).uk	Discovery History|UK: DISCOVERY HISTORY|UK: DISCOVERY HISTORY ◉
 DiscoveryHistory+1(DISHIS1).uk	Discovery History +1|UK: DISCOVERY HISTORY +1
 DiscoveryLifePacific.us	US - Discovery Life West|LA: DISCOVERY HOME & HEALTH HD
@@ -1050,13 +1034,11 @@ DisneyChannel(DISNFR).ch	Disney Channel|CH: Disney Channel
 DisneyChannel(DISNFR).fr	Disney Channel|VIP: DISNEY CHANNEL ᴴᴰ|FR: Disney Channel 4K
 DisneyChannel+1(DISFRP1).fr	Disney Channel +1|FR: DISNEY CHANNEL+1 HEVC|FR: DISNEY CHANNEL +1
 DisneyChannel.ca	CA - DISNEY|CA: DIY
-DisneyChannel.fr	FR - Disney Channel|FR: DISNEY CHANNELL HEVC
 DisneyChannel.us	US - DISNEY CHANNEL|US: DISNEY CHANNEL HD|US: DISNEY CHANNEL WEST HD
 DisneyChannelCanada(DISCA).ca	Disney Channel Canada|PRIME: DISNEY CHANNEL ᴿᴬᵂ|CA: DISNEY CHANNEL
 DisneyChannelPacific.ca	CA - Disney Channel West|CA EN:  DISNEY CHANNEL HD
 DisneyChannelPacific.us	US - DISNEY WEST|US: DISNEY+ SERIES 1 ᴿᴬᵂ|US: DISNEY+ SERIES 2 ᴿᴬᵂ
 DisneyJunior.be	BE - Disney Junior|BE: DISNEY JR HD
-DisneyJunior.fr	FR - Disney Junior|FR: DISNEY XD HD
 DisneyJunior.us	US - DISNEY JR|US: DISNEY JR HD
 DisneyJuniorCanada.ca	Disney Junior Canada.ca|CA EN: DISNEY JUNIOR HD
 DisneyJuniorFranceHD(DISJFRH).be	Disney Junior France HD|TS: DISNEY JUNIOR ᴿᴬᵂ
@@ -1065,22 +1047,22 @@ DisneyJuniorPacific.us	US - DISNEY JR WEST|US: DISNEY JR WEST HD
 DisneyJuniorUKHD(DJRUK).uk	Disney Junior UK HD|UK: DISNEY JUNIOR 4K
 DisneyPlusCinema.uk	UK - Disney+ Cinema|UK: 24/7 DISNEY+ NAT GEO 4K 4K|UK: 24/7 DISNEY+ CLASSIC 4K
 DisneyXDCanada.ca	Disney XD Canada.ca|CA EN: DISNEY XD HD
-DittyTV.us	US - Ditty TV|US: DIY HD
 DjazzTVHD(DJAZZHD).fr	Djazz TV HD|FR: DJAZZ HD|FR: DJAZZ 1 HD
+DoctorWhoClassic(PTVDOCW).us	Doctor Who Classic|US: DOCTOR WHO 4K
 Documentary+(DOCPLUS).uk	Documentary+|UK: RT DOCUMENTRY HD ◉
 Documentary+(DOCPLUS).us	Documentary+|TV: DOCUMENTARY+ ᴿᴬᵂ
 DogWhisperer(DOGWHSP).us	Dog Whisperer|TV: DOG WHISPERER ᴿᴬᵂ
 DogWhisperer.us	US - Dog Whisperer|AT&T: DOG WHISPERER ᴿᴬᵂ
+DogtheBountyHunter(DOTBH).us	Dog the Bounty Hunter|PRIME: DOG THE BOUNTY HUNTER ᴿᴬᵂ|RK: DOG THE BOUNTY HUNTER ᴿᴬᵂ
 DogtheBountyHunter(PTVUKDB).uk	Dog the Bounty Hunter|PRIME: DOG THE BOUNTY HUNTER ᴿᴬᵂ
 DominicanView.us	US - Dominican View|AT&T: DOMINICAN VIEW ᴿᴬᵂ
 Don'tTellTheBride(DTTB).us	Don't Tell The Bride|PRIME: DON'T TELL THE BRIDE ᴿᴬᵂ
 Dove(DOVESTR).us	Dove|RK: DOVE ᴿᴬᵂ
 Dr.G:MedicalExaminer(XMVDG).us	Dr. G: Medical Examiner|PRIME: DR G MEDICAL EXAMINER ᴿᴬᵂ|RK: DR. G: MEDICAL EXAMINER ᴿᴬᵂ
 DrGMedicalExaminer.us	US - Dr. G: Medical Examiner|TUBI: DR. G: MEDICAL EXAMINER ᴿᴬᵂ|AT&T: DR. G MEDICAL EXAMINER ᴿᴬᵂ
-DragonTV.fr	FR - Dragon TV|FR: DRAGONS ᴿᴬᵂ
+DraftKingsNetwork.us	US - DraftKings Network|AT&T: DRAFTKINGS NETWORK ᴿᴬᵂ
 DreamworksHD(DREWOFR).fr	Dreamworks HD|PRIME: DREAMWORKS ᴿᴬᵂ|VIP: DREAM WORKS ᴴᴰ
 DroneTV(DRONETV).us	Drone TV|AT&T: DRONETV ᴿᴬᵂ
-Drool.us	US - Drool|24/7: DORORO
 DubaiTV(DUBAITV).fr	Dubai TV|AF: MIKUBA TV
 DubaiTV(DUBAITV).us	Dubai TV|AT&T: DUBAI TV ᴿᴬᵂ
 Duck.TV.be	Duck TV|BE-VIP: DUCKTV ᴿᴬᵂ
@@ -1112,7 +1094,6 @@ ESPNPlay14.us	US - ESPN Play 14|NBA: REPLAY 14 HD
 ESPNPlay15.us	US - ESPN Play 15|NBA: REPLAY 15 HD
 ESPNPlay16.us	US - ESPN Play 16|NBA: REPLAY 16 HD
 ESPNPlay17.us	US - ESPN Play 17|NBA: REPLAY 17 HD
-ESPNPlay90.us	US - ESPN Play 90|US: ONEPLAY 90s ᴿᴬᵂ
 ESPNU.HD.us2	ESPNU HD|TV: ESPNU ᴿᴬᵂ
 ESPNU.us	US - ESPN U|US: ESPN U HD|AT&T: ESPNU ᴿᴬᵂ
 ESR(ESRSTR).us	ESR|US: ER 4K
@@ -1159,7 +1140,6 @@ Eurosport360_3.fr	FR - Eurosport 360 3|FR: EUROSPORT 360 30 ᴿᴬᵂ
 F1Channel(F1TV).us	F1 Channel|RK: F1 CHANNEL ᴿᴬᵂ
 F1Channel.us	US - F1 Channel|US: FORMULA 1 CHANNEL (FM1TV) ᴿᴬᵂ
 F1TV.us	US - F1TV|PRIME: F1 TV ᴿᴬᵂ
-FAMILYCHANNEL.ca	FAMILY CHANNEL.ca|CA EN: FAMILY CHANNEL EAST HD
 FBIFiles(PTVUKFB).us	FBI Files|TUBI: FBI FILES ᴿᴬᵂ
 FIFA+(FIFAUS).us	FIFA+|RK: FIFA+ ᴿᴬᵂ
 FM.HD.us2	FM HD|TV: FM ᴿᴬᵂ
@@ -1172,7 +1152,7 @@ FNEKansasCity(FNEKANS).us	FNE Kansas City|PRIME: NBC KANSAS CITY (KSHB) ᴿᴬ�
 FNEMarquette(FNEMARQ).us	FNE Marquette|US: FOX NET [MARQUETTE MI]
 FNEMinot(FNEMINO).us	FNE Minot|US: FOX NET [MINOT MD]
 FNENashville(FNENASH).us	FNE Nashville|AT&T: NASHVILLE ᴿᴬᵂ
-FNENewOrleans(FNENEWO).us	FNE New Orleans|US: NCIS: NEW ORLEANS 4K|24/7: NCIS: NEW ORLEANS
+FNENewOrleans(FNENEWO).us	FNE New Orleans|US: NCIS: NEW ORLEANS 4K
 FNEParkersburg(FNEPARK).us	FNE Parkersburg|US: FOX NET [PARKERSBURG]
 FNEPresqueIsle(FNEPRES).us	FNE Presque Isle|US: FOX NET [PRESQUE ISLE ME]
 FNESanAntonio(FNEANTO).us	FNE San Antonio|LA: UNIVISION SAN ANTONIO HD
@@ -1227,7 +1207,6 @@ FOXLOCALAtlanta(WAGAFST).us	FOX LOCAL Atlanta|AT&T: FOX 9 LOCAL MINNESOTA ᴿᴬ
 FOXLOCALAustin(KTBCFST).us	FOX LOCAL Austin|AT&T: FOX 7 LOCAL AUSTIN ᴿᴬᵂ
 FOXLOCALChicago(WFLDFST).us	FOX LOCAL Chicago|AT&T: FOX 32 LOCAL CHICAGO ᴿᴬᵂ
 FOXLOCALDallasFortWorth(KDFWFST).us	FOX LOCAL Dallas Fort Worth|AT&T: FOX 4 LOCAL DALLAS / FORT WORTH ᴿᴬᵂ
-FOXLOCALLosAngeles(KTTVFST).us	FOX LOCAL Los Angeles|US: KTLA LOS ANGELES HD
 FOXLOCALMilwaukee(WITIFST).us	FOX LOCAL Milwaukee|AT&T: FOX 6 LOCAL MILWAUKEE ᴿᴬᵂ
 FOXLOCALNewYork(WNYWFST).us	FOX LOCAL New York|AT&T: FOX 5 LOCAL NEW YORK ᴿᴬᵂ
 FOXLOCALOrlando(WOFLFST).us	FOX LOCAL Orlando|AT&T: FOX 35 LOCAL ORLANDO ᴿᴬᵂ
@@ -1273,7 +1252,7 @@ FOXWRLH.us	US - FOX WRLH Richmond VA|US: FOX 35 (WRLH) RICHMOND HD
 FOXWRSP.us	US - FOX WRSP Peoria Springfield Bloomington Champaign Decatur IL|US: FOX 55 (WRSP) SPRINGFIELD HD
 FOXWSMH.us	US - FOX WSMH Flint Bay City Saginaw MI|US: FOX 66 (WSMH) FLINT HD
 FOXWSVF.us	US - FOX WSVF Harrisonburg Luray VA|US: FOX 43 HD [HARRISBURG]
-FOXWSYM.us	US - FOX WSYM Grand Rapids Lansing MI|US: FOX 47 (WSYM) LANSING HD
+FOXWSYM.us	US - FOX WSYM Grand Rapids Lansing  MI|US: FOX 47 (WSYM) LANSING HD
 FOXWSYT.us	US - FOX WSYT Syracuse NY|US: FOX 68 (WSYT) SYRACE HD
 FOXWTAT.us	US - FOX WTAT Charleston SC|US: FOX 24 (WTAT) CHARLESTON HD
 FOXWTGS.us	US - FOX WTGS HARDEEVILLE SC|US: FOX 28 (WTGS) HARDEEVILLE HD
@@ -1302,6 +1281,7 @@ FUELTV(FUEL).us	FUEL TV|TV: FUEL TV ᴿᴬᵂ
 FX(FXC).ca	FX|PRIME: FX ᴿᴬᵂ
 FX.HD.us2	FX HD|TV: FX ᴿᴬᵂ
 FX.Movie.Channel.HD.us2	FX Movie Channel HD|TV: FX MOVIE CHANNEL ᴿᴬᵂ
+FXMovies.us	US - FX Movies|US: FX MOVIES
 FXPacific.us	US - FX WEST|US: FX WEST HD
 FXX.HD.us2	FXX HD|TV: FXX ᴿᴬᵂ
 FXX.ca	CA - FXX|CA EN: FXX HD
@@ -1313,7 +1293,9 @@ FailArmy(PTVUKFA).uk	FailArmy|PRIME: FAIL ARMY ᴿᴬᵂ
 FailArmyStream(FLARMST).us	FailArmy Stream|PRIME: FAILARMY STREAM ᴿᴬᵂ
 FaithfullyFunny(AMZFF).us	Faithfully Funny|PRIME: FAITHFULLY FUNNY ᴿᴬᵂ
 Family.Entertainment.Television.us2	Family Entertainment Television|TV: FAMILY ENTERTAINMENT TELEVISION ᴿᴬᵂ
+Family.Movie.Classics.us2	Family Movie Classics|TV: FAMILY MOVIE CLASSICS ᴿᴬᵂ
 FamilyUnscripted(WBTV8).us	Family Unscripted|PRIME: FAMILY UNSCRIPTED ᴿᴬᵂ|TUBI: FAMILY UNSCRIPTED ᴿᴬᵂ
+FanDuelMidwestIndiana.us	US: FANDUEL MIDWEST
 FanDuelSportsNetworkCincinnati.us	US - FanDuel Sports Network Cincinnati|US: BALLY SPORTS CINCINNATI HD
 FanDuelSportsNetworkDallas.us	US - FanDuel Sports Network Dallas|US: BALLY SPORTS SOUTHWEST PLUS (DALLAS) HD
 FanDuelSportsNetworkDetroit(FDSD).us	FanDuel Sports Network Detroit|PRIME: FANDUEL SPORTS NETWORK DETROIT ᴿᴬᵂ
@@ -1335,7 +1317,7 @@ FanDuelSportsNetworkWisconsin.us	US - FanDuel Sports Network Wisconsin|US: BALLY
 FanDuelTV(FDUELTV).us	FanDuel TV|TV: FANDUEL TV ᴿᴬᵂ
 FanduelTVExtra.us	US - Fanduel TV Extra|RK: FANDUEL TV EXTRA ᴿᴬᵂ
 Fear.Zone.us2	Fear Zone|RK: FEAR ZONE ᴿᴬᵂ
-FearFactor(TVPFRFC).us	Fear Factor|RK: FEAR FACTOR ᴿᴬᵂ|24/7: FEAR FACTOR
+FearFactor(TVPFRFC).us	Fear Factor|RK: FEAR FACTOR ᴿᴬᵂ
 FearFactor.us	US - Fear Factor|US: FEAR FACTOR 4K
 FearFactorUSA(FFUSA).us	Fear Factor USA|PRIME: FEAR FACTOR USA ᴿᴬᵂ|TUBI: FEAR FACTOR USA ᴿᴬᵂ
 Fifa+(FIFAPLUK).uk	Fifa +|PRIME: FIFA+ ᴿᴬᵂ
@@ -1343,6 +1325,7 @@ FifthGear(PTVUKFG).uk	Fifth Gear|PRIME: FIFTH GEAR ᴿᴬᵂ
 FifthGear(XMVFG).us	Fifth Gear|PRIME: FIFTH GEAR ᴿᴬᵂ
 Fight.Network.us2	Fight Network|US: FIGHT NETWORK HD|TV: FIGHT NETWORK ᴿᴬᵂ
 FightBox.be	FightBox|BE-VIP: FIGHTBOX ᴿᴬᵂ
+FightNetwork.us	US - The Fight Network|US: THE NIGHT AGENT ᴿᴬᵂ
 Film4(FILM4UK).uk	Film4|UK: FILM 4 4K ◉|UK: FILM 4 HEVC HD
 FilmRiseAction.us	US - FilmRise Action|AT&T: FILMRISE ACTION ᴿᴬᵂ
 FilmRiseBritishTV(XSLFRB).us	FilmRise British TV|PRIME: FILMRISE BRITISH TV ᴿᴬᵂ|RK: FILMRISE BRITISH TV ᴿᴬᵂ
@@ -1367,7 +1350,7 @@ Filmex(FILMEX).us	Filmex|RK: FILMEX ᴿᴬᵂ|RK: FILMEX CLÁSICO ᴿᴬᵂ
 FilmexAcción(FMXACC).us	Filmex Acción|RK: FREETV ACCIÓN ᴿᴬᵂ
 Filmrise.Mysteries.us2	Filmrise Mysteries|RK: FILMRISE MYSTERIES ᴿᴬᵂ
 FlavourNetwork(FLAVOUR).ca	Flavour Network|PRIME: FLAVOUR NETWORK ᴿᴬᵂ
-FloRacing24/7(FLORACE).us	FloRacing 24/7|FloRacing 24/7 :Flo Racing  02|Amsoil Championship Snocross: Snocross National at Mt. Zion @ Dec 19 12:00 PM :Flo Racing  03
+FloRacing24/7(FLORACE).us	FloRacing 24/7|FloRacing 24/7 :Flo Racing  02|:Flo Racing  03
 FolxTV(FOLXSD).fr	Folx TV|AF: VOX TV
 Food.Network.HD.us2	Food Network HD|TV: FOOD NETWORK ᴿᴬᵂ
 FoodNetwork(FOODN).ca	Food Network|PRIME: FOOD NETWORK ᴿᴬᵂ|CA: FOOD NETWORK
@@ -1380,7 +1363,6 @@ ForensicFiles(XMVFF).us	Forensic Files|PRIME: FORENSIC FILES ᴿᴬᵂ
 FortheFans(FTFNEXT).us	For the Fans|RK: FOR THE FANS ᴿᴬᵂ
 Fox.Business.HD.us2	Fox Business HD|TV: FOX BUSINESS NETWORK ᴿᴬᵂ
 Fox.News.Channel.HD.us2	Fox News Channel HD|US: FOX NEWS CHANNEL 4K|TV: FOX NEWS CHANNEL ᴿᴬᵂ
-FoxJustice.us	US - Fox Justice|24/7: YOUNG JUSTICE
 FoxSoccerPlus.us	US - Fox Soccer Plus|US: FOX SOCCER PLUS HD
 FoxSports4KEvents1.us	US - Fox Sports 4K Events 1|US: B/R MAX SPORTS EVENTS 1 ᴴᴰ
 FoxSports4KEvents2.us	US - Fox Sports 4K Events 2|US: B/R MAX SPORTS EVENTS 2 ᴴᴰ
@@ -1427,7 +1409,6 @@ France5.be	BE - France 5|TS: FRANCE 5 ᴿᴬᵂ
 FranceInfo(FRINFO).fr	France Info|VIP: FRANCE INFO ᴴᴰ|FR: FRANCE INFO HEVC
 FranceTVSéries(FRNCTV).fr	France TV Séries|VIP: FRANCE TV SERIES
 FranceinfoHD(FRINFOH).fr	Franceinfo HD|PRIME: FRANCEINFO ᴿᴬᵂ
-FreeMovies(XMVUFM).us	Free Movies|US: 24/7 BRUCE LEE MOVIES
 FreeSpeechTV.us	US - Free Speech TV|AT&T: FREE SPEECH TV ᴿᴬᵂ
 FreeTV(WOAFREE).uk	Free TV|Fite TV / 24/7
 FreeTVSureño(FRTVSUR).us	FreeTV Sureño|RK: FREETV SUREÑO ᴿᴬᵂ
@@ -1440,30 +1421,25 @@ Fuse.HD.us2	Fuse HD|TV: FUSE ᴿᴬᵂ
 FuseMusic.us	US - FUSE MUSIC|US: FUSE MUSIC HD
 GEMShoppingNetwork.us	US - GEM SHOPPING NETWORK|TV: GEM SHOPPING NETWORK ᴿᴬᵂ
 GEOTV(GEOTV).fr	GEO TV|FR: ETV
-GETComedy(GETCMDY).us	GET Comedy|PRIME: GET COMEDY ᴿᴬᵂ|RK: GET COMEDY ᴿᴬᵂ
 GLORYKickboxing(GLORY).us	GLORY Kickboxing|PRIME: GLORY KICKBOXING ᴿᴬᵂ
-GOLTVEnglish.us	US - GOL TV|US: GOL TV HD
 GREAT!.movies+1.uk	GREAT! movies+1|UK: GREAT MOVIES +1 ◉
 GREAT!action.uk	UK - GREAT! action|UK: GREAT CLASSIC ◉
 GREAT!mystery.uk	UK - GREAT! mystery|UK: 24/7 GREASE 4K
 GREAT!romance.uk	UK - GREAT! romance|UK: 24/7 NETFLIX ROMANCE 4K
 GZTV.us2	GZTV|TUBI: GV TV ᴿᴬᵂ
-Gabon24.fr	FR - Gabon 24|AF: GABON 24
 Galanes(GALANA).us	Galanes|PRIME: GALANES ᴿᴬᵂ
 Galavision.Cable.Network.HD.(Pacific).us2	Galavision Cable Network HD (Pacific)|TV: GALAVISION ᴿᴬᵂ
 Game&FishTV(OSGAM).us	Game & Fish TV|RK: X GAMES TV ᴿᴬᵂ
 Game.Show.Network.HD.us2	Game Show Network HD|TV: GAME SHOW NETWORK ᴿᴬᵂ
 GameOne+1HD(G1P1HD).fr	Game One +1 HD|VIP: ORANGE CINE+ 1
-GameOne.fr	FR - Game One|FR: GAME OF THRONES 4K
 GameShowCentral(GMSHCE).us	Game Show Central|PRIME: GAME SHOW CENTRAL ᴿᴬᵂ|RK: GAME SHOW CENTRAL ᴿᴬᵂ
 GameShowCentral.us	US - Game Show Central|US: GAME SHOW CENTRAL ᴿᴬᵂ|US: Game Show Central
 GameShowNetworkPacific.us	US - Game Show Network West|AT&T: GAME SHOW NETWORK ᴿᴬᵂ
 GameTVCanada.ca	CA - GAME TV|CA: GAMETV|CA EN: GAME TV HD
 GameTVGO(GTVGO).us	GameTVGO|US: GAME TV HD
 GardenWithMontyDon(GWMDUS).us	Garden With Monty Don|PRIME: GARDENING WITH MONTY DON ᴿᴬᵂ|TUBI: GARDENING WITH MONTY DON ᴿᴬᵂ
-GeminiTV.us	US - Gemini TV|US: GEN V ᴿᴬᵂ
 GemsTV.uk	UK - Gems TV|UK: GEMS TV ◉
-GenerationDrama(WBTV18S).us	Generation Drama|TUBI: GENERATION DRAMA ᴿᴬᵂ
+GenerationDrama(WBTV18S).us	Generation Drama|TUBI: GENERATION DRAMA ᴿᴬᵂ|AT&T: GENERATION DRAMA ᴿᴬᵂ
 GetLuckyTV(GETLUCK).be	Get Lucky TV|TS: DUCK TV ᴿᴬᵂ
 GhostHuntersChannel(XCCGH).us	Ghost Hunters Channel|US: GHOST HUNTERS CHANNEL ᴿᴬᵂ
 GhostsAreReal.us	US - Ghosts Are Real|PRIME: MONSTERS ARE REAL ᴿᴬᵂ|TUBI: GHOSTS ARE REAL ᴿᴬᵂ
@@ -1483,7 +1459,6 @@ GlobalToronto-CIII.ca	CA - GLOBAL TORONTO|CA EN: GLOBAL TORONTO HD
 GoPro(GOPRO).us	GoPro|AT&T: GOPRO ᴿᴬᵂ
 GoTraveler(GOTRAV).us	GoTraveler|TV: GOTRAVELER ᴿᴬᵂ
 GoTraveler.us	US - GoTraveler|AT&T: GOTRAVELER ᴿᴬᵂ
-GodTV.us	US - God TV|US: GOOD TIMES 4K|US: 24/7 GOOD TIMES
 Golf+HD(GOLFFRHD).fr	Golf+ HD|FR: GOLF+ ᴿᴬᵂ
 Golf.Channel.HD.us2	Golf Channel HD|TV: GOLF CHANNEL ᴿᴬᵂ
 GolfChannel(GOLFBO).ca	Golf Channel|CA: GOLF
@@ -1501,6 +1476,7 @@ Great.American.Family.HD.us2	Great American Family HD|TV: GREAT AMERICAN FAMILY 
 Great.American.Romcoms.us2	Great American Romcoms|TV: GREAT AMERICAN ROMCOMS ᴿᴬᵂ
 GreatAmericanFaith&Living(GLIV).us	Great American Faith & Living|US: GREAT AMERICAN FAITH & LIVING
 GreatAmericanFamilyWest(GFAMP).us	Great American Family West|AT&T: GREAT AMERICAN FAMILY ᴿᴬᵂ
+GreatAmericanRomComs.us	US - Great American RomComs|AT&T: GREAT AMERICAN ROMCOMS ᴿᴬᵂ
 GreatBritishMenu(GBMENU).us	Great British Menu|PRIME: GREAT BRITISH MENU ᴿᴬᵂ
 GreatEntertainmentTelevision.us	US - Great Entertainment Television|US: GET TV|RK: GET TV ᴿᴬᵂ
 GreenAcres(GREENAC).us	Green Acres|PRIME: GREEN ACRES ᴿᴬᵂ
@@ -1533,11 +1509,8 @@ HBOMAX(HBMAX).us	HBO MAX|US: HBO MAX ORIGINAL INFO ᴿᴬᵂ|US: HBO MAX ORIGINA
 HBOMovies.us	US - HBO Movies|AT&T: HBO MOVIES ᴿᴬᵂ
 HBOPacific.us	US - HBO WEST|US: HBO WEST HD|AT&T: HBO WEST ᴿᴬᵂ
 HDNetMovies.us	US - HDNET MOVIES|AT&T: HDNET MOVIES ᴿᴬᵂ
-HGTV+1.uk	UK - HGTV +1|UK: HGTV +1 ◉
-HGTV.ca	CA - HGTV|CA: HGTV
-HGTV.uk	UK - HGTV|UK: HGTV ◉|UK: HGTV
-HGTV.us	US - HGTV|US: HGTV HD|TV: HGTV ᴿᴬᵂ
-HGTVOnDemand(HGTVDM).ca	HGTV On Demand|PRIME: HGTV ᴿᴬᵂ
+HGTV.ca	CA - HGTV|PRIME: HGTV ᴿᴬᵂ|CA: HGTV
+HGTV.us	US - HGTV|US: HGTV HD|AT&T: HGTV ᴿᴬᵂ
 HGTVPacific.us	US - HGTV WEST|US: HGTV WEST HD
 HISTORY2.ca	CA - H2|CA: H2 CANADA
 HLN(HLN).ca	HLN|CA: HLN
@@ -1568,7 +1541,6 @@ HeartlandTV.us	US - Heartland TV|AT&T: HEARTLAND ᴿᴬᵂ
 Hell'sKitchen(HELLKIT).us	Hell's Kitchen|AT&T: HELL'S KITCHEN ᴿᴬᵂ
 HelvetiaOneTV.ch	CH - Helvetia One TV|CH: Helvetia One HD
 HerSphere(HERSPHR).us	HerSphere|PRIME: HERSPHERE ᴿᴬᵂ|RK: HERSPHERE ᴿᴬᵂ
-HerSphere.us	US - HerSphere|24/7: THE SUPERVET
 HeroesAndIconsKPRCDT3.us	US - Heroes &amp; Icons|AT&T: HEROES & ICONS ᴿᴬᵂ
 HeroesAndIconsNetwork.us	US - HEROES & ICONS|US: HEROES & ICONS
 Hi-YAH!(HIYAH).us	Hi-YAH!|PRIME: HI-YAH! ᴿᴬᵂ|RK: HI-YAH! ᴿᴬᵂ
@@ -1583,10 +1555,8 @@ Historia-CanalHistoire(HISTCF).ca	Historia - Canal Histoire|CA FR: HISTORIA|CA F
 HistoriaHD(HISTFHD).ca	Historia HD|CA: HISTORIA
 History&Undiscovered(PPLUSHISUN).us	History & Undiscovered|PRIME: HISTORY & UNDISCOVERED ᴿᴬᵂ
 History&Warfare(HWNEST1).us	History & Warfare|TV: HISTORY & WARFARE ᴿᴬᵂ
-History(HISTC).ca	History|PRIME: HISTORY ᴿᴬᵂ|CA: HISTORY
 History.Channel.En.Español.us2	History Channel En Español|AT&T: HISTORY EN ESPAÑOL ᴿᴬᵂ
 History.be	History|BE-VIP: HISTORY ᴿᴬᵂ
-History.us	US - HISTORY|US: HISTORY HD|LA: HISTORY HD
 HistoryAndWarfare.us	US - History & Warfare|AT&T: HISTORY & WARFARE ᴿᴬᵂ
 HistoryHit(US)(HISHIUS).us	History Hit (US)|AT&T: HISTORYHIT ᴿᴬᵂ
 HistoryHunters(HISHUNT).uk	History Hunters|PRIME: HISTORY HUNTERS ᴿᴬᵂ
@@ -1602,11 +1572,13 @@ HollywoodSuite80s&90s(HS8090).ca	Hollywood Suite 80s & 90s|PRIME: HOLLYWOOD SUIT
 Home&GardenTelevision(HGTHD).ca	Home & Garden Television|PRIME: OMNI TELEVISION ᴿᴬᵂ
 Home.Shopping.Network.us2	Home Shopping Network|TV: HOME SHOPPING NETWORK ᴿᴬᵂ
 HomeMadeNation(PTVHOME).us	Home Made Nation|PRIME: HOME.MADE.NATION ᴿᴬᵂ|RK: HOME.MADE.NATION ᴿᴬᵂ
+HomeMadeNation.us	US - Home.Made.Nation|AT&T: HOME.MADE.NATION ᴿᴬᵂ
 HomeNetwork(HOMENET).ca	Home Network|PRIME: HOME NETWORK ᴿᴬᵂ
 Homeful(HFUSA).us	Homeful|PRIME: HOMEFUL ᴿᴬᵂ|RK: HOMEFUL ᴿᴬᵂ
 HomesUndertheHammer(HUTH).uk	Homes Under the Hammer|PRIME: HOMES UNDER THE HAMMER ᴿᴬᵂ
 Homicide(HOMICID).fr	Homicide|FR: HOMICIDE TV HD
 HongKongFightClub(HKFC).us	Hong Kong Fight Club|AT&T: HONG KONG FIGHT CLUB ᴿᴬᵂ
+HorrorMachine.us	US - Horror Machine|AT&T: HORROR MACHINE ᴿᴬᵂ
 HorrorPlus.us	US - Horror Plus|AT&T: HORROR PLUS ᴿᴬᵂ
 HotCountry(MAXCMT).uk	Hot Country|L1: NOTTS COUNTY
 HotOnes(XMVHO).us	Hot Ones|PRIME: HOT ONES ᴿᴬᵂ|RK: HOT ONES ᴿᴬᵂ
@@ -1614,8 +1586,6 @@ HowTo(WBTV3S).us	How To|PRIME: HOW TO ᴿᴬᵂ|RK: HOW TO ᴿᴬᵂ
 HowTo.us	US - How To|TUBI: HOW TO ᴿᴬᵂ
 HumMasala(MASALA).us	Hum Masala|AT&T: HUM MASALA ᴿᴬᵂ
 HumSitaray(HUMST).us	Hum Sitaray|AT&T: HUM SITARAY ᴿᴬᵂ
-Hunan.TV.fr	Hunan TV|AF: SUNNA TV
-HuntChannel.us	US - Hunt Channel|LA: PARAMOUNT CHANNEL|LA: PARAMOUNT CHANNEL HD
 HunterxHunter(HUNHUN).us	Hunter x Hunter|PRIME: HUNTER X HUNTER ᴿᴬᵂ
 I(Almost)GotAwayWithIt(WBTV14).us	I (Almost) Got Away With It|PRIME: I  (ALMOST) GOT AWAY WITH IT ᴿᴬᵂ|RK: I (ALMOST) GOT AWAY WITH IT ᴿᴬᵂ
 ICIARTVHD(ARTVHD).ca	ICI ARTV HD|CA FR: ICI ARTV HD
@@ -1623,25 +1593,21 @@ ICIAcadie-CBAFT.ca	CA - ICI Acadie|CA FR: ICI TELE ACADIE HD
 ICICBVTQuebecQCHD.ca	ICI CBVT Quebec QC HD.ca|CA FR: ICI TELE EST-QUEBEC HD
 ICICBWFTManitoba.ca	ICI Manitoba CBWFT.ca|CA FR: ICI TELE MANITOBA HD
 ICICKTVSaguenayQCHD.ca	ICI (CKTV) Saguenay, QC HD.ca|CA FR: ICI TELE SAGUENAY HD
+ICIExplora(EXPLORA).ca	ICI Explora|CA FR: ICI EXPLORA HD|CA EN: ICI EXPLORA
 ICIMontreal.ca	CA - ICI Montreal|CA: ICI MONTREAL
 ICIOntario-CBLFT.ca	CA - ICI Radio-Canada Télé Toronto|CA FR: ICI RADIO TELE TORONTO HD|CA FR: ICI RADIO-CANADA TELE TORONTO
 ICIOttawaON.ca	ICI CBOFT Ottawa ON HD.ca|CA FR: ICI TELE OTTAWA-GATINEAU HD
 ICIRDI(RDI).ca	ICI RDI|CA: ICI RDI|CA FR: ICI RDI HD
-ICITele(ICIQ).ca	ICI Tele|CA FR: ICI TELE HD
-ICITeleMaurice-CKTM.ca	CA - ICI Radio-Canada Télé Mauricie|CA FR: ICI TELE MAURICIE HD
 ICITeleVancouver-CBUFT.ca	CA - ICI Radio-Canada Télé Vancouver|CA FR: ICI RADIO CANADA TELE VANCOUVER HD
 ID.uk	ID|UK: ID
-IFC.HD.us2	IFC HD|PRIME: IFC ᴿᴬᵂ|TV: IFC ᴿᴬᵂ
-IFC.us	US - IFC|US: IFC HD
+IFC.us	US - IFC|PRIME: IFC ᴿᴬᵂ|US: IFC HD
 IFCFilmsPicks(IFCFILM).us	IFC Films Picks|PRIME: IFC FILMS PICKS ᴿᴬᵂ|RK: IFC FILMS PICKS ᴿᴬᵂ
 IFCFilmsPicks.us	US - IFC Films Picks|AT&T: IFC FILMS PICKS ᴿᴬᵂ
-IL.TV.fr	IL TV|AF: ITV
 INFAST.US.us2	INFAST US|TV: INFAST ᴿᴬᵂ
 INFAST.us	US - INFAST|US: INK MASTER 4K
 INSP.HD.us2	INSP HD|TV: INSP ᴿᴬᵂ
 INSP.us	US - INSP|US: INSP HD|AT&T: INSP ᴿᴬᵂ
 INTRAVEL(INSITRA).us	INTRAVEL|PRIME: PBS TRAVEL ᴿᴬᵂ
-INWILD(INWILD).us	INWILD|24/7: RAISING WILD
 INWONDER(INSIWON).us	INWONDER|TV: INWONDER ᴿᴬᵂ
 INWONDER.us	US - INWONDER|AT&T: WONDER ᴿᴬᵂ
 ION(IONSTR).us	ION|PRIME: ION ᴿᴬᵂ|TUBI: ION ᴿᴬᵂ
@@ -1675,8 +1641,10 @@ IdealWorld(IDEAL).uk	Ideal World|UK: IDEAL WORLD 4K ◉|UK: IDEAL WORLD HD ◉
 In.The.Garage.us2	In The Garage|PRIME: IN THE GARAGE ᴿᴬᵂ|TUBI: IN THE GARAGE ᴿᴬᵂ
 IncredibleDr.Pol(DISTIDP).us	Incredible Dr. Pol|RK: INCREDIBLE DR. POL ᴿᴬᵂ
 IndependentKFAA.us	US - Independent KFAA Dallas FORT WORTH TX|TV: DALLAS, TX KFAA IND 29 A3 HD MIAMI ᶜᶦᵗʸ ᴿᴬᵂ
+IndiaTV(INDIA).us	India TV|AT&T: INDIA TV ᴿᴬᵂ
 IndiePlex.us	US - IndiePlex|US: INDIEPLEX HD|LA: INDIEPLEX HD
 IndiePlexPacific.us	US - IndiePlex West|AT&T: INDIEPLEX ᴿᴬᵂ
+InfoWars.us	US - InfoWars|US: INFOWARS TV HD
 InsideCrime(INSCRUK).uk	Inside Crime|PRIME: INSIDE CRIME ᴿᴬᵂ
 Intervention(INTVINT).uk	Intervention|PRIME: INTERVENTION ᴿᴬᵂ
 Investigation.Discovery.HD.us2	Investigation Discovery HD|TV: INVESTIGATION DISCOVERY ᴿᴬᵂ
@@ -1687,6 +1655,7 @@ InvestigationDiscoveryPacific.us	US - INVESTIGATION DISCOVERY WEST|US: ID INVEST
 Iqraa.TV.fr	Iqraa TV|FR: ZITATA TV
 IslamChannel(ISLAM).uk	Islam Channel|UK: 24/7 PIXAR CHANNEL 4K
 Isn'tItRomantic(AMZADH).us	Isn't It Romantic|PRIME: ISN'T IT ROMANTIC ᴿᴬᵂ
+It'sAnime(IA1).us	It's Anime|AT&T: BIG A ANIME ᴿᴬᵂ
 JAIL(JAILUK).uk	JAIL|PRIME: JAIL ᴿᴬᵂ
 JAJAJA(JAJAJA).us	JAJAJA|PRIME: JAJAJA ᴿᴬᵂ
 JUSNow(JUSNOW).us	JUS Now|AT&T: JUS NOW ᴿᴬᵂ
@@ -1694,9 +1663,9 @@ JUSONE(JUS1).us	JUS ONE|AT&T: JUS ONE ᴿᴬᵂ
 Jewelry.Television.us2	Jewelry Television|TV: JEWELRY TELEVISION ᴿᴬᵂ
 JewelryTVExtra(JTVXTRA).us	Jewelry TV Extra|US: JEWELRY tv
 Jewish.Life.TV.us2	Jewish Life TV|PRIME: JEWISH LIFE TELEVISION ᴿᴬᵂ
-JohnnyCarson(VIZJOCA).us	Johnny Carson|24/7: JOHNNY BRAVO
 JohnnyCarsonTV(JCARTV).us	Johnny Carson TV|PRIME: JOHNNY CARSON TV ᴿᴬᵂ|RK: JOHNNY CARSON TV ᴿᴬᵂ
 JohnnyCarsonTV.us	US - Johnny Carson TV|TUBI: THE JOHNNY CARSON SHOW ᴿᴬᵂ|AT&T: JOHNNY CARSON TV ᴿᴬᵂ
+JordanTV(JORDANA).us	Jordan TV|AT&T: JORDAN TV ᴿᴬᵂ
 Judge&Jury(PRMVDO).us	Judge & Jury|PRIME: JUDGE & JURY ᴿᴬᵂ
 JudgeFaith(VIZJUDF).us	Judge Faith|AT&T: JUDGE FAITH TV ᴿᴬᵂ
 JudgeNosey(JDNOSEY).us	Judge Nosey|PRIME: JUDGE NOSEY ᴿᴬᵂ|RK: JUDGE NOSEY ᴿᴬᵂ
@@ -1714,6 +1683,7 @@ KCAL(Independent)(KCAL).us	KCAL|US: CBS 9 (KCAL) LOS ANGELES HD
 KCBA-DT(CWPLUS)(KCBADT).us	KCBA-DT|US: FOX 35 (KCBA) SALINAS HD
 KCOY(TELE)(KCOY).us	KCOY|US: CBS 12 (KCOY) SANTA MARIA HD
 KCRP-CD(UNIMAS)(KCRPCD).us	KCRP-CD|TX: CORPUS CHRISTI: UNIMÁS 41 KCRP-CD ᴿᴬᵂ
+KCTV(CBS)(KCTV).us	KCTV|AT&T: KNOCK TV ᴿᴬᵂ
 KDCU-DT(UNI)(KDCUDT).us	KDCU-DT|KS: WICHITA: UNIVISION 46 KDCU-DT ᴿᴬᵂ
 KDEN(TELE)(KDEN).us	KDEN|US: NBC (KDEN) TELEMUNDO (D) ᴿᴬᵂ
 KDJT-CD(UNIMAS)(KDJTCD).us	KDJT-CD|CA: SALINAS-MONTEREY: UNIMÁS 33 KDJT-CD ᴿᴬᵂ
@@ -1735,7 +1705,6 @@ KGHB-CD(UNIMAS)(KGHBCD).us	KGHB-CD|CO: PUEBLO-COLORADO SPRINGS: UNIMÁS 27 KGHB-
 KGNG-LD(HSN)(KGNGLD).us	KGNG-LD|US: GANGLAND 4K
 KGW(NBC)(KGW).us	KGW|US: NBC 8 (KGW) PORTLAND (A) ᴿᴬᵂ|US: NBC 8 (KGW) PORTLAND (H) ᴿᴬᵂ
 KICCTV(KICCTV).uk	KICC TV|UK: PICK TV ◉
-KIIN-DT(PBS)(KIINDT).us	KIIN-DT|24/7: KICKIN' IT
 KINC(UNI)(KINC).us	KINC|NV: LAS VEGAS: UNIVISION 15 KINC ᴿᴬᵂ
 KJNB-LD2(CBS)(KJNBLD2).us	KJNB-LD2|US: CBS 39 (KJNB-LD2) JONESBORO HD
 KJZZ(Independent)(KJZZ).us	KJZZ|TV: SALT LAKE CITY, UT KJZZ IND 14 A3 HD PHILADELPHIA ᶜᶦᵗʸ ᴿᴬᵂ
@@ -1755,7 +1724,6 @@ KRDO-DT2(TELE)(KRDODT2).us	KRDO-DT2|US: TELEMUNDO 13 (KRDO-DT2) PUEBLO ᴴᴰ
 KREN(CableOnly)(UNI)(KRENCAB).us	KREN (Cable Only)|NV: RENO: UNIVISION 27 KREN-TV ᴿᴬᵂ
 KRNS-CD(UNIMAS)(KRNSCD).us	KRNS-CD|NV: RENO: UNIMÁS 46 KRNS-CD ᴿᴬᵂ
 KRNV(ROARTV)(KRNV).us	KRNV|US: NBC 7 (KRNV) RENO (D) ᴿᴬᵂ|US: NBC 7 (KRNV) RENO (H) ᴿᴬᵂ
-KRON(CW)(KRON).us	KRON|24/7: KRYPTON
 KRQE-DT2(Independent)(KRQEDT2).us	KRQE-DT2|US: FOX (KRQEDT2) ALBUQUERQUE NEW MEXICO
 KSTS(TELE)(KSTS).us	KSTS|US: NBC (KSTS) TELEMUNDO (D) ᴿᴬᵂ
 KTFF-DT(UNIMAS)(KTFFDT).us	KTFF-DT|CA: FRESNO: UNIMÁS 61 KTFF-DT ᴿᴬᵂ
@@ -1779,7 +1747,6 @@ KUTU-CD(UNI)(KUTUCD).us	KUTU-CD|OK: TULSA: UNIMÁS 25.2 KUTU-CD ᴿᴬᵂ
 KUVN-DT(UNI)(KUVNDT).us	KUVN-DT|TX: DALLAS-FORT WORTH: UNIVISION 23 KUVN-DT ᴿᴬᵂ
 KVDA(TELE)(KVDA).us	KVDA|US: NBC (KVDA) TELEMUNDO (D) ᴿᴬᵂ
 KVEA(TELE)(KVEA).us	KVEA|US: NBC (KVEA) TELEMUNDO (D) ᴿᴬᵂ
-KVEAStream(KVEASTR).us	KVEA Stream|24/7: SEAL TEAM
 KVER-CD(UNI)(KVERCD).us	KVER-CD|CA: PALM SPRINGS: UNIVISION 41 KVER-CD ᴿᴬᵂ
 KVOS(UNI)(KVOS).us	KVOS|WA: SEATTLE-BELLINGHAM: UNIVISION 12 KVOS-TV ᴿᴬᵂ
 KVYE-DT(UNI)(KVYEDT).us	KVYE-DT|AZ: YUMA: UNIVISION 7 KVYE ᴿᴬᵂ
@@ -1791,8 +1758,9 @@ KanaalZ.be	BE - KanaalZ|TS: CANAL Z ᴿᴬᵂ
 KanshiTV(KANSHI).uk	Kanshi TV|UK: 24/7 ANIME TV 4K
 Ketnet.be	KETNET|BE-VIP: KETNET ᴿᴬᵂ|TS: KETNET ᴿᴬᵂ
 Kids&FamilyFun(PPLUSKIDFF).us	Kids & Family Fun|PRIME: KIDS & FAMILY FUN ᴿᴬᵂ
-KidsInTheHall.us	US - Kids in the Hall|US: KING OF THE HILL 4K|US: 24/7 KING OF THE HILL
+KidsInTheHall.us	US - Kids in the Hall|US: KING OF THE HILL 4K
 KidsintheHall(XMVKH).us	Kids in the Hall|PRIME: KIDS IN THE HALL ᴿᴬᵂ
+KitchenNightmares(TVPKNTM).us	Kitchen Nightmares|US: KITCHEN NIGHTMARES UK 4K|US: KITCHEN NIGHTMARES US 4K
 KnowledgeNetwork.ca	CA - KNOWLEDGE NETWORK|CA: KNOWLEDGE KIDS
 L'Équipe(LEQUIPE).fr	L'Équipe|FR: L'ÉQUIPE LIVE FOOT ᴴᴰ|FR: L'ÉQUIPE SPORT ᴴᴰ
 L1.TV.be	L1 TV|BE-VIP: L1 TV ᴿᴬᵂ
@@ -1812,6 +1780,7 @@ LaChaîneMétéo(CHAINME).fr	La Chaîne Météo|VIP: LA CHAINE METEO
 LaLigaTV(Independent)(LALIGAAU).uk	La Liga TV|PRIME: LALIGATV ᴿᴬᵂ|VIP: LALIGA TV SD
 LaRosadeGuadalupe(RODGUAA).us	La Rosa de Guadalupe|AT&T: LA ROSA DE GUADALUPE ᴿᴬᵂ
 Laff.us	US - LAFF TV|US:  LAFF TV  HD
+Laff.us2	Laff|AT&T: LAFF ᴿᴬᵂ
 LaffMore(LAFFTV).us	Laff More|PRIME: LAFF MORE ᴿᴬᵂ|RK: LAFF MORE ᴿᴬᵂ
 LaffMore.us	US - Laff More|AT&T: LAFF MORE ᴿᴬᵂ
 Las3Marias(LAS3M).us	Las 3 Marias|PRIME: LAS 3 MARIAS ᴿᴬᵂ
@@ -1825,7 +1794,7 @@ Le.Figaro.TV.fr	Le Figaro TV|VIP: LE FIGARO TV
 LeCanalVie(VIE).ca	Le Canal Vie|CA FR: CANAL VIE HD
 Legend(LEGENDVM).uk	Legend|UK: LEGEND ◉
 Lens.fr	FR - Lens|FR: LEGO ᴿᴬᵂ
-Leverage(WAZFVO).us	Leverage|PRIME: LEVERAGE ᴿᴬᵂ|US: LEVERAGE REDEMPTION ᴿᴬᵂ
+Leverage(WAZFVO).us	Leverage|PRIME: LEVERAGE ᴿᴬᵂ
 Lidia'sKitchen(XMVLK).us	Lidia's Kitchen|PRIME: LIDIA'S KITCHEN ᴿᴬᵂ
 LifeBelowZero(LBZ).us	Life Below Zero|PRIME: LIFE BELOW ZERO ᴿᴬᵂ
 Lifetime(Canada)(LIFEC).ca	Lifetime (Canada)|PRIME: LIFETIME (CANADA) ᴿᴬᵂ|CA EN: LIFETIME HD
@@ -1851,11 +1820,9 @@ LivingWithEvil(WBTVLWE).us	Living With Evil|PRIME: LIVING WITH EVIL ᴿᴬᵂ|RK
 Local10WPLG.us	US - Local 10 WPLG Miami FL|TV: MIAMI, FL WPLG  IND 10 A3 HD MIAMI-FT.LAUDERDALE ᶜᶦᵗʸ ᴿᴬᵂ
 Logo.us	US - LOGO|US: LOGO HD|AT&T: LOGO ᴿᴬᵂ
 Logo.us2	Logo|TV: LOGO ᴿᴬᵂ
-LondonLive.uk	UK - London Live|UK: LONDON LIVE ◉
-LoneStar(LS).us	Lone Star|24/7: LONE STAR LAW
-LoneStarClassics.us	US - Lone Star Classics|US: LOONEY TUNES CARTOONS CLASSIC 4K
 LooLoo.Kids.TV.us2	LooLoo Kids TV|TV: LOOLOO KIDS ᴿᴬᵂ
 Love&Marriage(WBTV7S).us	Love & Marriage|PRIME: LOVE AND MARRIAGE ᴿᴬᵂ|TUBI: LOVE & MARRIAGE ᴿᴬᵂ
+LoveAfterLockUp(LOAFLOUP).us	Love After Lock Up|TV: LOVE AFTER LOCKUP ᴿᴬᵂ
 LoveNature.us	US - Love Nature|US: LOVE NATURE ᴿᴬᵂ
 LoveNatureenEspañol(LNSUS).us	Love Nature en Español|RK: LOVE THE PLANET EN ESPAÑOL ᴿᴬᵂ
 LoveTVHD(LOVEHDPL).us	Love TV HD|PRIME: DOVE TV ᴿᴬᵂ|TV: DOVE TV ᴿᴬᵂ
@@ -1871,8 +1838,6 @@ MASNHD(MASNHD).us	MASN HD|TV: MASN ᴿᴬᵂ
 MAtvHD(MAHD).ca	MAtv HD|CA EN: MAV TV HD
 MAtvHDQuebec(MAQHD).ca	MAtv HD Quebec|CA FR: TVA QUEBEC HD
 MAtvSherbrooke(MASHH).ca	MAtv Sherbrooke|CA FR: V SHERBROOKE
-MBC.America.us2	MBC America|AT&T: BBC AMERICA ᴿᴬᵂ
-MBC.fr	FR - MBC|FR:  MBC SAT HD
 MBCDrama.us	US - MBC Drama|AT&T: BBC DRAMA ᴿᴬᵂ|AT&T: DMC DRAMA ᴿᴬᵂ
 MBLiveTV(MBLIVE).fr	MB Live TV|AF: MOLIERE TV
 MCMHD(MCMHD).fr	MCM HD|FR: MCM HD
@@ -1891,15 +1856,16 @@ MGM+Marquee.us	US - MGM+ Marquee|AT&T: MGM+ MARQUEE ᴿᴬᵂ
 MGM.Presents:.Horror.us2	MGM Presents: Horror|PRIME: MGM PRESENTS: HORROR ᴿᴬᵂ
 MGMPresents(MGMPRES).us	MGM Presents|PRIME: MGM PRESENTS: ACTION ᴿᴬᵂ
 MHzMysteries(MHZNOW).us	MHz Mysteries|PRIME: MHZ MYSTERIES ᴿᴬᵂ
-MILB-RenoAces.us	MILB - Reno Aces|24/7: RECESS
+MLB-AtlantaBraves.us	MLB - Atlanta Braves|US: MLB ATLANTA BRAVES ᴿᴬᵂ|AT&T: ATLANTA BRAVES ᴿᴬᵂ
+MLB-BaltimoreOrioles.us	MLB - Baltimore Orioles|US: MLB BALTIMORE ORIOLES ᴿᴬᵂ|AT&T: BALTIMORE ORIOLES ᴿᴬᵂ
 MLB-LosAngelesDodgers.us	MLB - Los Angeles Dodgers|US: MLB LOS ANGELES DODGERS ᴿᴬᵂ|AT&T: LOS ANGELES DODGERS ᴿᴬᵂ
+MLB-NewYorkMets.us	MLB - New York Mets|US: MLB NEW YORK METS ᴿᴬᵂ|AT&T: NEW YORK METS ᴿᴬᵂ
 MLB.Network.HD.Alternate.us2	MLB Network HD Alternate|AT&T: BIG TEN NETWORK ALTERNATE ᴿᴬᵂ
 MLB.Network.Strike.Zone.HD.us2	MLB Network Strike Zone HD|AT&T: MLB STRIKE ZONE ᴿᴬᵂ
 MLBBigInning.us	US - MLB Big Inning|AT&T: MLB BIG INNING ᴿᴬᵂ
 MLBNetwork.us	US - MLB NETWORK|US: MLB NETWORK
 MLBStrikeZone-MLBSZ1(MLBSZ1).us	MLB Strike Zone - MLBSZ1|TV: MLB STRIKE ZONE ᴿᴬᵂ
 MLBStrikeZone.us	US - MLB Strike Zone|US: MLB STRIKE ZONE HD
-MLS-AustinFC.us	MLS - Austin FC|AT&T: IFC ᴿᴬᵂ
 MS.NOW.HD.us2	MS NOW HD|TV: MS NOW ᴿᴬᵂ
 MSG.Plus.us2	MSG Plus|US: MSG PLUS HD
 MSG.SportsZone.us2	MSG SportsZone|PRIME: MSG SPORTSZONE ᴿᴬᵂ|RK: MSG SPORTS ZONE ᴿᴬᵂ
@@ -1918,26 +1884,17 @@ MTV(MTVE).uk	MTV|UK: MTV 4K
 MTV(MTVLCHD).ca	MTV|CA: MTV
 MTV.us	US - MTV|US: MTV HD|LA: MTV HD
 MTV2.us	US - MTV 2|US: MTV 2 HD|AT&T: MTV2 ᴿᴬᵂ
-MTV90s.uk	UK - MTV 90s|UK: MTV 90s
 MTVHD(MTVFRHD).fr	MTV HD|FR: MTV HEVC|FR: MTV 4K
 MTVIndia(MTVIND).us	MTV India|AT&T: NDTV INDIA ᴿᴬᵂ
-MTVLive.uk	UK - MTV Live|UK: MTV LIVE 4K
 MTVLive.us	US - MTV LIVE|US: MTV LIVE HD|LA: MTV LIVE HD
 MTVPacific.us	US - MTV WEST|TV: MTV WEST ᴿᴬᵂ
 MTVVL.be	BE - MTV VL|BE-VIP: MTV NL ᴿᴬᵂ
-MULTISPORTS1.fr	FR - MULTISPORTS 1|VIP: MULTI SPORTS 1 ᴴᴰ|FR: MULTISPORTS 1 HD
-MULTISPORTS2.fr	FR - MULTISPORTS 2|VIP: MULTI SPORTS 2 ᴴᴰ|FR: MULTISPORTS 2 HD
-MULTISPORTS3.fr	FR - MULTISPORTS 3|VIP: MULTI SPORTS 3 ᴴᴰ|FR: MULTISPORTS 3 HD
-MULTISPORTS4.fr	FR - MULTISPORTS 4|VIP: MULTI SPORTS 4 ᴴᴰ|FR: MULTISPORTS 4 HD
-MULTISPORTS5.fr	FR - MULTISPORTS 5|VIP: MULTI SPORTS 5 ᴴᴰ|FR: MULTISPORTS 5 HD
-MULTISPORTS6.fr	FR - MULTISPORTS 6|FR: MULTISPORTS 6 HD
 MUSEUM.TV.fr	MUSEUM TV|FR: MUSEUM 4K
 MUSEUMTV.fr	FR - MUSEUM TV|FR: MUSEUM HD
 MUTV.HD.uk	MUTV HD|VIP: MUTV ᴴᴰ|VIP: MUTV ᴿᴬᵂ
 MYWNYO.us	US - MY WNYO Buffalo NY|US: MY 49 BUFFALO NY (WNYO)
 MYWPNT.us	US - MY MY22 WPNT Pittsburgh PA|US: CW PITTSBURGH
 MYWWOR.us	US - MY WWOR NEW JERSEY|US: MY 9 WWOR NEW YORK
-MaaMusic.us	US - Maa Music|AT&T: SAGA MUSIC ᴿᴬᵂ
 MagellanTVWildest(VIZMAG).us	MagellanTV Wildest|PRIME: MAGELLANTV WILDEST ᴿᴬᵂ|RK: MAGELLANTV WILDEST ᴿᴬᵂ
 MagellanTVWildest.us	US - MagellanTV Wildest|AT&T: MAGELLANTV WILDEST ᴿᴬᵂ
 Magnolia.Network.HD.us2	Magnolia Network HD|TV: MAGNOLIA NETWORK ᴿᴬᵂ
@@ -1948,8 +1905,7 @@ MakefulTV.ca	CA - MAKEFUL|CA: MAKEFUL
 ManchesterUnitedTelevision(MUTV).uk	Manchester United Television|UK: MANCHESTER UNITED ᴴᴰ ◉
 Mangas(MANGAS).fr	Mangas|PRIME: MANGAS ᴿᴬᵂ|FR: MANGAS HEVC
 Mangas.fr	Mangas|PRIME: MANGAS ᴿᴬᵂ|FR: MANGAS HEVC
-Maritima.TV.fr	Maritima TV|AF: RTI TV
-MaritimaTV.fr	FR - Maritima TV|FR:  MA TV HD
+ManoramaNews(MNINDAMZ).us	Manorama News|AT&T: MANORAMA NEWS ᴿᴬᵂ
 MarqueeSports.us	US - Marquee Sports Network|US: MARQUEE SPORTS NETWORK HD
 MarriedtoMedicine(XAZTC).uk	Married to Medicine|PRIME: MARRIED TO MEDICINE ᴿᴬᵂ
 MaverickBlackCinema(VIZMAVB).us	Maverick Black Cinema|PRIME: MAVERICK BLACK CINEMA ᴿᴬᵂ|RK: MAVERICK BLACK CINEMA ᴿᴬᵂ
@@ -1957,16 +1913,20 @@ MaverickBlackCinema.us	US - Maverick Black Cinema|TUBI: MAVERICK BLACK CINEMA �
 Max(MX).ca	Max|CA: MAX
 MeTV+(METVPLS).us	MeTV+|US: ME TV|TV: METV ᴿᴬᵂ
 MeTV.Toons.us2	MeTV Toons|TV: METV TOONS ᴿᴬᵂ
+MeTV.us	US - MeTV|AT&T: METV ᴿᴬᵂ
 MeTvToons.us	US - MeTV Toons|US: METV TOONS HD
 MeatEater(MEATE).us	MeatEater|PRIME: MEATEATER ᴿᴬᵂ|TV: MEATEATER ᴿᴬᵂ
+MeatEater.us	US - MeatEater|AT&T: MEATEATER ᴿᴬᵂ
 Mediaset.Italia.be	Mediaset Italia|BE-VIP: MEDIASET ITALIA ᴿᴬᵂ|TS: MEDIASET ITALIA ᴿᴬᵂ
 Mega.TV.HD.us2	Mega TV HD|US: MEGA TV
 Mexicanal.us	US - Mexicanal|AT&T: MEXICANAL ᴿᴬᵂ
 MezzoLive(MEZZLHD).ca	Mezzo Live|CA FR: MEZZO LIVE HD
 MezzoLive(MEZZLHD).fr	Mezzo Live|PRIME: MEZZO LIVE ᴿᴬᵂ|FR: MEZZO LIVE HD
 MidsomerMurders(MIDSMUR).us	Midsomer Murders|PRIME: MIDSOMER MURDERS ᴿᴬᵂ|RK: MIDSOMER MURDERS ᴿᴬᵂ
+MilenioTelevision.us	US - Milenio Televisión|AT&T: MILENIO TELEVISIÓN ᴿᴬᵂ
 MilitaryHeroesByHistory.us	US - Military Heroes By History|AT&T: MILITARY HEROES ᴿᴬᵂ
 MilitaryHistoryChannel.us	US - MILITARY HISTORY|US: MILITARY HISTORY
+MillionDollarListingVault(MDLV).us	Million Dollar Listing Vault|PRIME: MILLION DOLLAR LISTING VAULT ᴿᴬᵂ|RK: MILLION DOLLAR LISTING VAULT ᴿᴬᵂ
 MinnesotaTwins(MNNT).us	Minnesota Twins|US: MINNESOTA WILD
 MiramaxMovieChannel(MMC).us	Miramax Movie Channel|PRIME: MIRAMAX MOVIE CHANNEL ᴿᴬᵂ|RK: MIRAMAX MOVIES ᴿᴬᵂ
 MiramaxMovieChannel.us	US - Miramax Movie Channel|AT&T: MIRAMAX MOVIE CHANNEL ᴿᴬᵂ
@@ -1979,7 +1939,6 @@ MoonbugKids(MOONB).us	Moonbug Kids|RK: MOONBUG KIDS ᴿᴬᵂ
 More4(MORE4).uk	More 4|UK: MORE 4 4K ◉|UK: MORE 4 HEVC HD
 More4+1.uk	UK - More4 +1|UK: MORE 4+1
 More4.HD.uk	More4 HD|UK: MORE4 ◉
-MotoAmericaTV.us	US - MotoAmerica TV|US: Moto America TV
 Movie.Hub.Action.us2	Movie Hub Action|RK: MOVIE HUB ACTION ᴿᴬᵂ
 Movie.Hub.us2	Movie Hub|RK: MOVIE HUB ᴿᴬᵂ
 MovieFavoritesbyLifetime(VIZMFL).us	Movie Favorites by Lifetime|PRIME: MOVIE FAVORITES BY LIFETIME ᴿᴬᵂ|RK: MOVIE FAVORITES BY LIFETIME ᴿᴬᵂ
@@ -1993,6 +1952,7 @@ Moviesphere(MOVSPH).us	Moviesphere|PRIME: MOVIESPHERE ᴿᴬᵂ|TV: MOVIESPHERE 
 Moviesphere(MVSPUK).uk	Moviesphere|PRIME: MOVIESPHERE BY LIONSGATE ᴿᴬᵂ
 MrBeanAnimated(MRBEANA).us	Mr Bean Animated|US: MR BEAN ANIMATED 4K
 MrBeanLiveAction(MRB).uk	Mr Bean Live Action|PRIME: MR BEAN LIVE ACTION ᴿᴬᵂ
+MrBeanLiveAction.us	US - Mr. Bean Live Action|AT&T: MR BEAN LIVE ACTION ᴿᴬᵂ
 MrBeast(MRBEAST).us	MrBeast|PRIME: MRBEAST ᴿᴬᵂ|TUBI: MRBEAST ᴿᴬᵂ
 MuchMusicHD(MUCHHD).ca	Much Music HD|CA: MUCH MUSIC
 MuchMusicNetwork(MUCH).ca	MuchMusic Network|CA EN: MUCH_MUSIC
@@ -2006,9 +1966,7 @@ MusicChoiceHip-HopandRandB.us	US - Music Choice Hip-Hop and R&B|US: MUSIC CHOICE
 MusicChoiceJazz.us	US - Music Choice Jazz|US: MUSIC CHOICE  MAX
 MusicChoicePopHits.us	US - Music Choice Pop Hits|US:  MUSIC CHOICE POP HITS
 MusicChoiceTropicales.us	US - Music Choice Tropicales|US: MUSIC CHOICE TROPICALES HD
-MyCuisine.fr	FR - My Cuisine|FR: TOM CRUISE 4K
 MySports10.ch	CH - MySports 10|CH: MY SPORTS 1 4K [MULTI-AUDIO]
-MySports10F.ch	CH - MySports 10 F|CH: MY SPORTS 1 HD (FR)
 MySports10HD(MYSPO).ch	My Sports 10 HD|CH: MY SPORTS 10 ᴿᴬᵂ
 MySports1HD(MYSPO1).ch	MySports 1 HD|CH: MY SPORTS 1 ᴿᴬᵂ
 MySports2.ch	CH - MySports 2|CH: MY SPORTS 2 4K [MULTI-AUDIO]|CH: MY SPORTS 2 ᴿᴬᵂ
@@ -2040,6 +1998,9 @@ MysteryX(MYSTXUK).uk	MysteryX|UK: YESTERDAY ◉
 Mythbusters(PTVUKMY).uk	Mythbusters|PRIME: MYTHBUSTERS ᴿᴬᵂ
 N12News12NewJersey.us	US - N12 News 12 New Jersey|US: NEW JERSEY 12 NEWS
 NASCAR.Channel.us2	NASCAR Channel|PRIME: NASCAR ᴿᴬᵂ
+NBA-AtlantaHawks.us	NBA - Atlanta Hawks|NBA: ATLANTA HAWKS ᴴᴰ|NBA: ATLANTA HAWKS SD
+NBA-DetroitPistons.us	NBA - Detroit Pistons|NBA: DETROIT PISTONS ᴴᴰ|NBA: DETROIT PISTONS SD
+NBA-Philadelphia76ers.us	NBA - Philadelphia 76ers|NBA: PHILADELPHIA 76ERS ᴴᴰ|NBA: PHILADELPHIA 76ERS SD
 NBA.League.Pass.1.us2	NBA League Pass 1|NBA: LEAGUE PASS 1 ᴴᴰ
 NBA.League.Pass.10.us2	NBA League Pass 10|NBA: LEAGUE PASS 10 ᴴᴰ
 NBA.League.Pass.2.HD.us2	NBA League Pass 2 HD|NBA: LEAGUE PASS 2 ᴴᴰ
@@ -2052,7 +2013,7 @@ NBA.League.Pass.8.HD.us2	NBA League Pass 8 HD|NBA: LEAGUE PASS 8 ᴴᴰ
 NBA.League.Pass.9.us2	NBA League Pass 9|NBA: LEAGUE PASS 9 ᴴᴰ
 NBAFAST(NBAFCH1).us	NBA FAST|TV: NBA FAST CHANNEL ᴿᴬᵂ
 NBATV.ca	CA - NBA TV|CA: NBA TV|CA EN: NBA TV HD
-NBAtv.us	US - NBA TV|NZ: NBA TV ᴿᴬᵂ
+NBAtv.us	US - NBA TV|PRIME: NBA TV HDTV ᴿᴬᵂ|NBA: NBA TV HD
 NBC.Comedy.Vault.us2	NBC Comedy Vault|PRIME: NBC COMEDY VAULT ᴿᴬᵂ|RK: NBC COMEDY VAULT ᴿᴬᵂ
 NBC.Sports.Bay.Area.Outer.Market.us2	NBC Sports Bay Area Outer Market|US: NBC SPORTS BAY AREA PLUS ALTERNATE (A) ᴿᴬᵂ
 NBC.Sports.Bay.Area.Plus.us2	NBC Sports Bay Area Plus|RK: NBC SF BAY AREA NEWS ᴿᴬᵂ
@@ -2269,17 +2230,17 @@ NBCWWLP.us	US - NBC WWLP Springfield MA|US: NBC 22 (WWLP) SPRINGFIELD (H) ᴿᴬ
 NBCWXIA.us	US - NBC WXIA Atlanta GA|PRIME: NBC ATLANTA NEWS (11ALIVE WXIA) ᴿᴬᵂ|US: NBC 11 (WXIA) ATLANTA (A) ᴿᴬᵂ
 NBCWXII.us	US - NBC WXII Winston-Salem NC|US: NBC 12 (WXII) GREENSBORO/HIGH POINT/WINSTON-SALEM (H) ᴿᴬᵂ|US: GREENSBORO, NC WXII NBC 12 (A) ᴿᴬᵂ
 NBCWYFF.us	US - NBC WYFF Greenville Spartanburg SC|US: NBC 4 (WYFF) GREENVILLE/SPARTANBURG/ASHEVILLE/ANDERSON (H) ᴿᴬᵂ|US: NBC (WYFF) GREENVILLE/SPARTANBURG/ASHEVILLE/ANDERSON (D) ᴿᴬᵂ
-NCI.fr	NCI|AF: NCI
 NDTVWorld.uk	UK - NDTV World|UK: 24/7 UNDERWORLD 4K
 NECN.New.England.Cable.News.us2	NECN New England Cable News|US: NBC NEW ENGLAND CABLE NEWS (NECN) (D) ᴿᴬᵂ
 NECN.us	US - NECN|US: NECN HD
 NESN.us	US - NESN|US: NESN ᵁᴴᴰ 3840P|US: NESN
+NESNNATION(NESNNAT).us	NESN NATION|PRIME: NESN NATION ᴿᴬᵂ|RK: NESN NATION ᴿᴬᵂ
 NESNplus.us	US - NESN Plus|US: NESN Plus HD|TV: NESN PLUS ᴿᴬᵂ
 NFL-CarolinaPanthers.us	NFL - Carolina Panthers|US: FLORIDA PANTHERS
 NFL-PhiladelphiaEagles.us	NFL - Philadelphia Eagles|US: PHILADELPHIA FLYERS
-NFL.Network.HD.us2	NFL Network HD|TV: NFL NETWORK ᴿᴬᵂ
 NFL.RedZone.HD.us2	NFL RedZone HD|TV: NFL REDZONE ᴿᴬᵂ
 NFLChannel(NFLDC1).us	NFL Channel|RK: NFL CHANNEL ᴿᴬᵂ
+NFLNetworkAlternate1(NFLNAL1).us	NFL Network Alternate 1|AT&T: NFL NETWORK ALT ᴿᴬᵂ
 NFLNetworkAlternate2(NFLNAL2).us	NFL Network Alternate 2|AT&T: BIG TEN NETWORK ALTERNATE 2 ᴿᴬᵂ
 NFLRedZone.us	US - NFL RED ZONE|AT&T: NFL REDZONE ᴿᴬᵂ
 NHK.WORLD-JAPAN.fr	NHK WORLD-JAPAN|VIP: NHK WORLD-JAPAN
@@ -2295,6 +2256,7 @@ NHL-ColumbusBlueJackets.us	NHL - Columbus Blue Jackets|US: COLUMBUS BLUE JACKETS
 NHL-DetroitRedWings.us	NHL - Detroit Red Wings|US: DETROIT RED WINGS
 NHL-EdmontonOilers.us	NHL - Edmonton Oilers|US: EDMONTON OILERS
 NHL-NewJerseyDevils.us	NHL - New Jersey Devils|US: NEW JERSEY DEVILS
+NHL-NewYorkRangers.us	NHL - New York Rangers|US: NEW YORK RANGERS
 NHL-OttawaSenators.us	NHL - Ottawa Senators|US: OTTAWA SENATORS
 NHL-PittsburghPenguins.us	NHL - Pittsburgh Penguins|US: PITTSBURGH PENGUINS
 NHL-SanJoseSharks.us	NHL - San Jose Sharks|US: SAN JOSE SHARKS
@@ -2303,10 +2265,10 @@ NHL-TampaBayLightning.us	NHL - Tampa Bay Lightning|US: TAMPA BAY LIGHTNING
 NHL-VancouverCanucks.us	NHL - Vancouver Canucks|US: VANCOUVER CANUCKS
 NHL-VegasGoldenKnights.us	NHL - Vegas Golden Knights|US: VEGAS GOLDEN KNIGHTS
 NHL-WinnipegJets.us	NHL - Winnipeg Jets|US: WINNIPEG JETS
-NHL.Network.HD.us2	NHL Network HD|TV: NHL NETWORK ᴿᴬᵂ
-NHLNetwork.us	US - NHL NETWORK|AT&T: NFL NETWORK ᴿᴬᵂ
+NOSTTheNostalgiaNetwork.us	US - NOST The Nostalgia Network|AT&T: NOST - THE NOSTALGIA NETWORK ᴿᴬᵂ
 NOVELAS.fr	NOVELAS|FR: NOVELAS 4K
 NOW.90s.uk	NOW 90s|UK: NOW 90S
+NOWTV(NWTV).us	NOW TV|AT&T: NOW TV ᴿᴬᵂ
 NPO.2.HD.be	NPO 2 HD|BE-VIP: NPO 2 ᴿᴬᵂ
 NPO.3.HD.be	NPO 3 HD|BE-VIP: NPO 3 ᴿᴬᵂ
 NPO1.be	NPO1|BE-VIP: NPO 1 ᴿᴬᵂ
@@ -2334,11 +2296,9 @@ NationalGeographicHD(NATGHD).fr	National Geographic HD|VIP: NATIONAL GEOGRAPHIC 
 NationalGeographicPacific.us	US - NAT GEO WEST|AT&T: GEO NEWS ᴿᴬᵂ
 NationalGeographicUSA(NGC).us	National Geographic USA|AT&T: NATIONAL GEOGRAPHIC ᴿᴬᵂ
 NationalGeographicWild(NGWILDE).uk	National Geographic Wild|UK: : NATIONAL GEOGRAPHIC WILD 4K ◉
-NationalGeographicWild.fr	FR - National Geographic Wild|VIP: NAT GEO WILD ᴴᴰ|FR: NAT GEO WILD 4K
 NationalGeographicWild.us	US - NAT GEO WILD|AT&T: NAT GEO WILD ᴿᴬᵂ
 NationalGeographicWildCanada(NGWILDC).ca	National Geographic Wild Canada|CA EN: NATIONAL GEOGRAPHIC WILD HD
 NationalGeographicWildHD(NGEOWHF).fr	National Geographic Wild HD|FR: NATIONAL GEOGRAPHIC WILD HEVC
-NationalLampoon.us	US - National Lampoon|AT&T: NATIONAL LAMPOON ᴿᴬᵂ
 Naturaleza(XALNZL).us	Naturaleza|RK: NATURALEZA SALVAJE ᴿᴬᵂ
 Nautical.Channel.HD.be	Nautical Channel HD|BE-VIP: NAUTICAL CHANNEL ᴿᴬᵂ
 NauticalChannel(NAUTCH).uk	Nautical Channel|UK: 24/7 NETFLIX CHANNEL 4K
@@ -2350,7 +2310,7 @@ News.12.Connecticut.us2	News 12 Connecticut|US: NEWS 12 CONNECTICUT
 News.12.Long.Island.us2	News 12 Long Island|US: NEWS 12 LONG ISLAND 4K
 News.12.Westchester.us2	News 12 Westchester|US: NEWS 12 WESTCHESTER HD
 News12NewYork(N12NY).us	News 12 New York|US: NEWS 12 NEW YORK ᴿᴬᵂ|RK: NEWS 12 NEW YORK ᴿᴬᵂ
-NewsNation.us2	NewsNation|US: NEWS NATION HD|TV: NEWSNATION ᴿᴬᵂ
+NewsNation.us2	NewsNation|US: NEWS NATION HD
 Newsmax2(NEWSMX2).us	Newsmax 2|RK: NEWSMAX2 ᴿᴬᵂ
 NewsmaxTV.us	US - NEWSMAX|US: NEWSMAX HD
 Newsy.us2	Newsy|US: NEWS Y HD
@@ -2361,7 +2321,6 @@ Nick.Jr.be	Nick Jr|BE-VIP: NICK JR. ᴿᴬᵂ|BE: NICK JR.
 NickJr+1.uk	UK - Nick Jr. +1|UK: NICK JUNIOR +1
 NickJr.uk	UK - Nick Jr.|UK: NICK JUNIOR|NOW: NICK JR ᴿᴬᵂ
 NickJrToo.uk	UK - Nick Jr Too|UK: NICK JUNIOR TOO
-NickToons.be	BE - NickToons|BE: NICKTOONS
 NickToonsPacific.us	US - NickToons West|AT&T: NICKTOONS ᴿᴬᵂ
 Nickelodeon(NICK).uk	Nickelodeon|UK: NICKELODEON 4K|UK: NICKELODEON
 Nickelodeon+1(NICKP1).uk	Nickelodeon +1|UK: NICKELODEON +1
@@ -2390,7 +2349,6 @@ NoticiasUnivision24/7(UNIVNWA).us	Noticias Univision 24/7|PRIME: NOTICIAS UNIVIS
 NoticiasUnivision24/7-NuevaYork(UNIVNWN).us	Noticias Univision 24/7 - Nueva York|AT&T: NOTICIAS UNIVISION 24/7 ᴿᴬᵂ
 NoursatEnglish(NOURMAR).us	Noursat English|AT&T: NOURSAT ENGLISH ᴿᴬᵂ
 NovelasTV(NOVELAS).fr	Novelas TV|FR: NOVELAS TV ᴴᴰ|FR: NOVELAS TV
-Novelasderomance(NOVROM).us	Novelas de romance|US: ONEPLAY ROMANCE ᴿᴬᵂ
 Novelisima(NOVELIS).us	Novelisima|RK: NOVELÍSIMA ᴿᴬᵂ
 Novo19HD(NOVO19H).fr	Novo19 HD|FR: NOVO19
 Now70s(NOW70UK).uk	Now 70s|UK: NOW 70S
@@ -2398,28 +2356,23 @@ Now80s(NOW80UK).uk	Now 80s|UK: NOW 80S
 Nuestra.Visión.us2	Nuestra Visión|AT&T: NUESTRA VISION ᴿᴬᵂ
 NuestraTeleInt.us	US - Nuestra Tele|AT&T: NUESTRA TELE ᴿᴬᵂ
 OANPlus(OANPLUS).us	OAN Plus|RK: OAN PLUS ᴿᴬᵂ
-OCSChoc.fr	FR - OCS Choc|FR: OCS CHOC HEVC|FR: OCS CHOC 4K
 OCSCityHD(OCSCIHD).fr	OCS City HD|FR: OCS CITY HEVC|FR: OCS CITY 4K
-OCSGeants.fr	FR - OCS Géants|FR: OCS GEANTS HEVC|FR: OCS GEANTS 4K
 OCSHD(OCSGO).fr	OCS HD|PRIME: OCS ᴿᴬᵂ|VIP: OCS ᴴᴰ
-OCSPulp.fr	FR - OCS Pulp|FR: OCS PULP HD
 OLPLAY.fr	OLPLAY|PRIME: OLPLAY ᴿᴬᵂ
 OMNI1(Independent)(CFMT).ca	OMNI1|CA: OMNI 1|CA EN: OMNI 1
 OMNI2(Independent)(CJMT).ca	OMNI2|CA: OMNI 2|CA EN: OMNI 2
 ONEChampionshipTV(ONECH).us	ONE Championship TV|PRIME: ONE CHAMPIONSHIP TV ᴿᴬᵂ|RK: ONE CHAMPIONSHIP TV ᴿᴬᵂ
 ONTV(ONTVUS).us	ON TV|RK: ÚN TV ᴿᴬᵂ
-ORTM.fr	ORTM|AF: ORTM
 OUTtv(OUTTV).ca	OUTtv|CA: OUT TV
 OWN.us	US - OWN|US: OWN HD|TV: OWN ᴿᴬᵂ
 OlympiaTVHD(OLYMPTV).fr	Olympia TV HD|VIP: OLYMPIA TV|FR: OLYMPIA TV HEVC
 Omroep.Zeeland.be	Omroep Zeeland|BE-VIP: OMROEP ZEELAND ᴿᴬᵂ
 One.America.News.Network.HD.us2	One America News Network HD|US: ONE AMERICAN NEWS NETWORK HD
 OneAmericaNewsNetwork.us	US - One America News Network OAN|AT&T: ONE AMERICA NEWS NETWORK ᴿᴬᵂ
+OneTV(ONETV).us	One TV|AT&T: ONE TV ᴿᴬᵂ
+OntarioLegislatureHD(OLAHD).ca	Ontario Legislature HD|CA FR: LEGISLATIVE ASSEMBLY OF ONTARIO
 OperationRepo(OPREPO).us	Operation Repo|AT&T: OPERATION REPO ᴿᴬᵂ
 OriginSports.us	US - Origin Sports|US: GINX ESPORTS HD
-Outdoor.Channel.HD.us2	Outdoor Channel HD|TV: OUTDOOR CHANNEL ᴿᴬᵂ
-OutdoorChannel.us	US - OUTDOOR CHANNEL|US: OUTDOOR CHANNEL HD
-OutdoorSportChannel(OSPC).us	Outdoor Sport Channel|AT&T: OUTDOOR CHANNEL ᴿᴬᵂ
 Outlaw(OUTLAW).us	Outlaw|PRIME: OUTLAW ᴿᴬᵂ
 Outside(OTVSTR).us	Outside|US: OUTSIDE TV HD|RK: OUTSIDE TV ᴿᴬᵂ
 OutsideTelevision.us	US - OUTSIDE TELEVISION|AT&T: OUTSIDE TV ᴿᴬᵂ
@@ -2475,16 +2428,13 @@ PLLNetwork(PLLNET).us	PLL Network|AT&T: LOL! NETWORK ᴿᴬᵂ
 PLUGRTLHD(PLRTLHD).be	PLUG RTL HD|BE: PLUG RTL HD  ◉|BE: PLUG RTL ◉
 POP.HD.us2	POP HD|US: POP HD|TV: POP ᴿᴬᵂ
 POWERNATION(PWRNTN).us	POWERNATION|PRIME: POWERNATION ᴿᴬᵂ|RK: POWERNATION ᴿᴬᵂ
-POWERNATION.us	US - POWERNATION|US: 24/7 POWER
+PSCPalestine(PSCPA).us	PSC Palestine|AT&T: PSC PALESTINE ᴿᴬᵂ
 PXSports.us	US - PX Sports|RK: PHLY SPORTS ᴿᴬᵂ
 Pac-12Insider(P12I).us	Pac-12 Insider|PRIME: PAC-12 INSIDER ᴿᴬᵂ
 PalestineLive(PLSTL).us	Palestine Live|AT&T: PALESTINE LIVE ᴿᴬᵂ
-Paramount+.with.Showtime.HD.(Pacific).us2	Paramount+ with Showtime HD (Pacific)|AT&T: PARAMOUNT+ WITH SHOWTIME WEST ᴿᴬᵂ
-Paramount+.with.Showtime.HD.us2	Paramount+ with Showtime HD|TV: PARAMOUNT+ WITH SHOWTIME EAST ᴿᴬᵂ|TV: PARAMOUNT+ WITH SHOWTIME WEST ᴿᴬᵂ
-Paramount+withShowtimePacific.us	US - Paramount+ with Showtime West|AT&T: PARAMOUNT+ WITH SHOWTIME ᴿᴬᵂ
+Paramount+.with.Showtime.HD.us2	Paramount+ with Showtime HD|TV: PARAMOUNT+ WITH SHOWTIME EAST ᴿᴬᵂ
 Paramount.Network.HD.us2	Paramount Network HD|TV: PARAMOUNT NETWORK ᴿᴬᵂ
-ParamountNetwork.us	US - PARAMOUNT NETWORK|US: PARAMOUNT HD
-ParamountNetworkPacific.us	US - Paramount Network West|AT&T: PARAMOUNT NETWORK ᴿᴬᵂ
+ParamountNetwork.us	US - PARAMOUNT NETWORK|US: PARAMOUNT HD|AT&T: PARAMOUNT NETWORK ᴿᴬᵂ
 ParisPremiere.fr	FR - Paris Première|FR: PARIS PREMIERE HD|FR: PARIS PREMIERE
 ParisPremière(PARPREM).fr	Paris Première|VIP: PARIS PREMIERE|VIP: PARIS PREMIERE ᴿᴬᵂ
 Pasiones.TV.US.us2	Pasiones TV US|AT&T: PASIONES ᴿᴬᵂ
@@ -2493,6 +2443,7 @@ PayPerView1Canada(PPV1C).ca	Pay Per View 1 Canada|CA FR: ES1 CANADA
 PeachtreeTV(CW)(WPCH).ca	Peachtree TV|CA: PEACH TREE
 PersonalInjuryCourt(PINCRT).us	Personal Injury Court|PRIME: PERSONAL INJURY COURT ᴿᴬᵂ
 PickleTV(PICKLTV).us	PickleTV|PRIME: PICKLETV ᴿᴬᵂ
+PickleTV.us	US - PickleTV|AT&T: PICKLETV ᴿᴬᵂ
 PickleballTV(PBTV).us	Pickleball TV|PRIME: PICKLEBALLTV ᴿᴬᵂ|RK: PICKLEBALL TV ᴿᴬᵂ
 PickleballTV.us	US - PickleballTV|US: PICKLEBALL  (PBTV) HD
 PinkPanther(PINKPAN).us	Pink Panther|PRIME: PINK PANTHER ᴿᴬᵂ
@@ -2512,8 +2463,6 @@ PlayMoreBlack.be	BE - Play More Black|BE: PLAY MORE BLOCK
 PlayMoreCinema.be	BE - Play More Cinema|BE: PLAY MORE CINEMA
 PlayMoreKicks.be	BE - Play More Kicks|BE: PLAY MORE KICKS
 PlaySportsGolf.be	BE - Play Sports Golf|BE: PLAY SPORTS GOLF HD
-PlaySportsOpen.be	BE - Play Sports Open|BE: PLAY SPORTS 6 (VLAANDEREN)|BE: PLAY SPORTS 7 (VLAANDEREN)
-Playboy.TV.us2	Playboy TV|US: ONEPLAY BabyTV ᴿᴬᵂ
 PlayersTV(PLAYERS).us	PlayersTV|TV: PLAYERS TV ᴿᴬᵂ
 PlutoNBCNewsNOW(PTVNNN).us	Pluto NBC News NOW|US: NBC NEWS NOW (A) ᴿᴬᵂ|US: NBC NEWS NOW (D) ᴿᴬᵂ
 PlutoTVCars(PTVCARS).us	Pluto TV Cars|RK: PLUTO TV CARS ᴿᴬᵂ
@@ -2523,15 +2472,16 @@ PlutoTVSports(PTVUKST).uk	Pluto TV Sports|UK: PPV SPORTS
 PokerGO+(POKERGO).us	PokerGO+|TV: POKERGO ᴿᴬᵂ
 PokerGO.us	US - PokerGO|US: POKEMON 4K
 Polar+HD(POLARHD).fr	Polar+ HD|VIP: POLAR+ ᴴᴰ|VIP: POLAR+ ᴿᴬᵂ
-Pop+1.uk	UK - Pop +1|UK: POP +1
-Pop.uk	UK - Pop|UK: POP LATINO - DIRECT ᴴᴰ|UK: POP HITS - DIRECT ᴴᴰ
-PopMax.uk	UK - Pop Max|UK: POP MAX
+Portlandia.us	US - Portlandia|PRIME: PORTLANDIA ᴿᴬᵂ|AT&T: PORTLANDIA ᴿᴬᵂ
+Premier(PREMIER).uk	Premier|UK: PREMIER LEAGUE+ 1|UK: PREMIER LEAGUE+ 2
 PremierLeagueTV(PRLITV).us	Premier League TV|US: PREMIER LEAGUE TV ᴿᴬᵂ
 PremierSports1(PRSPSKY).ie	Premier Sports 1|IRL: PREMIER SPORTS 1 4K ◉
+PremierSports1.ie	IE - Premier Sports 1|UK: PREMIER SPORTS 1 IRELAND HEVC HD|UK: PREMIER SPORTS 1 IRELAND HEVC 4K
 PremierSports2(PRMSP2VM).ie	Premier Sports 2|IRL: PREMIER SPORTS 2 4K ◉
-PremierSportsRugby(PRSPRUG).uk	Premier Sports Rugby|UK: PREMIER SPORTS RUGBY SD
+PremierSports2(PRS2AMZ).uk	Premier Sports 2|UK: VIAPLAY SPORT 2 ᴴᴰ ◉
+PremierSports2.ie	IE - Premier Sports 2|UK: PREMIER SPORTS 2 IRELAND HEVC HD|UK: PREMIER SPORTS 2 IRELAND HEVC 4K
+PremierSportsRugby(PRSPRUG).uk	Premier Sports Rugby|UK: PREMIER SPORTS RUGBY  ᴴᴰ|UK: PREMIER SPORTS RUGBY SD
 PreschoolCorner(PPLUSPRECO).us	Preschool Corner|PRIME: PRESCHOOL CORNER ᴿᴬᵂ
-PrimoTVHD(PRIMOHD).us	Primo TV HD|US: PATRIOT ᴿᴬᵂ
 Prise2(PRISE2).ca	Prise 2|CA: PRISE 2|CA FR: PRISE 2
 ProjectRunway(TVPPRNW).us	Project Runway|RK: PROJECT RUNWAY ᴿᴬᵂ
 Property&RenoChannel(CPR).us	Property & Reno Channel|AT&T: PROPERTY & RENO ᴿᴬᵂ
@@ -2551,6 +2501,7 @@ QVCBeauty(QVCBEAU).uk	QVC Beauty|UK: QVC BEAUTY ◉
 QVCExtra(QVCEXUK).uk	QVC Extra|UK: QVC EXTRA ◉
 QVCStyle(QVCBTY).uk	QVC Style|UK: QVC STYLE ◉
 QelloConcertsbyStingray(SMUS68).us	Qello Concerts by Stingray|PRIME: QELLO CONCERTS BY STINGRAY ᴿᴬᵂ
+QelloConcertsbyStingray.us	US - Qello Concerts by Stingray|AT&T: QELLO CONCERTS BY STINGRAY ᴿᴬᵂ
 Quest(QUEST).uk	Quest|UK: QUEST 4K ◉
 Quest+1(QUESTP1).ie	Quest +1|IRL: UTV +1 ◉
 Quest+1(QUESTP1).uk	Quest +1|UK: QUEST +1 ◉
@@ -2562,13 +2513,12 @@ RACERNetworkSelect(RACSEL).us	RACER Network Select|PRIME: RACER SELECT ᴿᴬᵂ
 RCNMás(RCNMS).us	RCN Más|RK: RCN MAS ᴿᴬᵂ
 RCNNoticias(RCNNO).us	RCN Noticias|LA: NOTICIAS PY
 RCNTelenovelasHD(RCNTELH).us	RCN Telenovelas HD|AT&T: RCN NOVELAS ᴿᴬᵂ
-RDS2(RDS2).ca	RDS2|CA: RDS 2|CA FR: RDS 2
 RDSExtra1(RDSX1).ca	RDS Extra 1|CA FR: TSN/RDS EXTRA 1
 RDSExtra2(RDSX2).ca	RDS Extra 2|CA FR: TSN/RDS EXTRA 2
 RDSExtra3(RDSX3).ca	RDS Extra 3|CA FR: TSN/RDS EXTRA 3
 RDSExtra4(RDSX4).ca	RDS Extra 4|CA FR: TSN/RDS EXTRA 4
 RETRO.us2	RETRO|RK: RETROCRUSH ᴿᴬᵂ
-REVOLTMixtape(RVLTMXT).us	REVOLT Mixtape|TUBI: REVOLT MIXTAPE ᴿᴬᵂ
+REVOLTMixtape(RVLTMXT).us	REVOLT Mixtape|TUBI: REVOLT MIXTAPE ᴿᴬᵂ|AT&T: REVOLT MIXTAPE ᴿᴬᵂ
 RFD.TV.HD.us2	RFD TV HD|TV: RFD TV ᴿᴬᵂ
 RFDTV.us	US - RFD TV|US: RFD TV HD
 RFMTV(RFMTV).be	RFM TV|BE: RFM TV HD ◉
@@ -2585,12 +2535,6 @@ RMCDécouverte(RMCDECO).fr	RMC Découverte|VIP: RMC DECOUVERTE ᴴᴰ|VIP: RMC D
 RMCLife(RMCLIFE).fr	RMC Life|FR: RMC LIFE
 RMCSTORY.fr	FR - RMC STORY|FRI RMC STORY ᴴᴰ
 RMCSport2HD(RMCP2HD).fr	RMC Sport 2 HD|FR: RMC SPORT 2 ᴿᴬᵂ
-RMCSportLive11.fr	FR - RMC Sport Live 11|FR: RMC Sport Live 11 HEVC|FR: RMC Sport Live 11 HD
-RMCSportLive12.fr	FR - RMC Sport Live 12|FR: RMC Sport Live 12 HEVC|FR: RMC Sport Live 12 HD
-RMCSportLive13.fr	FR - RMC Sport Live 13|FR: RMC Sport Live 13 HEVC|FR: RMC Sport Live 13 HD
-RMCSportLive14.fr	FR - RMC Sport Live 14|FR: RMC Sport Live 14 HD
-RMCSportLive8.fr	FR - RMC Sport Live 8|FR: RMC Sport Live 8 HEVC|FR: RMC Sport Live 8 HD
-RMCSportLive9.fr	FR - RMC Sport Live 9|FR: RMC Sport Live 9 HEVC|FR: RMC Sport Live 9 HD
 RMCStory(RMCSTO).fr	RMC Story|VIP: RMC STORY ᴴᴰ|FR: RMC STORY 4K
 ROITV(WROI).us	ROI TV|RK: ORO TV ᴿᴬᵂ
 ROK(ROKEU).uk	ROK|UK: 24/7 ROCKY 4K
@@ -2600,7 +2544,6 @@ RTE.One.HD.ie	RTE One HD|IRL: RTE ONE 4K ◉
 RTE.Two.HD.ie	RTE Two HD|IRL: RTE TWO 4K
 RTEOne+1.ie	IE - RTÉ One +1|UK: RTE ONE +1 ◉
 RTFRANCE.fr	FR - RT FRANCE|AF: MTV FRANCE
-RTG.fr	RTG|AF: RTG
 RTI1(RTI1).fr	RTI 1|AF: RTI 1
 RTL.Club.be	RTL Club|BE-VIP: RTL CLUB ᴿᴬᵂ|TS: RTL CLUB ᴿᴬᵂ
 RTL.Plug.be	RTL Plug|BE-VIP: RTL PLUG  (13) ᴿᴬᵂ|TS: RTL PLUG ᴿᴬᵂ
@@ -2617,6 +2560,7 @@ RTSDeux(RTSDEUX).ch	RTS Deux|CH: RTS Deux HD
 RTSun(RTSUN).ch	RTS un|CH: RTS UN
 RTÉNews(RTENEWS).ie	RTÉ News|IRL: RTE NEWS ◉
 RVTV(RVTVSTR).us	RVTV|TV: RVTV ᴿᴬᵂ
+RVTV.us	US - RVTV|AT&T: RVTV ᴿᴬᵂ
 RacingAmerica(RA).us	Racing America|RK: RACING AMERICA ᴿᴬᵂ|TV: RACING AMERICA ᴿᴬᵂ
 RacingAmerica.us	US - Racing America|US: ABC GOOD MORNING AMERICA
 RacingTVHD(RACING).uk	Racing TV HD|VIP: RACING TV ᴴᴰ|VIP: RACING TV SD
@@ -2626,6 +2570,7 @@ Real.Madrid.us2	Real Madrid|TUBI: REAL MADRID ᴿᴬᵂ
 RealAmerica'sVoice(RAMVTV).us	Real America's Voice|US: REAL AMERICA'S VOICE HD
 RealCrime(RCRIM).uk	Real Crime|PRIME: EURO CRIME ᴿᴬᵂ|PRIME: REAL CRIME ᴿᴬᵂ
 RealCrime(RCRIM).us	Real Crime|RK: REAL CRIME ᴿᴬᵂ
+RealCrimeUncoveredbyVideoElephant(RCU).us	Real Crime Uncovered by VideoElephant|AT&T: REAL CRIME UNCOVERED BY VIDEOELEPHANT ᴿᴬᵂ
 RealHousewivesVault(RHLVT).us	Real Housewives Vault|PRIME: REAL HOUSEWIVES VAULT ᴿᴬᵂ|RK: REAL HOUSEWIVES VAULT ᴿᴬᵂ
 RealMadridTV(RMAD).us	Real Madrid TV|PRIME: REAL MADRID TV ᴿᴬᵂ
 RealityTV:Competition(PPLUSREALC).us	Reality TV: Competition|PRIME: REALITY TV: COMPETITION ᴿᴬᵂ
@@ -2634,39 +2579,42 @@ Really+1(REAPLS1).uk	Really +1|UK: CBS REALITY +1 ◉
 Really+1.uk	UK - Really +1|UK: REALITY SHOW 1 ᴿᴬᵂ
 Rebelde(REBEL).us	Rebelde|PRIME: REBELDE ᴿᴬᵂ
 Recipe.TV.HD.us2	Recipe TV HD|TV: RECIPE TV ᴿᴬᵂ
-Record.News.fr	Record News|FR: Record News HD
 RecordNewsInternational(RCNEWS).us	Record News International|US: ABC NEWS INTERNATIONAL
 RedBullBatalla(REDBB).us	Red Bull Batalla|PRIME: RED BULL ᴿᴬᵂ
 RedBullTV(REDBUK).uk	Red Bull TV|PRIME: RED BULL TV ᴿᴬᵂ
-RedbullTV.us	US - Redbull TV|US: RED BULL TV HD|TV: RED BULL TV ᴿᴬᵂ
 ReelzChannel.HD.us2	ReelzChannel HD|TV: REELZCHANNEL ᴿᴬᵂ
 ReelzFamousandInfamous(REELZSTR).us	Reelz Famous and Infamous|PRIME: REELZ FAMOUS AND INFAMOUS ᴿᴬᵂ|TUBI: REELZ FAMOUS & INFAMOUS ᴿᴬᵂ
+RepublicTV.us	US - Republic TV|AT&T: REPUBLIC TV ᴿᴬᵂ
+ReseaudesSports-RDS.ca	CA - RDS|CA: RDS|CA: RDS 1
+ReseaudesSportsInfo-RDSI.ca	CA - RDS INFO|CA: RDS INFO|CA FR: RDS INFO
+RetroCrush(VIZRTCR).us	RetroCrush|AT&T: RETROCRUSH ᴿᴬᵂ
 RetroPlex.us	US - RetroPlex|US: RETROPLEX HD
 RetroPlexPacific.us	US - RetroPlex West|AT&T: RETROPLEX ᴿᴬᵂ
 RetroTV.us	US - RETRO TV|US: RETRO TV
-RevandRoll(XMVRAR).us	Rev and Roll|RK: REV AND ROLL ᴿᴬᵂ
 Revolt.HD.us2	Revolt HD|TV: REVOLT ᴿᴬᵂ
 Revolt.us	US - Revolt|US: REVOLT HD
 Revry(REVRY).us	Revry|PRIME: REVRY ᴿᴬᵂ|RK: REVRY ᴿᴬᵂ
-RidePass(PBRRP).us	RidePass|24/7: RIDE
 RigTV(RIGTV).us	Rig TV|RK: RIG TV ᴿᴬᵂ|TV: RIG TV ᴿᴬᵂ
-RisaPicante(RISAPI).us	Risa Picante|24/7: CHRIS PINE
+RigTV.us	US - Rig TV|AT&T: RIGTV ᴿᴬᵂ
 RiverMonsters(RIMON).uk	River Monsters|PRIME: RIVER MONSTERS ᴿᴬᵂ
 RogersSportsnetEast(RSEBO).ca	Rogers Sportsnet East|CA EN: SPORTSNET EAST
 RogersSportsnetOilersHD(TSNOILH).ca	Rogers Sportsnet Oilers HD|CA EN: ROGERS SPORTSNET ONE ᴴᴰ
 RogersSportsnetPacific(RSPBO).ca	Rogers Sportsnet Pacific|CA EN: SPORTSNET PACIFIC HD
 RogersSportsnetWestHD(RSWHBO).ca	Rogers Sportsnet West HD|CA EN: SPORTSNET WEST HD|CA EN: SPORTSNET WEST ᴿᴬᵂ
 RogersTV-Ottawa.ca	CA - RogersTV Ottawa|CA FR: TV ROGERS OTTAWA
-RotanaComedy(ROTACO).us	Rotana Comedy|US: ONEPLAY COMEDY ᴿᴬᵂ
+RogersTVMoncton(TVNBMO).ca	Rogers TV Moncton|CA FR: ROGERS TV LONDON HD|CA EN: ROGERS TV LONDON ᴴᴰ
+RotanaComedy(ROTACO).us	Rotana Comedy|AT&T: ROTANA COMEDY ᴿᴬᵂ
 RovrPets(ROVRPET).us	Rovr Pets|PRIME: ROVR PETS ᴿᴬᵂ
+RoyaTV(ROYTV).us	Roya TV|AT&T: ROYA TV ᴿᴬᵂ
+RuPaul'sDragRace(PPLUSRPDR).us	RuPaul's Drag Race|PRIME: RUPAUL'S DRAG RACE ᴿᴬᵂ
 RugbyPassTV(RPTV).us	RugbyPass TV|PRIME: RUGBYPASS TV ᴿᴬᵂ
 RyanandFriends(RAF).us	Ryan and Friends|RK: RYAN AND FRIENDS ᴿᴬᵂ
 Ryz.Sports.Network.us2	Ryz Sports Network|PRIME: RYZ SPORTS ᴿᴬᵂ|TV: RYZ SPORTS ᴿᴬᵂ
+RéseaudesSports(RDS)(RDS).ca	Réseau des Sports (RDS)|CA FR: RDS|CA FR: RDS 1 HD
 S1.ch	S1|CH: S1 HD
 S4C(S4CD).uk	S4C|UK: S4C ◉
 SEC.Network.HD.us2	SEC Network HD|TV: SEC NETWORK ᴿᴬᵂ
 SECNetwork.us	US - SEC NETWORK|US: SEC NETWORK HD
-SHO.x.BET.HD.us2	SHO x BET HD|TV: SHOXBET ᴿᴬᵂ
 SLICE(SLICE).ca	SLICE|PRIME: SLICE ᴿᴬᵂ|CA: SLICE
 SNLVault(PK3).us	SNL Vault|PRIME: SNL VAULT ᴿᴬᵂ|US: SNL VAULT ᴿᴬᵂ
 SPEEDSPORT1(SS1).us	SPEED SPORT 1|PRIME: SPEED SPORT 1 ᴿᴬᵂ|RK: SPEED SPORT 1 ᴿᴬᵂ
@@ -2674,13 +2622,13 @@ SPIN.us	US - SPIN|US: SPIKE HD
 SRF.1.ch	SRF 1|CH: SRF 1 HD
 SRF.info.ch	SRF info|CH: SRF Info HD
 SRF1.ch	CH - SRF 1|CH: SRF 2 4K|CH: SRF 2 HD
-SS+event2.uk	UK - SS+ event 2|PPV EVENT 02: PRELIMS Cacace vs. Ball (12.19 11:30 AM ET)
-SS+event3.uk	UK - SS+ event 3|PPV EVENT 03: Cacace vs. Ball (12.19 2:00 PM ET)
+SS+event2.uk	UK - SS+ event 2|PPV EVENT 02
+SS+event3.uk	UK - SS+ event 3|PPV EVENT 03
 SS+event36.uk	UK - SS+ event 36|PPV EVENT 36
 SS+event37.uk	UK - SS+ event 37|PPV EVENT 37
 SS+event38.uk	UK - SS+ event 38|PPV EVENT 38
 SS+event39.uk	UK - SS+ event 39|PPV EVENT 39
-SS+event4.uk	UK - SS+ event 4|PPV EVENT 04: FSC 39 London (12.19 2:00 PM ET)
+SS+event4.uk	UK - SS+ event 4|PPV EVENT 04
 SS+event40.uk	UK - SS+ event 40|PPV EVENT 40
 SS+event41.uk	UK - SS+ event 41|PPV EVENT 41
 SS+event42.uk	UK - SS+ event 42|PPV EVENT 42
@@ -2691,7 +2639,7 @@ SS+event46.uk	UK - SS+ event 46|PPV EVENT 46
 SS+event47.uk	UK - SS+ event 47|PPV EVENT 47
 SS+event48.uk	UK - SS+ event 48|PPV EVENT 48
 SS+event49.uk	UK - SS+ event 49|PPV EVENT 49
-SS+event5.uk	UK - SS+ event 5|PPV EVENT 05: PRELIMS Haney vs. Paro (12.19 5:45 PM ET)
+SS+event5.uk	UK - SS+ event 5|PPV EVENT 05
 SS+event50.uk	UK - SS+ event 50|PPV EVENT 50
 SS+event51.uk	UK - SS+ event 51|PPV EVENT 51
 SS+event52.uk	UK - SS+ event 52|PPV EVENT 52
@@ -2702,11 +2650,11 @@ SS+event56.uk	UK - SS+ event 56|PPV EVENT 56
 SS+event57.uk	UK - SS+ event 57|PPV EVENT 57
 SS+event58.uk	UK - SS+ event 58|PPV EVENT 58
 SS+event59.uk	UK - SS+ event 59|PPV EVENT 59
-SS+event6.uk	UK - SS+ event 6|PPV EVENT 06: Haney vs. Paro (12.19 8:00 PM ET)
+SS+event6.uk	UK - SS+ event 6|PPV EVENT 06
 SS+event60.uk	UK - SS+ event 60|PPV EVENT 60
-SS+event7.uk	UK - SS+ event 7|PPV EVENT 07: AEW Worlds End (12.19 8:00 PM ET)
-SS+event8.uk	UK - SS+ event 8|PPV EVENT 08: RAF 16 Chimaev vs. Evans (12.19 8:00 PM ET)
-SS+event9.uk	UK - SS+ event 9|PPV EVENT 09: BKB 63 Nelson vs. Montgomery (12.19 8:00 PM ET)
+SS+event7.uk	UK - SS+ event 7|PPV EVENT 07
+SS+event8.uk	UK - SS+ event 8|PPV EVENT 08
+SS+event9.uk	UK - SS+ event 9|PPV EVENT 09
 STAR.be	STAR|BE: STAR ◉
 STARChannel.be	BE - STAR Channel|BE-VIP: STAR CHANNEL ᴿᴬᵂ
 STARPlus(STARPLUS).uk	STAR Plus|UK: 24/7 SANTA CLAUS 4K
@@ -2716,20 +2664,26 @@ STARZ2(STZ2S).ca	STARZ 2|PRIME: STARZ2 ᴿᴬᵂ
 STV(STVSCO).uk	STV|UK: STV 4K ◉
 STVNorth.uk	UK - STV North|UK: STV NORTH ◉
 SUMtv.Latino.us2	SUMtv Latino|RK: MTV DATING ᴿᴬᵂ
+SVBC(SVBC).us	SVBC|AT&T: SBC-F ᴿᴬᵂ
 SWISS1.ch	SWISS1|CH: Swiss 1 HD
-Samaa.uk	UK - Samaa|UK: 24/7 SAW 4K
+SakshiTV(SAKSHI).us	Sakshi TV|AT&T: FASHIONTV ᴿᴬᵂ
+SaudiQuran(SAUDIQ).us	Saudi Quran|AT&T: SAUDI QURAN ᴿᴬᵂ
 SaudiSunnah(SAUDIS).us	Saudi Sunnah|AT&T: SAUDI SUNNA ᴿᴬᵂ
 Savoirmédia(Independent)(CFTU).ca	Savoir média|CA FR: SAVOIR MEDIA
 SayYesToTheDress(WBTV12S).us	Say Yes To The Dress|PRIME: SAY YES TO THE DRESS ᴿᴬᵂ|RK: SAY YES TO THE DRESS ᴿᴬᵂ
+SayYesToTheDress.us	US - Say Yes To The Dress|AT&T: SAY YES TO THE DRESS ᴿᴬᵂ
 Scares.by.Shudder.us2	Scares by Shudder|PRIME: SCARES BY SHUDDER ᴿᴬᵂ|RK: SCARES BY SHUDDER ᴿᴬᵂ
+ScaresbyShudder.us	US - Scares by Shudder|AT&T: SCARES BY SHUDDER ᴿᴬᵂ
 Schannel.us	US - S-channel|LA: STAR CHANNEL|LA: STAR CHANNEL HD
 Science(SCIENCE).us	Science|TV: SCIENCE ᴿᴬᵂ
 ScienceChannel.us	US - DISCOVERY SCIENCE|US: DISCOVERY SCIENCE HD
+ScienceIsAmazing.us	US - Science is Amazing|AT&T: SCIENCE IS AMAZING ᴿᴬᵂ
 ScienceetVieTVHD(ENCYCHD).fr	Science et Vie TV HD|PRIME: SCIENCE ET VIE TV ᴿᴬᵂ|AF: SCIENCE ET VIE TV
 ScienceisAmazing(WBTVSA).us	Science is Amazing|PRIME: SCIENCE IS AMAZING ᴿᴬᵂ|RK: SCIENCE IS AMAZING ᴿᴬᵂ
 ScientologyNetwork.us	US - Scientology Network|TV: SCIENTOLOGY NETWORK ᴿᴬᵂ
+ScreamFactoryTV(SCREAM).us	Scream Factory TV|AT&T: SCREAM FACTORY TV ᴿᴬᵂ
 ScreamboxTV(SBOXTV).us	Screambox TV|PRIME: SCREAMBOXTV ᴿᴬᵂ|RK: SCREAMBOX TV ᴿᴬᵂ
-ScreamboxTV.us	US - Screambox TV|US: 24/7 SCREAM
+ScreamboxTV.us	US - Screambox TV|AT&T: SCREAMBOX TV ᴿᴬᵂ
 ScreenPix.Action.us2	ScreenPix Action|PRIME: SCREENPIX ACTION ᴿᴬᵂ
 ScreenPix.Voices.us2	ScreenPix Voices|PRIME: SCREENPIX VOICES ᴿᴬᵂ
 ScreenPix.Westerns.us2	ScreenPix Westerns|PRIME: SCREENPIX WESTERNS ᴿᴬᵂ
@@ -2743,41 +2697,39 @@ SensicalGaming(SENGMG).us	Sensical Gaming|RK: SENSICAL GAMING ᴿᴬᵂ
 SerieClubHD(SERIECH).fr	Serie Club HD|VIP: SERIE CLUB ᴴᴰ|VIP: SERIE CLUB ᴿᴬᵂ
 SeriesPlus.ca	CA - SÉRIES PLUS|CA: SERIES PLUS
 Shades.of.Black.us2	Shades of Black|PRIME: SHADES OF BLACK ᴿᴬᵂ|RK: SHADES OF BLACK ᴿᴬᵂ
-SharkTank(DISSTNK).us	Shark Tank|24/7: SHARK TANK BRASIL
+SharjahTV(SHTV).us	Sharjah TV|AT&T: SHARJAH TV ᴿᴬᵂ
+ShemarooBollywood(SMB).us	Shemaroo Bollywood|AT&T: SHEMAROO BOLLYWOOD ᴿᴬᵂ
+ShemarooGujarati(SMG).us	Shemaroo Gujarati|AT&T: SHEMAROO GUJARATI ᴿᴬᵂ
 Sheriffs:ElDoradoCounty(XMVEDC).us	Sheriffs: El Dorado County|PRIME: SHERIFFS: EL DORADO COUNTY ᴿᴬᵂ
 ShoStream(SHOWSTR).us	Sho Stream|LA: HBO XTREME
+Shockwave(SHWET).us	Shockwave|AT&T: SHOCKWAVE ᴿᴬᵂ
 Shop.LC.us2	Shop LC|US: SHOP LC 4K|TV: SHOP LC ᴿᴬᵂ
 ShopLC.us	US - ShopLC|US: SHERLOCK 4K
 Shorts.TV.us2	Shorts TV|TV: SHORTSTV ᴿᴬᵂ
 Shout!Movies(SMOVIES).us	Shout! Movies|PRIME: SHOUT! MOVIES ᴿᴬᵂ
-ShoutMovies.us	US - Shout! Movies|US: 24/7 SPORTS MOVIES
+ShoutTV.us	US - Shout! TV|AT&T: SHOUT! TV ᴿᴬᵂ
 Showcase.ca	CA - SHOWCASE|CA: SHOWCASE EAST|CA EN: SHOWCASE(R)
 ShowcaseCanadaHD(SHCSCHD).ca	Showcase Canada HD|PRIME: SHOWCASE ᴿᴬᵂ
 Showtime.2.HD.us2	Showtime 2 HD|TV: SHOWTIME 2 ᴿᴬᵂ
 Showtime.Extreme.HD.us2	Showtime Extreme HD|TV: SHOWTIME EXTREME ᴿᴬᵂ
 Showtime.Familyzone.HD.us2	Showtime Familyzone HD|US: SHOWTIME FAMILY ZONE HD|TV: SHOWTIME FAMILYZONE ᴿᴬᵂ
-Showtime2Pacific.us	US - SHOWTIME 2 WEST|US: SHOWTIME EAST HD|US: SHOWTIME WEST HD
+Showtime.Showcase.HD.us2	Showtime Showcase HD|TV: SHOWTIME SHOWCASE ᴿᴬᵂ
 ShowtimeExtreme.us	US - SHOWTIME EXTREME|US: SHOWTIME EXTREME HD
-ShowtimeExtremePacific.us	US - SHOWTIME EXTREME WEST|AT&T: SHOWTIME EXTREME ᴿᴬᵂ
+ShowtimeExtremeHDStream(SHWESTR).us	Showtime Extreme HD Stream|AT&T: SHOWTIME EXTREME ᴿᴬᵂ
 ShowtimeFamilyZone.us	Showtime Familyzone HD|US: SHOWTIME FAMILY ZONE HD|TV: SHOWTIME FAMILYZONE ᴿᴬᵂ
-ShowtimeFamilyzonePacific.us	US - SHOWTIME FAMILY ZONE WEST|AT&T: SHOWTIME FAMILY ZONE ᴿᴬᵂ
-ShowtimeNextPacific.us	US - SHOWTIME NEXT WEST|AT&T: SHOWTIME NEXT ᴿᴬᵂ
+ShowtimeFamilyzoneStream(FAMZST).us	Showtime Familyzone Stream|AT&T: SHOWTIME FAMILY ZONE ᴿᴬᵂ
 ShowtimeShowcase.us	US - SHOWTIME SHOWCASE|US: SHOWTIME SHOWCASE HD
 ShowtimeShowcaseHD(Pacific)(SHOCPHD).us	Showtime Showcase HD (Pacific)|AT&T: SHOWTIME SHOWCASE ᴿᴬᵂ
-ShowtimeWomen.us	US - SHOWTIME WOMEN|US: SHOWTIME WOMEN HD
-ShowtimeWomenPacific.us	US - SHOWTIME WOMEN WEST|AT&T: SHOWTIME WOMEN ᴿᴬᵂ
 SilentWitness&NewTricks(BBCSWNT).us	Silent Witness & New Tricks|PRIME: SILENT WITNESS & NEW TRICKS ᴿᴬᵂ|RK: SILENT WITNESS AND NEW TRICKS ᴿᴬᵂ
 SilverScreenClassics(SSC).ca	Silver Screen Classics|CA: SILVER SCREEN CLASSICS|CA EN: SILVER SCREEN CLASSICS HD
 Sky.Drama.HD.uk	Sky Drama HD|UK: CBS DRAMA ◉
 Sky.HistoryHD.uk	Sky HistoryHD|NOW: SKY HISTORY ᴿᴬᵂ|NOW: SKY HISTORY ᴴᴰ
 Sky.ScFi/HorHD.uk	Sky ScFi/HorHD|NOW: SKY SCFI/HOR ᴴᴰ
-Sky.Sports.NFL.uk	Sky Sports NFL|NOW: SKY SPORTS FOOTBALL ᴿᴬᵂ|NOW: SKY SPORTS FOOTBALL ᴴᴰ
 SkyAdventureHD.uk	SkyAdventureHD|NOW: SKY ADVENTURE ᴿᴬᵂ|NOW: SKY ADVENTURE ᴴᴰ
 SkyArts(SKYART1).uk	Sky Arts|UK: SKY ARTS 4K ◉|UK: SKY ARTS HEVC 4K
 SkyAtlantic(SKYAT).uk	Sky Atlantic|UK: SKY ATLANTIC 4K ◉|UK: SKY ATLANTIC HEVC 4K
 SkyAtlantic.uk	UK - Sky Atlantic|NOW: SKY ATLANTIC ᴿᴬᵂ|NOW: SKY ATLANTIC ᴴᴰ
 SkyCinemaAction(SCINACT).uk	Sky Cinema Action|UK: SKY CINEMA ACTION HD ◉|UK: SKY CINEMA ACTION 4K
-SkyCinemaAnimation.uk	UK - Sky Cinema Animation|UK: SKY CINEMA ANIMATION 4K|UK: SKY CINEMA ANIMATION HEVC 4K
 SkyCinemaComedy(SCINCOM).uk	Sky Cinema Comedy|UK: SKY CINEMA COMEDY 4K|UK: SKY CINEMA COMEDY ◉
 SkyCinemaDrama(SCINDRA).uk	Sky Cinema Drama|UK: SKY CINEMA DRAMA 4K|UK: SKY CINEMA DRAMA ◉
 SkyCinemaFamily(SCINFAM).uk	Sky Cinema Family|UK: SKY CINEMA FAMILY 4K|UK: SKY CINEMA FAMILY HEVC 4K
@@ -2797,23 +2749,19 @@ SkyDocumentaries(SKYDOSD).uk	Sky Documentaries|UK: SKY DOCUMENTARIES 4K ◉
 SkyDocumentaries.uk	UK - Sky Documentaries|NOW: SKY DOCUMENTARIES ᴿᴬᵂ|NOW: SKY DOCUMENTARIES ᴴᴰ
 SkyHistory+1.uk	UK - Sky History +1|UK: SKY HISTORY +1 ◉
 SkyKids.uk	UK - Sky Kids|NOW: SKY KIDS ᴿᴬᵂ|NOW: SKY KIDS ᴴᴰ
-SkyMix(SKYMIX).uk	Sky Mix|UK: SKY MIX SERIES INFO ᴿᴬᵂ|UK: SKY MIX SERIES 1 ᴿᴬᵂ
 SkyNature(SKYNTSD).uk	Sky Nature|UK: SKY NATURE HEVC 4K|UK: SKY NATURE HEVC HD
 SkyNature.uk	UK - Sky Nature|NOW: SKY NATURE ᴿᴬᵂ|NOW: SKY NATURE ᴴᴰ
 SkyNews(SKYNEWS).uk	Sky News|UK: SKY NEWS HD ◉|UK: SKY NEWS HEVC HD
 SkyNews(SKYNWS).us	Sky News|PRIME: SKY NEWS ᴿᴬᵂ|US: SKY NEWS ᴿᴬᵂ
+SkyNewsArabia(SKNAUS).us	Sky News Arabia|AT&T: SKY NEWS ARABIA ᴿᴬᵂ
 SkyNewsArabia(SKYNAUK).uk	Sky News Arabia|NOW: SKY NEWS LIVE ᴿᴬᵂ|NOW: SKY NEWS LIVE ᴴᴰ
 SkyOne.uk	UK - Sky One|UK: SKY ONE 4K|UK: SKY ONE HD
-SkyReplay.uk	UK - Sky Replay|UK: SKY REPLAY ◉
 SkySci-Fi.uk	UK - Sky Sci-Fi|NOW: SKY SCI-FI ᴿᴬᵂ|NOW: SKY SCI-FI ᴴᴰ
-SkySp.News.HD.uk	SkySp News HD|NOW: SKY SPORTS NEWS HQ ᴿᴬᵂ|NOW: SKY SPORTS NEWS HQ ᴴᴰ
-SkySp.Tennis.HD.uk	SkySp Tennis HD|NOW: SKY SPORTS TENNIS ᴿᴬᵂ|NOW: SKY SPORTS TENNIS ᴴᴰ
-SkySportsActionHD(SSPOACD).uk	Sky Sports Action HD|UK: SKY SPORT ACTION ᴿᴬᵂ|VIP: SKY SPORTS ACTION ᴴᴰ
+SkySportsActionHD(SSPOACD).uk	Sky Sports Action HD|UK: SKY SPORT ACTION ᴿᴬᵂ|NOW: SKY SPORTS ACTION ᴿᴬᵂ
 SkySportsBoxOffice.uk	Sky Sports Box Office HD|VIP: SKY SPORTS BOX OFFICE ᴴᴰ|VIP: SKY SPORTS BOX OFFICE ᴴᴰ ʰᵉᵛᶜ
 SkySportsBoxOfficeHD(SKYSBOH).uk	Sky Sports Box Office HD|VIP: SKY SPORTS BOX OFFICE ᴴᴰ|VIP: SKY SPORTS BOX OFFICE ᴴᴰ ʰᵉᵛᶜ
-SkySportsF1HD(SSPOF1H).uk	Sky Sports F1 HD|NOW: SKY SPORTS F1 ᴿᴬᵂ|NOW: SKY SPORTS F1 ᴴᴰ
-SkySportsF1UHD(SKYF1VM).uk	Sky Sports F1 UHD|VIP: SKY SPORTS F1 ⁴ᵏ & ³⁸⁴⁰ᴾ
-SkySportsFootball(SSPOFB).uk	Sky Sports Football|UK: SKY SPORT FOOTBALL ᴿᴬᵂ|VIP: SKY SPORTS FOOTBALL ᴴᴰ
+SkySportsF1UHD.uk	UK -  Sky Sports F1 UHD|4K: SKY SPORTS F1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+SkySportsFootball(SSPOFB).uk	Sky Sports Football|UK: SKY SPORT FOOTBALL ᴿᴬᵂ|NOW: SKY SPORTS FOOTBALL ᴿᴬᵂ
 SkySportsGolf.uk	UK - Sky Sports Golf|NOW: SKY SPORTS GOLF ᴿᴬᵂ|NOW: SKY SPORTS GOLF ᴴᴰ
 SkySportsGolfHD(SSPOGOD).uk	Sky Sports Golf HD|UK: SKY SPORT GOLF ᴿᴬᵂ|VIP: SKY SPORTS GOLF ᴴᴰ
 SkySportsMainEvent.uk	UK - Sky Sports Main Event|UK: SKY SPORTS MAIN EVENTS HEVC HD|UK: SKY SPORTS MAIN EVENTS HEVC 4K
@@ -2821,10 +2769,10 @@ SkySportsMainEventHD(SSPOMEH).uk	Sky Sports Main Event HD|UK: SKY SPORT MAIN EVE
 SkySportsMainEventUHD.uk	UK - Sky Sports Main Event UHD|NOW: SKY SPORTS MAIN EVENT ᵁᴴᴰ ³⁸⁴⁰ᴾ|VIP: SKY SPORTS MAIN EVENT ⁴ᵏ & ³⁸⁴⁰ᴾ
 SkySportsMix(SSPOMXS).uk	Sky Sports Mix|UK: SKY SPORT MIX ᴿᴬᵂ|VIP: SKY SPORTS MIX ᴴᴰ
 SkySportsMix.uk	UK - Sky Sports Mix|NOW: SKY SPORTS MIX ᴿᴬᵂ|NOW: SKY SPORTS MIX ᴴᴰ
-SkySportsNews(SSPONE).uk	Sky Sports News|VIP: SKY SPORTS NEWS ᴴᴰ|VIP: SKY SPORTS NEWS ᴴᴰ ʰᵉᵛᶜ
+SkySportsNews(SSPONE).uk	Sky Sports News|NOW: SKY SPORTS NEWS HQ ᴿᴬᵂ|NOW: SKY SPORTS NEWS HQ ᴴᴰ
 SkySportsNews.uk	UK - Sky Sports News|UK: SKY SPORT NEWS ᴿᴬᵂ
 SkySportsPlus.uk	UK - Sky Sports +|NOW: SKY SPORTS+ ᴿᴬᵂ|NOW: SKY SPORTS+ ᴴᴰ
-SkySportsPremierLeagueROI.uk	UK - Sky Sports Premier League ROI|NOW: SKY SPORTS PREMIER LEAGUE ᴿᴬᵂ|NOW: SKY SPORTS PREMIER LEAGUE ᴴᴰ
+SkySportsRacingHD(SSPORAC).uk	Sky Sports Racing HD|UK: SKY SPORT RACING ᴿᴬᵂ|NOW: SKY SPORTS RACING ᴿᴬᵂ
 SkySportsUltraHD.uk	UK - Sky Sports Ultra HD|NOW: SKY SPORTS 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ|VIP: SKY SPORTS 1 ⁴ᵏ & ³⁸⁴⁰ᴾ
 SkySportsUltraHD2.uk	UK - Sky Sports Ultra HD 2|NOW: SKY SPORTS 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ|VIP: SKY SPORTS 2 ⁴ᵏ & ³⁸⁴⁰ᴾ
 SkyUHDSports2(SKYUH2).uk	Sky UHD Sports 2|UK: BFBS SPORT 2 ᴿᴬᵂ
@@ -2840,14 +2788,15 @@ So...Real(REALSTR).us	So... Real|RK: SO REAL ᴿᴬᵂ
 So...Real(SOREAL).uk	So... Real|PRIME: SO...REAL ᴿᴬᵂ
 SomosNovelas(SOMOSN).us	Somos Novelas|TV: SOMOS NOVELAS ᴿᴬᵂ
 SonLife.uk	SonLife|UK: SON LIFE
+Sonic(XSLSTH).us	Sonic|AT&T: SONIC ᴿᴬᵂ
 SonicTheHedgehog(XPLSTH).us	Sonic The Hedgehog|RK: SONIC THE HEDGEHOG ᴿᴬᵂ
 SonyCanalNovelas(VIZSOCN).us	Sony Canal Novelas|RK: SONY ONE NOVELAS ᴿᴬᵂ
 SonyOneCinema(SONYCOM).us	Sony One Cinema|RK: SONY ONE CINEMA ᴿᴬᵂ
 SonyOneCompetencias(SONCOMP).us	Sony One Competencias|RK: SONY ONE COMPETENCIAS ᴿᴬᵂ
 SonyPal(SONYPL).us	Sony Pal|AT&T: SONY KAL ᴿᴬᵂ
-SouthPark(PPLUSAA).us	South Park|US: SOUTH PARK 4K|US: 24/7 SOUTH PARK
-SoutheasternChannel.us	US - Southeastern Channel|24/7: SOUTHERN CHARM
+SouthPark(PPLUSAA).us	South Park|US: SOUTH PARK 4K
 SpaceCityHomeNetwork.us	US - Space City Home Network|US: SPACE CITY HOME NETWORK HD|US: SPACE CITY HD
+SparkTV:Light&Love(SPRKTV).us	SparkTV: Light & Love|AT&T: SPARKTV: LIGHT & LOVE ᴿᴬᵂ
 Spectrum.News.-.(New.York).Rochester.STVA.us2	Spectrum News - (New York) Rochester STVA|US: SPECTRUM NEWS - (NEW YORK) ROCHESTER ᴴᴰ
 Spectrum.News.-.Albany.Capital.Region.STVA.us2	Spectrum News - Albany Capital Region STVA|US: SPECTRUM NEWS - ALBANY CAPITAL REGION ᴴᴰ
 Spectrum.News.-.Buffalo.-.STVA.us2	Spectrum News - Buffalo - STVA|US: SPECTRUM NEWS - BUFFALO ᴴᴰ
@@ -2878,11 +2827,13 @@ SpectrumXCast1.us	US - Spectrum XCast 1|US: SPECTRUM XCAST ᴴᴰ|US: SPECTRUM X
 SpectrumXCast2.us	US - Spectrum XCast 2|US: SPECTRUM XCAST 2 ᴴᴰ
 Speedvision(SPDVSN).us	Speedvision|PRIME: SPEEDVISION ᴿᴬᵂ|TV: SPEEDVISION ᴿᴬᵂ
 Spider-Man.HD.uk	Spider-Man HD|UK: 24/7 SPIDER MAN 4K
+SpongeBobSquarePantsUniverse(PPLUSBOB).us	SpongeBob SquarePants Universe|PRIME: SPONGEBOB SQUAREPANTS UNIVERSE ᴿᴬᵂ
 Spooks(MI5)(MI5).us	Spooks (MI5)|PRIME: SPOOKS (MI-5) ᴿᴬᵂ
 Sport.en.France.fr	Sport en France|FR: SPORT EN FRANCE ᴿᴬᵂ
 Sport10.HD.be	Sport10 HD|BE-VIP: SPORT 10 ᴿᴬᵂ
 SportPlus(SPRTPL).us	SportPlus|LA: TIGO SPORTS PLUS PY
 SportenFrance(SPOFR).fr	Sport en France|VIP: SPORT EN FRANCE|FR: SPORT EN FRANCE
+SportsGrid.us	US - SPORTSGRID|AT&T: SPORTSGRID ᴿᴬᵂ
 SportsGrid.us2	SportsGrid|PRIME: SPORTSGRID ᴿᴬᵂ|RK: SPORTSGRID ᴿᴬᵂ
 SportsIllustratedTV(SPILTV).us	Sports Illustrated TV|TV: SPORTS ILLUSTRATED ᴿᴬᵂ
 SportsNet.Pittsburgh.HD.us2	SportsNet Pittsburgh HD|TV: SPORTSNET PITTSBURGH ALTERNATE ᴿᴬᵂ
@@ -2892,8 +2843,7 @@ SportsNetWorld4.ca	CA - SportsNet World Plus 4|CA: SPORTSN ET WORLD EXTRA 4 ᴿ�
 Sportsman.Channel.us2	Sportsman Channel|TV: SPORTSMAN CHANNEL ᴿᴬᵂ
 Sportsnet360.ca	CA - SPORTSNET 360|CA EN: SPORTSNET 360 HD|CA EN: SPORTSNET 360 4K
 SportsnetEast.ca	CA - SPORTSNET EAST|CA: SPORTSN ET EAST ᴿᴬᵂ|CA: SPORTSN ET EAST ⁽ᴮᴷ⁾ ᴿᴬᵂ
-SportsnetOne(SN1).ca	Sportsnet One|CA: SPORTSN ET ONE ᴿᴬᵂ|CA: SPORTSN ET ONE ⁽ᴮᴷ⁾ ᴿᴬᵂ
-SportsnetOneFlamesHD(SNFLAH).ca	Sportsnet One Flames HD|CA EN: SPORTSNET ONE 4K|CA EN: SPORTSNET ONE HD
+SportsnetOne(SN1).ca	Sportsnet One|CA EN: SPORTSNET ONE 4K|CA EN: SPORTSNET ONE HD
 SportsnetOntario.ca	CA - SPORTSNET ONTARIO|CA EN: SPORTSNET ONTARIO|CA EN: SPORTSNET ONTARIO HD
 SportsnetPacific.ca	CA - SPORTSNET PACIFIC|CA: SPORTSN ET PACIFIC ᴿᴬᵂ|CA: SPORTSN ET PACIFIC ⁽ᴮᴷ⁾ ᴿᴬᵂ
 SportsnetWest.ca	CA - SPORTSNET WEST|CA: SPORTSN ET WEST ᴿᴬᵂ|CA: SPORTSN ET WEST ⁽ᴮᴷ⁾ ᴿᴬᵂ
@@ -2918,34 +2868,22 @@ Starz.Encore.HD.us2	Starz Encore HD|RK: STARZ ENCORE ᴿᴬᵂ|TV: STARZ ENCORE 
 Starz.Encore.Suspense.us2	Starz Encore Suspense|TV: STARZ ENCORE SUSPENSE ᴿᴬᵂ
 Starz.HD.us2	Starz HD|RK: STARZ ᴿᴬᵂ|TV: STARZ EAST ᴿᴬᵂ
 Starz.in.Black.HD.us2	Starz in Black HD|TV: STARZ IN BLACK ᴿᴬᵂ
-StarzCinema.us	US - STARZ CINEMA|US: STARZ CINEMA HD
-StarzComedyPacific.us	US - STARZ COMEDY WEST|AT&T: STARZ COMEDY ᴿᴬᵂ
-StarzEdge.us	US - STARZ EDGE|US: STARZ EDGE HD|LA: STARZ EDGE HD
-StarzEdgePacific.us	US - STARZ EDGE WEST|AT&T: STARZ EDGE ᴿᴬᵂ|AT&T: STARZ WEST ᴿᴬᵂ
-StarzEncore.us	US - STARZ ENCORE|US: STARZ ENCORE HD|LA: STARZ ENCORE HD
-StarzEncoreAction.us	US - Starz Encore Action|US: STARZ ENCORE ACTION HD|LA: STARZ ENCORE ACTION
-StarzEncoreActionPacific.us	US - Starz Encore Action Pacific|AT&T: STARZ ENCORE ACTION ᴿᴬᵂ
-StarzEncoreBlack.us	US - STARZ ENCORE BLACK|US: STARZ ENCORE BLACK HD|LA: STARZ ENCORE BLACK HD
-StarzEncoreBlackPacific.us	US - Starz Encore Black Pacific|AT&T: STARZ ENCORE BLACK ᴿᴬᵂ
-StarzEncoreClassic.us	US - STARZ ENCORE CLASSIC|US: STARZ ENCORE CLASSIC HD|LA: STARZ ENCORE CLASSIC HD
-StarzEncoreClassicPacific.us	US - Starz Encore Classic Pacific|AT&T: STARZ ENCORE CLASSIC ᴿᴬᵂ
-StarzEncoreFamily.us	US - STARZ ENCORE FAMILY|US: STARZ ENCORE FAMILY HD|LA: STARZ ENCORE FAMILY HD
-StarzEncoreFamilyPacific.us	US - Starz Encore Family West|AT&T: STARZ ENCORE FAMILY ᴿᴬᵂ
-StarzEncoreSuspense.us	US - STARZ ENCORE SUSPENSE|LA: STARZ ENCORE SUSPENSE HD
-StarzEncoreSuspensePacific.us	US - Starz Encore Suspense Pacific|AT&T: STARZ ENCORE SUSPENSE ᴿᴬᵂ
-StarzEncoreWesternsPacific.us	US - Starz Encore Westerns Pacific|AT&T: STARZ ENCORE WESTERNS ᴿᴬᵂ
-StarzInBlack.us	US - STARZ IN BLACK|US: STARZ BLACK HD
+StarzInBlack.us	US - STARZ IN BLACK|US: STARZ BLACK HD|AT&T: STARZ IN BLACK ᴿᴬᵂ
 StarzKids&Family(STZK).us	Starz Kids & Family|TV: STARZ KIDS & FAMILY ᴿᴬᵂ
-StarzKidsPacific.us	US - Starz Kids & Family Pacific|AT&T: STARZ KIDS & FAMILY ᴿᴬᵂ
-StarzinBlackPacific.us	US - STARZ IN BLACK WEST|AT&T: STARZ IN BLACK ᴿᴬᵂ
+StashTVBlackStories(BLCK).us	Stash TV Black Stories|AT&T: STASH TV BLACK STORIES ᴿᴬᵂ
+StashTVScreams&Scares(HROR).us	Stash TV Screams & Scares|AT&T: STASH TV SCREAMS & SCARES ᴿᴬᵂ
+StashTVTheClassics(CLAS).us	Stash TV The Classics|AT&T: STASH TV THE CLASSICS ᴿᴬᵂ
 StingrayClassica(SCLASSC).us	Stingray Classica|AT&T: STINGRAY CLASSIC ROCK ᴿᴬᵂ
 StingrayClassicalCalm(SM086).ca	Stingray Classical Calm|CA FR: STINGRAY CLASSICA
 StingrayCountryClassics.us	US - Stingray Country Classics|RK: IHEARTCOUNTRY CLASSICS ᴿᴬᵂ
+StingrayEasyListening.us	US - Stingray Easy Listening|AT&T: STINGRAY EASY LISTENING ᴿᴬᵂ
 StingrayGreatestHolidayHits(SM047D).us	Stingray Greatest Holiday Hits|AT&T: STINGRAY GREATEST HITS ᴿᴬᵂ
 StingrayHitList(SM007).ca	Stingray Hit List|CA FR: STINGRAY HITS! HD
 StingrayHitlist[VIZIO](VIZSRHL).us	Stingray Hitlist [VIZIO]|AT&T: STINGRAY HIT LIST ᴿᴬᵂ
 StingrayHolidayHits.us	US - Stingray Holiday Hits|AT&T: STINGRAY HOLIDAYSCAPES ᴿᴬᵂ
+StingrayHotCountry.us	US - Stingray Hot Country|AT&T: STINGRAY HOT COUNTRY ᴿᴬᵂ
 StingrayNaturescapeStream(A003PST).us	Stingray Naturescape Stream|AT&T: STINGRAY NATURESCAPE ᴿᴬᵂ
+StingrayRememberthe80s.us	US - Stingray Remember the 80s|AT&T: STINGRAY REMEMBER THE '80S ᴿᴬᵂ
 StingrayTheSpa.us	US - Stingray The Spa|AT&T: STINGRAY SPA ᴿᴬᵂ
 StingrayToday'sK-PopUS(KPOPUS).us	Stingray Today's K-Pop US|AT&T: STINGRAY TODAY’S LATIN POP ᴿᴬᵂ
 Stories.by.AMC.us2	Stories by AMC|RK: STORIES BY AMC ᴿᴬᵂ|TV: STORIES BY AMC ᴿᴬᵂ
@@ -2953,6 +2891,7 @@ StrawberryShortcake(XSLSS).us	Strawberry Shortcake|RK: STRAWBERRY SHORTCAKE ᴿ�
 Strongman(PTVUKSM).uk	Strongman|UK: 24/7 IRON MAN 4K
 StudioCanal(STUDCAN).ca	StudioCanal|CA FR: STUDIO CANAL HD
 SundanceTV.HD.us2	SundanceTV HD|PRIME: SUNDANCE TV ᴿᴬᵂ|TV: SUNDANCETV ᴿᴬᵂ
+SuperCanalCaribe(SUPCACH).us	Super Canal Caribe|AT&T: SUPERCANAL CARIBE ᴿᴬᵂ
 SuperChannelFuse(SCFUSE).ca	Super Channel Fuse|PRIME: SUPER CHANNEL FUSE ᴿᴬᵂ
 SuperChannelHeart&Home(SCHTHM).ca	Super Channel Heart & Home|PRIME: SUPER CHANNEL HEART & HOME ᴿᴬᵂ
 SuperChannelVault(SCVALT).ca	Super Channel Vault|PRIME: SUPER CHANNEL VAULT ᴿᴬᵂ|CA: SUPER CHANNEL VAULT
@@ -2960,16 +2899,16 @@ SuperEcran2.ca	CA - SUPER ECRAN 2|CA: SUPER ECRAN 2
 SuperEcran4.ca	CA - SUPER ECRAN 4|CA: SUPER ECRAN 4
 SuperMarioBrothers(XMVSMB).us	Super Mario Brothers|RK: SUPER MARIO BROTHERS ᴿᴬᵂ
 SuperRTL(SUPRTL).uk	Super RTL|UK: 24/7 SUPERNATURAL 4K
-SuperSimpleSongs(VIZSSSG).us	Super Simple Songs|RK: SUPER SIMPLE SONGS ᴿᴬᵂ
 SuperSportsPak(SSPJVCN).ca	Super Sports Pak|CA EN: ROGERS SUPER SPORTS PACK ᴴᴰ
 SupermarketSweep(SPRSWP).us	Supermarket Sweep|PRIME: SUPERMARKET SWEEP ᴿᴬᵂ|RK: SUPERMARKET SWEEP ᴿᴬᵂ
 SuperÉcran(ECRAN).ca	Super Écran|CA FR: SUPER ECRAN 1|CA FR: SUPER ECRAN 1 HD
 SuperÉcran2(ECRANB).ca	Super Écran 2|CA FR: SUPER ECRAN 2|CA FR: SUPER ECRAN 2 HD
 SuperÉcran3(ECRANC).ca	Super Écran 3|CA FR: SUPER ECRAN 3
+SuperÉcran4(ECRAND).ca	Super Écran 4|CA FR: SUPER ECRAN 4|CA FR: SUPER ECRAN 4 HD
 SurfCinema.us	US - Surf Cinema|TV: SURF CINEMA ᴿᴬᵂ
-SwarShreeUS(SWARSHUS).us	Swar Shree US|24/7: STAR WARS REBELS
 SweetEscapes(WBTV9S).us	Sweet Escapes|PRIME: SWEET ESCAPES ᴿᴬᵂ|RK: SWEET ESCAPES ᴿᴬᵂ
 SwerveCombat(SCOMBAT).us	Swerve Combat|PRIME: SWERVE COMBAT ᴿᴬᵂ|RK: SWERVE COMBAT ᴿᴬᵂ
+SwerveCombat.us	US - Swerve Combat|AT&T: SWERVE COMBAT ᴿᴬᵂ
 Syfy.fr	Syfy|PRIME: SYFY ᴿᴬᵂ|VIP: SYFY ᴴᴰ
 Syfy.us	US - Syfy|US: SYFY HD|LA: SYFY HD
 SyfyPacific.us	US - SYFY WEST|US: SYFY WEST HD
@@ -2988,30 +2927,26 @@ TCMPacific.us	US - TCM West|US: TCM EAST
 TECHAndCO.fr	FR - TECH & CO|FR: TECH&ECO
 TELENINOS.ca	CA - TELENINOS|CA: TELEMAGINO
 TF1(TF1).fr	TF1|VIP: TF1 ᴿᴬᵂ|FR: TF1 HEVC
-TF1+1.fr	FR - TF1 + 1|FR: TF1 +1 HEVC|FR: TF1 +1 HD
 TF1Series-Films.fr	FR - TF1 Séries-Films|VIP: TF1 SERIES ᴴᴰ|FR: TF1 SERIES FILMS 4K
 TF1SériesFilms(HD1).fr	TF1 Séries Films|VIP: TF1 SERIES FILMS ᴿᴬᵂ
-TFM.fr	TFM|AF: TFM
 TFO(TFO).ca	TFO|CA: TFO|CA FR: TFO
 TFX(TFX).fr	TFX|VIP: TFX ᴿᴬᵂ|VIP: TFX
 TG4.HD.ie	TG4 HD|IRL: TG 4 HD ◉|IRL: TG4 ◉
 THEBOATSHOW(TBSFAST).uk	THE BOAT SHOW|UK: 24/7 THE MUPPET SHOW 4K|UK: 24/7 THE BOB NEWHART SHOW 4K
-THEBOATSHOW(TBSFAST).us	THE BOAT SHOW|US: 24/7 THE BOB NEWHART SHOW
 TJC.uk	UK - TJC|UK: TJC ◉
 TLC(TLC).us	TLC|TV: TLC ᴿᴬᵂ
 TLC(TLCGER).fr	TLC|PRIME: TLC ᴿᴬᵂ|FR: TLC
-TLC(TLCUNK).uk	TLC|UK: TLC 4K|UK: TLC HEVC HD
 TLC+1(TLCUNK1).uk	TLC +1|UK: WATCH +1 ◉
 TLC.be	TLC|BE: TLC
-TLC.ca	CA - TLC|CA: TLC CANADA
+TLC.ca	CA - TLC|CA: TLC CANADA|CA EN: TLC
 TLC.ch	TLC|CH: TLC 4K
 TLC.fr	TLC|VIP: TLC ᴴᴰ
+TLC.uk	UK - TLC|UK: TLC 4K|UK: TLC HEVC HD
 TLC.us	US - TLC|US: TLC HD|AT&T: TLC ᴿᴬᵂ
 TLCAustria(TLCAT).fr	TLC Austria|AF: TLSRICA
 TLCPacific.us	US - TLC WEST|US: TLC WEST
 TLN.ca	CA - TLN|CA: TLN
 TMC(TMCFR).fr	TMC|VIP: TMC ᴿᴬᵂ|FR: TMC HEVC
-TMC+1.fr	FR - TMC + 1|FR: TMC +1 HEVC
 TMC.HD.be	TMC HD|BE: TMC HD
 TMC.fr	TMC|VIP: TMC ᴴᴰ
 TMZ.us	US - TMZ|PRIME: TMZ ᴿᴬᵂ|TUBI: TMZ ᴿᴬᵂ
@@ -3035,14 +2970,13 @@ TRTBelgeselHD(TRTBELHD).fr	TRT Belgesel HD|AF: TELE SAHEL
 TRTWorld(TRTWRSD).uk	TRT World|UK: TRT WORLD ◉
 TRUECRMZ(CRMES).us	TRUE CRMZ|TV: TRUE CRMZ ᴿᴬᵂ
 TSC(TSC).ca	TSC|CA: TSC
-TSN+04.ca	CA - TSN+ 04|TSN+ 04 :
-TSN+07.ca	CA - TSN+ 07|GSOC: GSOC Players Cup Tiebreakers  @ Dec 19 10:00 AM :Sportsnet+  07
-TSN+08.ca	CA - TSN+ 08|Eredivisie: Excelsior vs AZ Alkmaar @ Dec 19 10:20 AM :Sportsnet+  08
-TSN+09.ca	CA - TSN+ 09|URC: Hollywoodbets Sharks vs Vodacom Bulls  @ Dec 19 11:20 AM :Sportsnet+  09
-TSN1.ca	CA - TSN 1|CA EN: TSN 1|CA: TSN 1 ᴿᴬᵂ
-TSN2(TSN2).ca	TSN 2|CA: TMN 2
-TSN3(TSN3).ca	TSN 3|CA: TMN 3
+TSN+07.ca	CA - TSN+ 07|NHL: New York Islanders vs Boston @ Dec 26 7:00 PM :Sportsnet+  07
+TSN+08.ca	CA - TSN+ 08|NHL: Winnipeg vs Minnesota @ Dec 26 7:00 PM :Sportsnet+  08
+TSN+09.ca	CA - TSN+ 09|NHL: Toronto vs Montreal @ Dec 26 7:00 PM :Sportsnet+  09
+TSN4(TSN4).ca	TSN 4|US: TSN SPORT 4 HD|CA EN: TSN 4
 TSN4HD(TSN4HD).us	TSN 4 HD|TV: ESPN+ 4 ᴿᴬᵂ
+TSN5(TSN5).ca	TSN 5|US: TSN SPORT 5 HD|CA EN: TSN 5
+TSN5.ca	CA - TSN 5|CA: TSN 5 ⁽ᴮᴷ⁾ ᴿᴬᵂ
 TSN5HD(TSN5HD).us	TSN 5 HD|TV: ESPN+ 5 ᴿᴬᵂ
 TUDN.us	US - TUDN|US: TUDN ZONA ᴿᴬᵂ|US: TUDN EXTRA 1 ᴿᴬᵂ
 TUDN.us2	TUDN|TV: TUDN ᴿᴬᵂ
@@ -3051,6 +2985,8 @@ TV.ONE.HD.us2	TV ONE HD|TV: TV ONE ᴿᴬᵂ
 TV24.ch	TV24|CH: TV24 4K
 TV25.ch	TV25|CH: TV25 4K
 TV5.MONDE.be	TV5 MONDE|BE: TV5 MONDE HD
+TV5MONDEInfo(TV5MINF).us	TV5MONDE Info|AT&T: TV5MONDE INFO ᴿᴬᵂ
+TV5MONDEVoyage(TV5VOYA).us	TV5MONDE Voyage|AT&T: TV5MONDE VOYAGE ᴿᴬᵂ
 TV5Monde(FBSM)(TV5FBSM).fr	TV5 Monde (FBSM)|FR: TV5 4K
 TV5Monde.fr	FR - TV5 Monde|FR: TV5MONDE EUROPE HEVC
 TV5QuébecCanadaHD(TV5HD).ca	TV 5 Québec Canada HD|CA FR: TV 5 QUÉBEC  HD
@@ -3061,36 +2997,35 @@ TVASports.ca	TVA Sports|CA: TVA SPORTS
 TVASports2(TVAS2).ca	TVA Sports 2|CA: TVA SPORTS 2 HD
 TVASports2.ca	CA - TVA SPORTS 2|CA FR: TVA SPORTS 2 HD
 TVBNews.us	US - TVB News|US: TVG NETWORK
+TVBS(TVBS).us	TVBS|AT&T: TVBS ᴿᴬᵂ
 TVBreizh(TVBRE).fr	TV Breizh|VIP: TV BREIZH ᴴᴰ|VIP: TV BREIZH ᴿᴬᵂ
 TVChile.us	US - TVCHILE|LA: TV CHILE
 TVClassics(PPLUSTVC).us	TV Classics|PRIME: TV CLASSICS ᴿᴬᵂ|LA: STAR CLASSICS
 TVGEUROPA.fr	FR - TVG EUROPA|FR: TV METROPOLE
 TVINInternationalHD(ITVNHD).us	TVIN International HD|AT&T: INDIA TODAY INTERNATIONAL ᴿᴬᵂ
+TVLand.us	US: TV LAND HD|TV Land HD
 TVLux(TVLUBEF).be	TV Lux|BE: TV LUX 4K ◉
 TVMONACO(MONACO).fr	TV MONACO|VIP: TV MONACO
 TVO(Independent)(CICA).ca	TVO|CA: TVO
 TVO.ch	TVO|CH: TVO 4K
-TVOne.us	US - TV ONE|US: TV ONE HD
 TVOneCrimeandJustice(TVOCJ).us	TV One Crime and Justice|PRIME: TV ONE CRIME & JUSTICE ᴿᴬᵂ|TUBI: TV ONE CRIME & JUSTICE ᴿᴬᵂ
 TVOneStarsandStories(TVOSS).us	TV One Stars and Stories|AT&T: TV ONE STARS & STORIES ᴿᴬᵂ
+TVQuisqueya.us	US - TV Quisqueya|AT&T: TV QUISQUEYA ᴿᴬᵂ
 TVRain(TVRAIN).fr	TV Rain|AF: RTV RUANDA
 TVSudostschweiz.ch	CH - TV Südostschweiz|CH: TV Suedostschweiz 4K
 TVWarehouse(WAREHSE).uk	TV Warehouse|UK: TV WAREHOUSE ◉
-TYCSports.us	US - TyC Sports|LA: AYM SPORTS
 TYT.us	US - TYT|RK: TYT-GO ᴿᴬᵂ
 TalkSport(TLKSPT).uk	Talk Sport|UK: TALK SPORT ᴿᴬᵂ
 TalkingPictures(TALKPVM).uk	Talking Pictures|UK: TALKING PICTURES ◉
 TarangTV(TARANG).us	Tarang TV|TV: ARIRANG TV ᴿᴬᵂ
-Tarima(TARIMA).us	Tarima|24/7: DARIA
 Taste&Tales(TSTLES).us	Taste & Tales|AT&T: LAWLESS ᴿᴬᵂ
 Tastemade.Home.us2	Tastemade Home|PRIME: TASTEMADE HOME ᴿᴬᵂ|RK: TASTEMADE HOME ᴿᴬᵂ
 Tastemade.Travel.us2	Tastemade Travel|PRIME: TASTEMADE TRAVEL ᴿᴬᵂ|RK: TASTEMADE TRAVEL ᴿᴬᵂ
 Tastemade.us	US - Tastemade|US: TASTEMADE HD
 Tastemade.us2	Tastemade|PRIME: TASTEMADE ᴿᴬᵂ|RK: TASTEMADE ᴿᴬᵂ
 TastemadeFree(TMFREE).us	Tastemade Free|AT&T: TASTEMADE TRAVEL ᴿᴬᵂ
-TastemadeHome.us	US - Tastemade Home|AT&T: TASTEMADE ᴿᴬᵂ
+TastemadeHome.us	US - Tastemade Home|AT&T: TASTEMADE ᴿᴬᵂ|AT&T: TASTEMADE HOME ᴿᴬᵂ
 TeamUSA(PK13).us	Team USA|PRIME: TEAM USA ᴿᴬᵂ
-TeamUSATV(TEAMUSA).us	Team USA TV|US: TEAM USA TV ᴿᴬᵂ|RK: TEAM USA TV ᴿᴬᵂ
 TeenNick.us	US - TEEN NICK|US: TEEN NICK|AT&T: TEENNICK ᴿᴬᵂ
 Tele.1.ch	Tele 1|CH: Tele 1 4K
 Tele.Bärn.ch	Tele Bärn|CH: Tele Bärn 4K
@@ -3100,11 +3035,14 @@ Tele.Top.ch	Tele Top|CH: Tele Top 4K
 Tele5(TELE5GR).fr	Tele 5|FR: TELE 20
 TeleBielingue.ch	CH - TeleBielingue|CH: Telebiellingue 4K
 TeleCENTRO.us	US - TELECENTRO|LA: TELEMETRO (PA)
+TeleElSalvador(TELSALV).us	Tele El Salvador|AT&T: TELE EL SALVADOR ᴿᴬᵂ
+TeleFE.us	US - TeleFe|AT&T: TELEFE ᴿᴬᵂ
+TeleN.ca	Tele N.ca|CA: Z TELE
+TeleQuebecMontreal-CIVM.ca	CA - TÉLÉ QUÉBEC|CA: TELE QUEBEC|CA FR: TELE QUEBEC
 TeleTicino.ch	CH - TeleTicino|CH: TeleTicino 4K
 Telebasel.ch	Telebasel|CH: Telebasel 4K
 Telefe.Internacional.us2	Telefe Internacional|AT&T: EL TRECE INTERNACIONAL ᴿᴬᵂ
 TeleformulaHD(TFORMHD).us	Teleformula HD|AT&T: TELEFÓRMULA ᴿᴬᵂ
-Telemag.ca	CA FR: SUPER ECRAN 4|Super Écran 4
 TelemundoAlDía(XPKTMAD).us	Telemundo Al Día|RK: TELEMUNDO AL DÍA ᴿᴬᵂ
 TelemundoCalifornia(KVEAF).us	Telemundo California|PRIME: TELEMUNDO NOTICIAS CALIFORNIA ᴿᴬᵂ|RK: TELEMUNDO CALIFORNIA ᴿᴬᵂ
 TelemundoDeportesAhora(TELDEPA).us	Telemundo Deportes Ahora|US: TELEMUNDO DEPORTES AHORA ᴿᴬᵂ
@@ -3144,7 +3082,7 @@ TelemundoWNJU.us	US - Telemundo WNJU NJ NYC NY|US: TELEMUNDO (WNJU) NORWALK ᴴ�
 TelemundoWRMD.us	US - Telemundo WRMD Tampa FL|US: TELEMUNDO (WRMD) PINELLAS PARK ᴴᴰ
 TelemundoWSNS.us	US - Telemundo WSNS Chicago IL|US: TELEMUNDO (WSNS) AURORA ᴴᴰ|US: TELEMUNDO (WSNS) CHICAGO ᴴᴰ
 TelemundoWWDT.us	US - Telemundo WWDT Fort Myers Naples FL|US: TELEMUNDO (WWDT) FORT MYERS ᴴᴰ
-TelemundoWWSI.us	US - Telemundo WWSI MOUNT LAUREL NJ|US: TELEMUNDO (WWSI) TRENTON ᴴᴰ
+TelemundoWWSI.us	US - Telemundo WWSI MOUNT LAUREL  NJ|US: TELEMUNDO (WWSI) TRENTON ᴴᴰ
 TelemundoalDia(TLMDDIA).us	Telemundo al Dia|PRIME: TELEMUNDO ACCIÓN ᴿᴬᵂ|PRIME: TELEMUNDO AL DIA ᴿᴬᵂ
 TeleradioPadrePio(TPPIO).us	Teleradio Padre Pio|AT&T: PADRE PIO ᴿᴬᵂ
 Teletubbies(XSLTLB).us	Teletubbies|RK: TELETUBBIES ᴿᴬᵂ
@@ -3152,7 +3090,6 @@ Tennis.Channel.HD.us2	Tennis Channel HD|PRIME: TENNIS CHANNEL 2 ᴿᴬᵂ
 TennisChannel2.us	US - Tennis Channel 2|TV: TENNIS CHANNEL 2 ᴿᴬᵂ
 TennisChannelPlus1(TNNSP01).us	Tennis Channel Plus 1|US: TENNIS CHANNEL PLUS 1
 TennisChannelPlus10(TNNSP10).us	Tennis Channel Plus 10|US: TENNIS CHANNEL PLUS 10
-TennisChannelPlus11.us	US - Tennis Channel Plus 11|US: TENNIS CHANNEL PLUS 11
 TennisChannelPlus2(TNNSP02).us	Tennis Channel Plus 2|US: TENNIS CHANNEL PLUS 2
 TennisChannelPlus3(TNNSP03).us	Tennis Channel Plus 3|US: TENNIS CHANNEL PLUS 3
 TennisChannelPlus4(TNNSP04).us	Tennis Channel Plus 4|US: TENNIS CHANNEL PLUS 4
@@ -3167,12 +3104,12 @@ ThaneDirect(THANE).uk	Thane Direct|UK: RAP - DIRECT ᴴᴰ|UK: DANCE/ EDM - DIRE
 The.Cowboy.Channel.us2	The Cowboy Channel|AT&T: COWBOY CHANNEL ᴿᴬᵂ
 The.Movie.Channel.Extra.HD.us2	The Movie Channel Extra HD|TV: THE MOVIE CHANNEL XTRA ᴿᴬᵂ
 The.Movie.Channel.HD.us2	The Movie Channel HD|TV: THE MOVIE CHANNEL EAST ᴿᴬᵂ
-The.Nest.us2	The Nest|24/7: THE NEXT STEP
 The.Travel.Channel.HD.us2	The Travel Channel HD|AT&T: TRAVEL CHANNEL ᴿᴬᵂ
 The.Weather.Channel.HD.us2	The Weather Channel HD|US: THE WEATHER CHANNEL HD|TV: THE WEATHER CHANNEL ᴿᴬᵂ
 The.Word.Network.us2	The Word Network|PRIME: THE WOMEN'S SPORTS NETWORK ᴿᴬᵂ
 TheAddamsFamily(ADDAMS).us	The Addams Family|PRIME: THE ADDAMS FAMILY ᴿᴬᵂ
 TheAfricaChannelHD(AFRCAHD).ca	The Africa Channel HD|PRIME: THE WALKING DEAD CHANNEL ᴿᴬᵂ
+TheApprentice(APPRNTC).us	The Apprentice|PRIME: THE APPRENTICE ᴿᴬᵂ
 TheAtlantaChannel.us	US - The Atlanta Channel|TUBI: THE JACK HANNA CHANNEL ᴿᴬᵂ
 TheBigDish.us	US - The Big Dish|US: THE GOODIES 4K
 TheBiggestLoser(BIGLOSE).us	The Biggest Loser|PRIME: THE BIGGEST LOSER ᴿᴬᵂ|TUBI: THE BIGGEST LOSER ᴿᴬᵂ
@@ -3182,26 +3119,26 @@ TheBreakfastClubonIHeartRadio(BRKFST).us	The Breakfast Club on IHeartRadio|TUBI:
 TheCarolBurnettShow(VIZCABS).uk	The Carol Burnett Show|UK: 24/7 THE CAROL BURNETT SHOW 4K
 TheCarolBurnettShow(VIZCABS).us	The Carol Burnett Show|PRIME: THE CAROL BURNETT SHOW ᴿᴬᵂ|TUBI: THE CAROL BURNETT SHOW ᴿᴬᵂ
 TheChallenge(PTVCHALL).us	The Challenge|PRIME: THE CHALLENGE ᴿᴬᵂ|RK: THE CHALLENGE ᴿᴬᵂ
+TheChallenge.us	US - The Challenge|US: THE GARDENER ᴿᴬᵂ
 TheConners(CONNERS).us	The Conners|PRIME: THE CONNERS ᴿᴬᵂ|TUBI: THE CONNERS ᴿᴬᵂ
 TheCountryNetwork.us	US - The Country Network|PRIME: XITE COUNTRY TODAY ᴿᴬᵂ
 TheCowboyChannel.us	US - COWBOY CHANNEL|US: COWBOY CHANNEL
 TheDesignNetwork(TDN).us	The Design Network|TV: THE DESIGN NETWORK ᴿᴬᵂ
+TheDesignNetwork.us	US - The Design Network|AT&T: THE DESIGN NETWORK ᴿᴬᵂ
 TheEdSullivanShow(EDSSHOW).us	The Ed Sullivan Show|PRIME: THE ED SULLIVAN SHOW ᴿᴬᵂ|RK: THE ED SULLIVAN SHOW ᴿᴬᵂ
-TheEdSullivanShow.us	US - The Ed Sullivan Show|US: THE BENNY HILL SHOW 4K
-TheF.B.I(WBTVFBI).us	The F.B.I|TUBI: THE FBI ᴿᴬᵂ
-TheFBIFiles(XMVFBI).us	The FBI Files|PRIME: THE FBI ᴿᴬᵂ|PRIME: THE FBI FILES ᴿᴬᵂ
 TheFightNetwork.ca	CA - Fight Network|CA: FIGHT NETWORK
 TheFightNetworkPacific.ca	CA - The Fight Network West|CA EN: THE FIGHT NETWORK HD
-TheFilmDetective.us	US - The Film Detective|24/7: THE DETECTIVES
+TheFilmDetective.us	US - The Film Detective|AT&T: THE FILM DETECTIVE ᴿᴬᵂ
 TheFirst48byA&E(FIRST48).us	The First 48 by A&E|PRIME: THE FIRST 48 BY A&E ᴿᴬᵂ
 TheGirlsNextDoor(XAZGND).us	The Girls Next Door|PRIME: THE GIRLS NEXT DOOR ᴿᴬᵂ
+TheGrahamNortonShow(GNORTON).us	The Graham Norton Show|RK: THE GRAHAM NORTON SHOW ᴿᴬᵂ
 TheHillTV(HILLTV).us	The Hill TV|RK: THE HILL TV ᴿᴬᵂ
 TheJackHannaChannel(TJHC).us	The Jack Hanna Channel|PRIME: THE JACK HANNA CHANNEL ᴿᴬᵂ|RK: THE JACK HANNA CHANNEL ᴿᴬᵂ
 TheJimRomeShow(JIMROME).us	The Jim Rome Show|PRIME: THE JIM ROME SHOW ᴿᴬᵂ|TV: THE JIM ROME SHOW ᴿᴬᵂ
 TheJimRomeShow.us	US - The Jim Rome Show|US: THE COSBY SHOW 4K
 TheLegoChannel(VIZLEGO).us	TheLegoChannel|RK: THE LEGO CHANNEL ᴿᴬᵂ
+TheLifeandLegendofWyattEarp(XAZLWE).us	The Life and Legend of Wyatt Earp|AT&T: THE LIFE AND LEGEND OF WYATT EARP ᴿᴬᵂ
 TheMLBChannel(MLBFAST).us	The MLB Channel|TV: THE MLB CHANNEL ᴿᴬᵂ
-TheMarvelousMrs.Maisel(MARMAI).us	The Marvelous Mrs. Maisel|US: THE MARVELOUS MRS. MAISEL ᴿᴬᵂ
 TheMaskedSinger(MASKED).us	The Masked Singer|RK: THE MASKED SINGER ᴿᴬᵂ|TV: THE MASKED SINGER ᴿᴬᵂ
 TheMaskedSinger.us	US - The Masked Singer|TUBI: THE MASKED SINGER ᴿᴬᵂ
 TheMasters:AmenCorner(MASTA).us	The Masters: Amen Corner|US: THE MASTERS - AMEN CORNER (FIRST ROUND)
@@ -3209,42 +3146,41 @@ TheMasters:FeaturedGroups(MASTC).us	The Masters: Featured Groups|US: THE MASTERS
 TheMasters:Holes15&16(MASTB).us	The Masters: Holes 15 & 16|US: THE MASTERS - HOLES 4, 5 & 6 (FIRST ROUND)|US: THE MASTERS - HOLES 15 & 16 (FIRST ROUND)
 TheMasters:OntheRange(MASTD).us	The Masters: On the Range|US: THE MASTERS - CBS COVERAGE
 TheNewDetectives(PTVNWDE).us	The New Detectives|PRIME: THE NEW DETECTIVES ᴿᴬᵂ
+TheOfficeShorts(PK26).us	The Office Shorts|US: THE OFFICE 4K
 TheOhioChannel.us	US - The Ohio Channel|US:  THE VICTORY CHANNEL HD
-TheOsbournes(OSB).us	The Osbournes|PRIME: THE OSBOURNES ᴿᴬᵂ
 TheOuterLimits(OUTLIM).us	The Outer Limits|PRIME: THE OUTER LIMITS ᴿᴬᵂ
 TheOutpost(XMVOUT).us	The Outpost|PRIME: THE OUTPOST ᴿᴬᵂ
 ThePetCollective(PETCOLL).us	The Pet Collective|PRIME: THE PET COLLECTIVE ᴿᴬᵂ|TV: THE PET COLLECTIVE ᴿᴬᵂ
+ThePractice(PRACT).us	The Practice|PRIME: THE PRACTICE ᴿᴬᵂ
 ThePriceIsRight:TheBarkerEra(PTVPIRE).us	The Price Is Right: The Barker Era|PRIME: THE PRICE IS RIGHT: THE BARKER ERA ᴿᴬᵂ|RK: THE PRICE IS RIGHT: THE BARKER ERA ᴿᴬᵂ
 TheRealHousewives(XAZRH).uk	The Real Housewives|PRIME: THE REAL HOUSEWIVES ᴿᴬᵂ
-TheRealMcCoys(XAZTRM).us	The Real McCoys|PRIME: THE REAL MCCOYS ᴿᴬᵂ
 TheRifleman(XAZTRF).us	The Rifleman|PRIME: THE RIFLEMAN ᴿᴬᵂ
 TheRingsofPower(RNGPOW).uk	The Rings of Power|UK: 24/7 SHE-RA: PRINCESS OF POWER 4K
-TheRingsofPower(RNGPOW).us	The Rings of Power|US: 24/7 SHE-RA: PRINCESS OF POWER
+TheSherlockHolmesChannel.us	US - The Sherlock Holmes Channel|AT&T: THE SHERLOCK HOLMES CHANNEL ᴿᴬᵂ
 TheSixMillionDollarMan(SIXMDM).us	The Six Million Dollar Man|US: THE SIX MILLIO  DOLLAR MAN 4K
 TheStandUpChannel.us	US - The Stand-Up Channel|US: THE SANDMAN ᴿᴬᵂ
-TheT.us	US - The T|US: THEM ᴿᴬᵂ
 TheThreeStooges+(XAZTTS).us	The Three Stooges +|PRIME: THE THREE STOOGES + ᴿᴬᵂ
-TheThreeStooges+.us	US - The Three Stooges+|US: THE THREE STOOGES 4K
 TheUWCIU.us	US - The U WCIU Chicago IL|US: CW 26 HD [CHICAGO]
 TheWalkingDeadChannel(TWDC).us	The Walking Dead Channel|PRIME: THE WALKING DEAD CHANNEL ᴿᴬᵂ
 TheWalkingDeadUniverse(TWDU).us	The Walking Dead Universe|PRIME: THE WALKING DEAD UNIVERSE ᴿᴬᵂ|RK: THE WALKING DEAD UNIVERSE ᴿᴬᵂ
-TheWalkingDeadUniverse.us	US - The Walking Dead Universe|US: THE WALKING DEAD 4K|US: 24/7 THE WALKING DEAD
+TheWalkingDeadUniverse.us	US - The Walking Dead Universe|US: THE WALKING DEAD 4K
 TheWeatherNetwork-Canbrook(TWNCK).ca	The Weather Network - Canbrook|CA: W NETWORK
-TheWiggles(XACWG).us	The Wiggles|US: THE WILDS ᴿᴬᵂ
 TheYoungRiders(YNGRDRS).us	The Young Riders|PRIME: THE YOUNG RIDERS ᴿᴬᵂ
 ThisOldHouse(TOHOUSE).uk	This Old House|PRIME: THIS OLD HOUSE ᴿᴬᵂ
+ThisOldHouse.us	US - This Old House|US: THIS OLD HOUSE ᴿᴬᵂ
 ThisOldHouseMakersChannel(TOHMC).us	This Old House Makers Channel|PRIME: THIS OLD HOUSE MAKERS CHANNEL ᴿᴬᵂ|RK: THIS OLD HOUSE MAKERS CHANNEL ᴿᴬᵂ
 Three'sCompany(PTV3CO).us	Three's Company|US: THREE'S COMPANY 4K
 TijiHD(TIJIFRH).fr	Tiji HD|PRIME: TIJI ᴿᴬᵂ|FR: TIJI HEVC
 TikTokRadio.us	US - TikTok Radio|RK: TIKTOK RADIO ᴿᴬᵂ
 TimesNow(TIMES).us	Times Now|AT&T: MS NOW ᴿᴬᵂ
+TimesNowNavbharat(TNB).us	Times Now Navbharat|AT&T: TIMES NOW NAVBHARAT ᴿᴬᵂ
 TinyHouseNation(THNINT).uk	Tiny House Nation|PRIME: TINY HOUSE NATION ᴿᴬᵂ
 TinyHouseNation(TINY).us	Tiny House Nation|PRIME: TINY HOUSE NATION ᴿᴬᵂ|RK: TINY HOUSE NATION ᴿᴬᵂ
 TinyPop+1(TINYPP1).uk	Tiny Pop +1|UK: TINY POP +1
-TinyPop.uk	UK - Tiny Pop|UK: TINY POP
 Tipik.be	Tipik|BE-VIP: TIPIK (13) ᴿᴬᵂ|TS: TIPIK ᴿᴬᵂ
 ToCatchaSmuggler(TCAS).us	To Catch a Smuggler|PRIME: TO CATCH A SMUGGLER ᴿᴬᵂ
-TodoNovelas,másPasiones(TONMP).us	Todo Novelas, más Pasiones|RK: TODO NOVELAS, MÁS PASIONES ᴿᴬᵂ
+TodoCine(TCINE).us	Todo Cine|AT&T: TODO CINE ᴿᴬᵂ
+TodoNovelas,másPasiones(TONMP).us	Todo Novelas, más Pasiones|RK: TODO NOVELAS, MÁS PASIONES ᴿᴬᵂ|AT&T: TODO NOVELAS, MÁS PASIONES ᴿᴬᵂ
 Together(TOGETUK).uk	Together|UK: TOGETHER ◉
 TogetherTV.uk	Together|UK: TOGETHER ◉
 TopAction(TOPACT).fr	TopAction|AF: ACTION
@@ -3258,7 +3194,6 @@ Trace.Gospel.fr	Trace Gospel|AF: TRACE GOSPEL
 Trace.Urban.fr	Trace Urban|AF: TRACE URBAN|AF: TRACE URBAN 4K
 TraceUrban(TRCURFR).fr	Trace Urban|VIP: TRACE URBAN ᴴᴰ|FR: TRACE URBAN HD
 TraceUrban(TRURENG).uk	Trace Urban|UK: TRACE URBAN
-TrailerParkBoysTheSwearNetShow.us	US - Trailer Park Boys: The SwearNet Show|US: TRAILER PARK BOYS 4K
 Travel+Adventure(WBTVTA).us	Travel + Adventure|PRIME: TRAVEL AND ADVENTURE ᴿᴬᵂ|RK: TRAVEL + ADVENTURE ᴿᴬᵂ
 Travel+Adventure.us	US - Travel + Adventure|TUBI: TRAVEL + ADVENTURE ᴿᴬᵂ|AT&T: TRAVEL + ADVENTURE ᴿᴬᵂ
 TravelChannel.us	US - Travel Channel|US: TRAVEL CHANNEL HD|US: TRAVEL CHANNEL WEST HD
@@ -3266,7 +3201,7 @@ Trek(TREK).fr	Trek|FR: TREK HEVC|FR: TREK HD
 Trek.HD.be	Trek HD|BE: TREK HD  ◉
 Trends.Z.be	Trends Z|BE-VIP: TRENDS Z ᴿᴬᵂ
 Tribeca.Festival.+.us2	Tribeca Festival +|TV: TRIBECA FESTIVAL+ ᴿᴬᵂ
-TribecaChannel.us	US - Tribeca Channel|RK: TRIBECA CHANNEL ᴿᴬᵂ
+TribecaChannel.us	US - Tribeca Channel|RK: TRIBECA CHANNEL ᴿᴬᵂ|AT&T: TRIBECA CHANNEL ᴿᴬᵂ
 TribunalJustice(AMZTRJ).us	Tribunal Justice|PRIME: TRIBUNAL JUSTICE ᴿᴬᵂ
 TritonPoker(TRIPOK).us	Triton Poker|PRIME: TRITON POKER ᴿᴬᵂ
 TrueCrime+1.uk	UK - True Crime +1|UK: TRUE MOVIES +1 ◉
@@ -3291,13 +3226,16 @@ UFC08.us	US - UFC 08|UFC 08 :
 UFC24_7.us	US - UFC 24/7|PRIME: UFC ᴿᴬᵂ|TUBI: UFC ᴿᴬᵂ
 UNIVERSO.HD.us2	UNIVERSO HD|TV: UNIVERSO ᴿᴬᵂ
 UNIVERSO.us	US - Universo|US: NBC UNIVERSO (EAST) (D) ᴿᴬᵂ
+UP.us	US - UPTV|AT&T: UPTV ᴿᴬᵂ
 UPtv.us2	UPtv|US: UP TV HD|TV: UPTV ᴿᴬᵂ
 USA.Network.HD.us2	USA Network HD|TV: USA NETWORK ᴿᴬᵂ
+USA4K.us	US - USA 4K|AT&T: USA ᴿᴬᵂ
 USANetwork.us	US - USA Network|US: USA NETWORK 4K|US: USA NETWORK EAST HD
 USANetworkPacific.us	US - USA NETWORK WEST|US: USA NETWORK WEST HD
 USATODAYNews.us	US - USA TODAY News|AT&T: ARY NEWS ᴿᴬᵂ
 USAToday(VIZUSAT).us	USA Today|RK: USA TODAY ᴿᴬᵂ
 UTVHD(UTVHD).uk	UTV HD|UK: UTV 4K ◉|UK: UTV HD ◉
+UltimateCompetition(ULTICOM).us	Ultimate Competition|AT&T: ULTIMATE COMPETITION ᴿᴬᵂ
 UltraDocumentary.us	US - Ultra Documentary|US: RT DOCUMENTARY HD|AT&T: DOCUMENTARY+ ᴿᴬᵂ
 UnXplainedZone(UNXPLND).us	UnXplained Zone|PRIME: UNXPLAINED ZONE ᴿᴬᵂ|RK: UNXPLAINED ZONE ᴿᴬᵂ
 Unbeaten(UNBEATEN).us	Unbeaten|PRIME: UNBEATEN ᴿᴬᵂ
@@ -3305,7 +3243,6 @@ UniMasKTFN.us	US - UniMas KTFN El Paso TX|TX: EL PASO: UNIMÁS 65 KTFN ᴿᴬᵂ
 UniqueLives(WBTV6).us	Unique Lives|PRIME: UNIQUE LIVES ᴿᴬᵂ|TUBI: UNIQUE LIVES ᴿᴬᵂ
 UnisTV.ca	CA - UNIS TV|CA: UNIS TV
 Universal.Movies.us2	Universal Movies|PRIME: UNIVERSAL MOVIES ᴿᴬᵂ|RK: UNIVERSAL MOVIES ᴿᴬᵂ
-UniversalPremiere(NBCUIUP).us	Universal Premiere|US: ONEPLAY PREMIERE ᴿᴬᵂ
 Univision.Network.HD.us2	Univision Network HD|TV: UNIVISION EAST ᴿᴬᵂ
 Univision.TL.Novelas.us2	Univision TL Novelas|LA: UNIVISION CLEVELAND HD|LA: UNIVISION LOS ANGELES HD
 UnivisionKBNT.us	US - Univision KBNT San Diego CA|CA: SAN DIEGO: UNIVISION 17 KBNT-CD ᴿᴬᵂ
@@ -3332,11 +3269,9 @@ UnsolvedMysteries(XAZUNS).us	Unsolved Mysteries|PRIME: UNSOLVED MYSTERIES ᴿᴬ
 UshuaiaTV.fr	FR - Ushuaia TV|FR: USHUAIA T HEVC
 UshuaiaTVHD(USHUTVH).fr	Ushuaia TV HD|VIP: USHUAIA TV ᴴᴰ|FR: USHUAIA 4K
 Utah16KUPX.us	US - Utah16 KUPX Salt Lake City UT|TV: SALT LAKE CITY, UT KUPX IND 16 A3 HD PHILADELPHIA ᶜᶦᵗʸ ᴿᴬᵂ
-VEPLUS.us	US - ABC WNEP Scranton–Wilkes-Barre PA|US: ABC 16 (WNEP)
 VH1.HD.us2	VH1 HD|US: VH 1 HD|US: VH 1 4K
-VH1.us	US - VH1|LA: VH1 HD
+VH1.us	US - VH1|LA: VH1 HD|AT&T: VH1 ᴿᴬᵂ
 VH1ILoveReality(PTVVH1).us	VH1 I Love Reality|RK: VH1 I LOVE REALITY ᴿᴬᵂ
-VICETV.fr	FR - VICE TV|FR: vià ATV
 VOOSportWorld1.be	BE - VOO Sport World 1|BE: VOO SPORT WORLD 1 ᴿᴬᵂ
 VOOSportWorld2.be	BE - VOO Sport World 2|BE: VOO SPORT WORLD 2 ᴿᴬᵂ
 VOOSportWorld3.be	BE - VOO Sport World 3|BE: VOO SPORT WORLD 3 ᴿᴬᵂ
@@ -3349,6 +3284,8 @@ VTM.4.be	VTM 4|BE-VIP: VTM 4 ᴿᴬᵂ|BE: VTM 4
 VTM.GOLD.be	VTM GOLD|BE-VIP: VTM GOLD ᴿᴬᵂ|BE: VTM GOLD
 VTM.HD.be	VTM HD|BE-VIP: VTM ᴿᴬᵂ|BE: VTM
 VTM.Series.be	VTM Series|BE-VIP: VTM SERIES ᴿᴬᵂ
+ValorousTV(VALORTV).us	ValorousTV|AT&T: VALOROUS TV ᴿᴬᵂ
+Vecinos(VECINA).us	Vecinos|AT&T: VECINOS ᴿᴬᵂ
 Vevo.2K.us2	Vevo 2K|RK: VEVO 2K ᴿᴬᵂ
 Vevo.70s.us2	Vevo 70s|PRIME: VEVO '70S ᴿᴬᵂ|RK: VEVO '70S ᴿᴬᵂ
 Vevo.80s.us2	Vevo 80s|PRIME: VEVO '80S ᴿᴬᵂ|RK: VEVO '80S ᴿᴬᵂ
@@ -3357,6 +3294,9 @@ Vevo.Country.us2	Vevo Country|PRIME: VEVO COUNTRY ᴿᴬᵂ|RK: VEVO COUNTRY ᴿ
 Vevo.Pop.us2	Vevo Pop|RK: VEVO POP ᴿᴬᵂ
 Vevo.Reggaeton.and.Trap.us2	Vevo Reggaeton and Trap|RK: VEVO REGGAETON & TRAP ᴿᴬᵂ
 ViXCineRetro(CINRE).us	ViX Cine Retro|AT&T: CINE RETRO ᴿᴬᵂ
+ViXDeportes21(VD21).us	ViX Deportes 21|AT&T: VIX DEPORTES 21 ᴿᴬᵂ
+ViXDeportes22(VD22).us	ViX Deportes 22|AT&T: VIX DEPORTES 22 ᴿᴬᵂ
+ViXDeportes23(VD23).us	ViX Deportes 23|AT&T: VIX DEPORTES 23 ᴿᴬᵂ
 ViXGrandesParejas(GDPA).us	ViX Grandes Parejas|RK: VIX GRANDES PAREJAS ᴿᴬᵂ
 ViXJajaja(VJAJA).us	ViX Jajaja|RK: VIX JAJAJA ᴿᴬᵂ
 ViXLoMejordeLigaMX(LMUR).us	ViX Lo Mejor de Liga MX|RK: VIX LO MEJOR DE LIGA MX ᴿᴬᵂ
@@ -3364,8 +3304,10 @@ ViXNovelasdeOro(NORO).us	ViX Novelas de Oro|RK: VIX NOVELAS DE ORO ᴿᴬᵂ
 ViXNovelasdeRomance(NROM).us	ViX Novelas de Romance|RK: VIX NOVELAS DE ROMANCE ᴿᴬᵂ
 ViXNovelasenFamilia(NFAM).us	ViX Novelas en Familia|RK: VIX NOVELAS EN FAMILIA ᴿᴬᵂ
 ViXVillanosdeNovela(VILLN).us	ViX Villanos de Novela|RK: VIX VILLANOS DE NOVELA ᴿᴬᵂ
+ViaplayXtra(VPSPXUK).uk	Viaplay Xtra|UK: VIAPLAY XTRA ᴴᴰ ◉
 Vice.HD.us2	Vice HD|PRIME: VICE ᴿᴬᵂ|TV: VICE ᴿᴬᵂ
 ViceNews.us	US - Vice News|PRIME: VICE NEWS ᴿᴬᵂ
+VideoRola.us	US - Video Rola|AT&T: VIDEO ROLA ᴿᴬᵂ
 VietGlobalNetworkTV(VGNTVC).ca	Viet Global Network TV|CA: VIE
 Virgin.Media.Four.HD.ie	Virgin Media Four HD|IRL: VIRGIN MEDIA FOUR 4K ◉
 Virgin.Media.One.HD.ie	Virgin Media One HD|IRL: VIRGIN MEDIA ONE ◉
@@ -3407,7 +3349,9 @@ WCTX-DT(MNT)(WCTXDT).us	WCTX-DT|US: MYTV 9 (WCTX)  WATERBURY HD
 WE.tv.HD.us2	WE tv HD|TV: WE TV ᴿᴬᵂ
 WEDW(PBS)(WEDW).us	WEDW|TV: NEW YORK, NY WEDW PBS 49 A3 ᴿᴬᵂ
 WEDW-DT(PBS)(WEDWDT).us	WEDW-DT|TV: NEW YORK, NY WEDW PBS 49 A3 HD NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ
+WEFSD-T2(CAS)(WEFSDT2).us	WEFSD-T2|AT&T: T2 ᴿᴬᵂ
 WEIN-LD(BUZZR)(WEINLD).us	WEIN-LD|US: SEINFELD 4K
+WEVV.us	US - CBS WEVV Evansville IN|US: CBS 44 (WEVV) EVANSVILLE HD
 WEYI-DT(ROARTV)(WEYIDT).us	WEYI-DT|US: NBC 25 (WEYI) FLINT/SAGINAW/BAY CITY (D) ᴿᴬᵂ
 WFPA-CD(UNIMAS)(WFPACD).us	WFPA-CD|PA: PHILADELPHIA: UNIMÁS 28 WFPA-CD ᴿᴬᵂ
 WFUT-DT(UNIMAS)(WFUTDT).us	WFUT-DT|NY: NEW YORK: UNIMÁS 68 WFUT-DT ᴿᴬᵂ
@@ -3419,15 +3363,15 @@ WHMB(UNI)(WHMB).us	WHMB|IN: INDIANAPOLIS: UNIVISION 40 WHMB-TV ᴿᴬᵂ
 WHME(UNI)(WHME).us	WHME|IN: SOUTH BEND: UNIVISION 46 WHME-TV ᴿᴬᵂ
 WHTX-LD(UNI)(WHTXLD).us	WHTX-LD|MA: SPRINGFIELD: UNIVISION 43 WHTX-LD ᴿᴬᵂ
 WILDTV(WILDTV).ca	WILD TV|CA: WILD TV
-WILL-DT(PBS)(WILLDT).us	WILL-DT|24/7: WILL SMITH
 WLJT-DT(PBS)(WLJTDT).us	WLJT-DT|TV: JACKSON, TN WLJT PBS 11 A3 HD NASHVILLE ᶜᶦᵗʸ ᴿᴬᵂ
 WLLC-LD(HDFeed)(UNI)(WLLCHD).us	WLLC-LD (HD Feed)|TN: NASHVILLE: UNIMÁS 42.2 WLLC-LD ᴿᴬᵂ
 WLNYWLNY.us	US - WLNY Riverhead NYC NY|US: CBS WLNY HD|US: CBS (WLNY)
-WLOS-DT(ABC)(WLOSDT).us	WLOS-DT|24/7: LOST
 WMAO-DT(PBS)(WMAODT).us	WMAO-DT|TV: GREENWOOD, MS WMAO PBS 23 A3 HD TAMPA ᶜᶦᵗʸ ᴿᴬᵂ
+WNBA-LasVegasAces.us	WNBA - Las Vegas Aces|US: WNBA LAS VEGAS ACES|AT&T: LAS VEGAS ACES ᴿᴬᵂ
 WNBA-LosAngelesSparks.us	WNBA - Los Angeles Sparks|US: WNBA LOS ANGELES SPARKS|AT&T: LOS ANGELES SPARKS ᴿᴬᵂ
 WNBC(NBC)(WNBC).us	WNBC|US: WNBC ᴿᴬᵂ
 WNBW-DT(ROARTV)(WNBWDT).us	WNBW-DT|US: NBC 9 (WNBW) GAINESVILLE (D) ᴿᴬᵂ|US: NBC 9 (WNBW) GAINESVILLE (H) ᴿᴬᵂ
+WNEP(ABC)(WNEP).us	WNEP|US: ABC 16 (WNEP)
 WNEU(TELE)(WNEU).us	WNEU|US: NBC (WNEU) TELEMUNDO (D) ᴿᴬᵂ
 WNGH-DT(PBS)(WNGHDT).us	WNGH-DT|TV: CHATTANOOGA, TN WNGH PBS 18 A3 HD WASHINGTON ᶜᶦᵗʸ ᴿᴬᵂ
 WNJN-DT(PBS)(WNJNDT).us	WNJN-DT|TV: NEW YORK, NY WNJN PBS 50 A3 HD NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ|TV: NEW YORK, NY WNJN PBS 50 A3 ᴿᴬᵂ
@@ -3469,40 +3413,46 @@ WXFT-DT(UNIMAS)(WXFTDT).us	WXFT-DT|IL: CHICAGO: UNIMÁS 60 WXFT-DT ᴿᴬᵂ
 WYIN(PBS)(WYIN).us	WYIN|TV: CHICAGO, IL WYIN PBS 56 A3 HD CHICAGO ᶜᶦᵗʸ ᴿᴬᵂ
 WZDCStreaming(TELE)(WZDCSTR).us	WZDC Streaming|US: NBC (WZDC) TELEMUNDO (D) ᴿᴬᵂ
 WZME(STRY)(WZME).us	WZME|US: MeTV Plus (WZME) HD (SP)
-Wanted:DeadorAlive(WDOA).us	Wanted: Dead or Alive|PRIME: WANTED: DEAD OR ALIVE ᴿᴬᵂ
+Wanted:DeadorAlive(WDOA).us	Wanted: Dead or Alive|PRIME: WANTED: DEAD OR ALIVE ᴿᴬᵂ|AT&T: WANTED: DEAD OR ALIVE ᴿᴬᵂ
 WarnerTVHD(WARNFRHD).fr	Warner TV HD|PRIME: WARNER TV ᴿᴬᵂ|VIP: WARNER TV
 WarnerTVNext(WTVNEXT).fr	Warner TV Next|PRIME: WARNER TV NEXT ᴿᴬᵂ|VIP: WARNER TV NEXT
 WashingtonNationals(NATS).us	Washington Nationals|US: WASHINGTON CAPITALS
-WatchAEW.us	US - Watch AEW|AT&T: CHARGE! ᴿᴬᵂ
 WaypointTV(WYPOINT).us	Waypoint TV|PRIME: WAYPOINT TV ᴿᴬᵂ|TV: WAYPOINT TV ᴿᴬᵂ
+WaypointTV.us	US - Waypoint TV|AT&T: WAYPOINT TV ᴿᴬᵂ
 WeTV.us	US - WE TV|US: WE TV HD
 Weather.Nation.TV.HD.us2	Weather Nation TV HD|AT&T: WEATHER NATION ᴿᴬᵂ
 WeatherNation(VIZWTNT).us	WeatherNation|RK: WEATHERNATION ᴿᴬᵂ
 WeatherNationTV.us	US - WEATHERNATION|AT&T: BACHELOR NATION ᴿᴬᵂ
 WeatherNetwork(CWEA)(CWEA).ca	Weather Network (CWEA)|CA EN: WEATHER NETWORK|CA EN: WEATHER NETWORK HD
-Weeds/NurseJackie(WEEDNJ).us	Weeds/Nurse Jackie|PRIME: WEEDS AND NURSE JACKIE ᴿᴬᵂ
+WeatherSpy.us	US - WeatherSpy|AT&T: WEATHERSPY ᴿᴬᵂ
 WelcomeHome[Sling](WBTV11S).us	Welcome Home [Sling]|PRIME: WELCOME HOME ᴿᴬᵂ|TUBI: WELCOME HOME ᴿᴬᵂ
-Weo.fr	FR - Weo|FR: WEO HD
+WendyWilliams(WENDYW).us	Wendy Williams|PRIME: WENDY WILLIAMS ᴿᴬᵂ
 WesternBoundWrangledbyINSP(COWBOYW).us	Western Bound Wrangled by INSP|PRIME: WESTERN BOUND WRANGLED BY INSP ᴿᴬᵂ
+WesternsPlus.us	US - Westerns Plus|AT&T: WESTERNS PLUS ᴿᴬᵂ
 Wetter.TV.ch	Wetter.TV|CH: Wetter TV
 Who'sTheBoss(TVPWTB).us	Who's The Boss|US: WHOS THE BOSS 4K
-WildEarth.us	US - WildEarth|US: WILDERNESS ᴿᴬᵂ
+WickedTuna(DISTW).us	Wicked Tuna|RK: WICKED TUNA ᴿᴬᵂ
+WildEarth.us	US - WildEarth|AT&T: WILDEARTH ᴿᴬᵂ
 WildEarthHD(WIEAUK).us	WildEarth HD|RK: WILDEARTH ᴿᴬᵂ
 WildWestTV(WESTERN).us	Wild West TV|RK: WILD WEST TV ᴿᴬᵂ
+WildWestTV.us	US - WILD WEST TV|AT&T: WILD WEST TV ᴿᴬᵂ
 Willow.2.Xtra.us2	Willow 2 Xtra|TV: WILLOW ᴿᴬᵂ
 Willow.us	US - WILLOW|US: WILLOW CRICKET EXTRA HD
 Willow2(WILLOW2).us	Willow 2|TV: WILLOW 2 ᴿᴬᵂ
 WillowCricketCanada(WILLOWC).ca	Willow Cricket Canada|CA EN: WILLOW CRICKET CANADA HD
 WillowSports(WILLOWP).us	Willow Sports|TV: WILLOW SPORTS ᴿᴬᵂ
+WillowSports.us	US - Willow Sports|AT&T: WILLOW SPORTS ᴿᴬᵂ
 Wipeout(DISWO).us	Wipeout|PRIME: WIPEOUT ᴿᴬᵂ
 WipeoutXtra.us	US - Wipeout Xtra|TUBI: WIPEOUT XTRA ᴿᴬᵂ
 Wired2Fish.us	US - Wired2Fish|US: WIRED2FISH
-Wired2fishTV(W2FTV).us	Wired2fish TV|TV: WIRED2FISH TV ᴿᴬᵂ
+Wired2fishTV(W2FTV).us	Wired2fish TV|AT&T: WIRED2FISH TV ᴿᴬᵂ|TV: WIRED2FISH TV ᴿᴬᵂ
 Women'sSportsNetwork(WSN).us	Women's Sports Network|RK: WOMEN'S SPORTS NETWORK ᴿᴬᵂ|TV: WOMEN'S SPORTS NETWORK ᴿᴬᵂ
+WomenBehindBars(XSLWBB).us	Women Behind Bars|AT&T: WOMEN BEHIND BARS ᴿᴬᵂ
 World'sMostEvilKillers(XAZWMEK).us	World's Most Evil Killers|PRIME: WORLD'S MOST EVIL KILLERS ᴿᴬᵂ|TUBI: WORLD'S MOST EVIL KILLERS ᴿᴬᵂ
 World.Fishing.Network.HD.(US).us2	World Fishing Network HD (US)|AT&T: WORLD FISHING NETWORK ᴿᴬᵂ
 WorldFishingNetwork.us	US - WORLD FISHING NETWORK|US: WORLD FISHING NETWORK HD
 WorldPokerTour(WPT).us	World Poker Tour|PRIME: WORLD POKER TOUR ᴿᴬᵂ
+WorldSurfLeague24_7.us	US - World Surf League 24/7|AT&T: WORLD SURF LEAGUE 24/7 ᴿᴬᵂ
 WorldWarTV(WWTVUK).uk	World War TV|PRIME: WORLD WAR TV ᴿᴬᵂ
 XITE80sFlashback.us	US - XITE 80s Flashback|PRIME: XITE 80S FLASHBACK ᴿᴬᵂ
 XITECelebrates.us	US - XITE Celebrates|PRIME: XITE CELEBRATES ᴿᴬᵂ
@@ -3516,6 +3466,7 @@ XiteGospel.us	US - Xite Gospel|PRIME: IMPACT GOSPEL ᴿᴬᵂ
 XiteRock(XITRK).us	Xite Rock|PRIME: XITE ROCK X METAL ᴿᴬᵂ
 Xplore(VIZXPLR).us	Xplore|RK: XPLORE ᴿᴬᵂ
 Xplore.us	US - Xplore|TUBI: XPLORE ᴿᴬᵂ
+XtremeOutdoorByHISTORY.us	US - Xtreme Outdoor by HISTORY|AT&T: XTREME OUTDOOR ᴿᴬᵂ
 Xumo.Free.Westerns.us2	Xumo Free Westerns|RK: XUMO WESTERNS ᴿᴬᵂ
 XumoFreeMovies(XCCFRMV).us	Xumo Free Movies|RK: XUMO FREE MOVIES ᴿᴬᵂ
 YESNetworkNationalFeedHD(YESNATD).us	YES Network National Feed HD|US: (GT) Yes Network Latin ᴴᴰ
@@ -3530,22 +3481,28 @@ YouTubeWatchWith(YTWW01).us	YouTube WatchWith|TUBI: WATCHLIST ᴿᴬᵂ
 YoungHollywood(VIZYNGH).us	Young Hollywood|US: YOU ᴿᴬᵂ
 Yu-Gi-Oh!(YUGIOHUK).uk	Yu-Gi-Oh!|PRIME: YU-GI-OH! ᴿᴬᵂ
 Yu-Gi-Oh!(YUGIOHUK).us	Yu-Gi-Oh!|RK: YU-GI-OH! ᴿᴬᵂ|TV: YU-GI-OH! ᴿᴬᵂ
+ZNation(XMVZN).us	Z Nation|RK: Z NATION ᴿᴬᵂ
 ZNation(XMVZNFR).fr	Z Nation|FR: FOUNDATION 4K
-ZOUK.TV.fr	ZOUK TV|FR: ZOUK TV
 Zee.TV.us2	Zee TV|US: ZEE TV
 ZeeClassic(ZEECL).us	Zee Classic|US: Z CLASSIC
 ZeePunjabiCanada(ZEEPUNC).us	Zee Punjabi Canada|AT&T: JUS PUNJABI CANADA ᴿᴬᵂ
 ZeeTVCanada(ZEETVC).ca	Zee TV Canada|CA: ZEE TV CANADA
 ZeeTVHD(ZEE).fr	Zee TV HD|FR:  ZEE TV HD
 ZenLIFEbyStingray(ZENLIFE).us	ZenLIFE by Stingray|PRIME: ZENLIFE BY STINGRAY ᴿᴬᵂ
-Zhejiang.Star.TV.fr	Zhejiang Star TV|AF: ISANGO STAR TV
 ZhejiangTV(ZJTVC).us	Zhejiang TV|RK: THE RING TV ᴿᴬᵂ
+animalplanet.ca	CA - Animal Planet|CA: ANIMAL PLANET
 animaux.fr	Animaux|VIP: ANIMAUX ᴴᴰ|FR: ANIMAUX HEVC
+artmusic.us	US - ARTMUSIC|AT&T: YRF MUSIC ᴿᴬᵂ
+atlantanewsfirst.us	US - Atlanta News First|RK: ATLANTA NEWS FIRST ᴿᴬᵂ
+axs.us	US - AXS|AT&T: AXS ᴿᴬᵂ
+ballysportsdetroit.us	US - Bally Sports Detroit|US: BALLY SPORTS PRIME TICKET HD
+ballysportsindiana.us	US - Bally Sports Indiana|US: BALLY SPORTS FLORIDA (MIAMI) HD
+ballysportssandiego.us	US - Bally Sports San Diego|US: BALLY SPORTS ARIZONA HD
 beIN.SPORTS.1.fr	beIN SPORTS 1|FR: BEIN SPORTS 1 ᴿᴬᵂ
 beIN.SPORTS.2.fr	beIN SPORTS 2|FR: BEIN SPORTS 2 ᴿᴬᵂ
 beINSPORTSXTRAenEspañol(VIZBSXT).us	beIN SPORTS XTRA en Español|RK: BEIN SPORTS XTRA EN ESPAÑOL ᴿᴬᵂ|TV: BEIN SPORTS XTRA EN ESPAÑOL ᴿᴬᵂ
 beINSports.us	US - beIN SPORTS USA|US: BEIN SPORTS HD|AT&T: BEIN SPORTS ᴿᴬᵂ
-beINSportsEnEspanol.us	US - beIN SPORTS ESP US|AT&T: BEIN SPORTS EN ESPAÑOL ᴿᴬᵂ
+beINSportsEnEspanol.us	US - beIN Sports En Español|AT&T: BEIN SPORTS EN ESPAÑOL ᴿᴬᵂ
 beINSportsHD(Canada)(BEINCHD).ca	beIN Sports HD (Canada)|CA EN: BEIN SPORTS HD
 beINSportsXtraEspanol.us	US - beIN Sports Xtra Espanol|TUBI: BEIN SPORTS XTRA EN ESPAÑOL ᴿᴬᵂ
 beInSportsXtra(BEINX).ca	beIn Sports Xtra|CA: GINX ESPORTS TV
@@ -3593,8 +3550,24 @@ blueSportD2.ch	CH - blue Sport D 2|CH: BLUE SPORT D2 ᴅᴇ ғʜᴅ
 blueZOOMHD(ZOOMDE).ch	blue ZOOM HD|CH: BLUE SPORT ZOOM ᴅᴇ ғʜᴅ
 blueZoomF.ch	CH - blue Zoom F|CH: BLUE SPORT ZOOM F ꜰʜᴅ
 boomerang.fr	Boomerang|PRIME: BOOMERANG ᴿᴬᵂ|VIP: BOOMERANG ᴴᴰ
+brochannel.us	US - Bro Channel|TV: BOB ROSS CHANNEL ᴿᴬᵂ
+channelminusiusa.us	US - Channel - I USA|AT&T: CHANNEL Y MEDIA ᴿᴬᵂ
+chineseprime.us	US - Chinese Prime|RK: CINE Y SERIES ᴿᴬᵂ
+ctv2.ca	CA - CTV2|CA: MTV 2
+districtknowledgenetwork.us	US - District Knowledge Network|US: DISTRICT KNOWLEDGE NETWORK 4K
+districtofcolumbianetwork.us	US - District of Columbia Network|US: DISTRICT OF COLUMBIA NETWORK 4K
+epix2.us	US - Epix 2|US: EPIX 2
+epixhits.us	US - EPIX Hits|US: EPIX HITS
 equidia.fr	Equidia|VIP: EQUIDIA|VIP: EQUIDIA RACING 1
 euronews(EUROFRA).fr	euronews|VIP: EURONEWS ᴴᴰ|VIP: EURONEWS ALL
+fitebytriller24/7.us	US - FITE by Triller 24/7|RK: FITE BY TRILLER 24/7 ᴿᴬᵂ
+fox10extraphoenix.us	US - Fox 10 Extra Phoenix|US: FOX 10 XTRA HD [PHOENIX]
+fox10mobile.us	US - FOX 10 Mobile|US: FOX 10 HD [MOBILE]
+fox13tacoma.us	US - FOX 13 Tacoma|RK: FOX 13 TAMPA BAY ᴿᴬᵂ
+foxcollegesportsatlantic.us	US - FOX College Sports Atlantic|US: FOX SPORTS COLLEGE ATLANTIC HD
+foxcollegesportscentral.us	US - FOX College Sports Central|US: FOX SPORTS COLLEGE CENTRAL HD
+foxcollegesportsuswest.us	US - FOX College Sports US West|US: FOX SPORTS MID WEST HD
+foxsportssouthperryad.us	US - Fox Sports South PERRY AD|US: FOX SPORTS SOCCER HD
 fuboSportsNetwork.ca	CA - fubo Sports Network|CA: FUBO PPV SPORTS ᵁᴴᴰ ³⁸⁴⁰ᴾ|CA: FUBO PPV SPORTS 1 ᴿᴬᵂ
 fuboSportsNetwork10.ca	CA - fubo Sports Network 10|CA: FUBO PPV SPORTS 10 ᴿᴬᵂ
 fuboSportsNetwork2.ca	CA - fubo Sports Network 2|CA: FUBO PPV SPORTS 2 ᴿᴬᵂ
@@ -3613,20 +3586,30 @@ gulli.fr	Gulli|VIP: GULLI ᴴᴰ|VIP: GULLI ᴿᴬᵂ
 i24.News.English.us2	i24 News English|TV: I24 NEWS ᴿᴬᵂ
 i24News(I24NEWS).fr	i24 News|VIP: I24 NEWS|FR: I24 NEWS 4K
 i24News(I24NEWS).uk	i24 News|UK: I24 NEWS TV 4K ◉
+iTVN.us	US - iTVN|AT&T: SI TV ᴿᴬᵂ
 infosport+HD(INFOSPL).fr	infosport+ HD|FR: INFOSPORT+ ᴿᴬᵂ
 investigationdiscovery.us	US - INVESTIGATION DISCOVERY WEST|US: ID INVESTIGATION DISCOVERY HD|AT&T: INVESTIGATION DISCOVERY ᴿᴬᵂ
+kdfw.us	US - Fox 4 KDFW Dallas Fort Worth|RK: FOX 4 DALLAS/FT. WORTH ᴿᴬᵂ
 krone.tv(KRONETV).fr	krone.tv|FR: KOUROU TV
-kweliTV(KWELITV).uk	kweliTV|UK: WWE LIVE ᴴᴰ ◉
 lemanbleu.ch	CH - léman bleu|CH: Leman bleu
+mieux.fr	FR - Mieux|FR: MIEUX
+moremax.us	US - More Max|US: MOREMAX HD
+nba.us	US - NBA|PRIME: NBA ᴿᴬᵂ|RK: NBA ᴿᴬᵂ
 nickelodeonteen.fr	VIP: NICKELODEON TEEN ᴴᴰ|Nickelodeon
 novelastv.fr	Novelas TV|FR: NOVELAS TV ᴴᴰ|FR: NOVELAS TV
 nrjhits.fr	NRJ Hits HD|VIP: NRJ HITS|FR: NRJ HITS HEVC
-pocket.watch(PWT).us	pocket.watch|RK: POCKET.WATCH GAME-ON ᴿᴬᵂ
+oln.ca	CA - OLN|CA: OLN
+pbstennessee.us	US - PBS Tennessee|US: FOX SPORTS TENNESSEE HD
+pocketwatch.us	US - pocket.watch|RK: POCKET.WATCH GAME-ON ᴿᴬᵂ|AT&T: POCKET.WATCH GAME-ON ᴿᴬᵂ
 reelzchannel.us	US: REELZ FAMUS HD|REELZ
 revelation.uk	UK - revelation|UK: 24/7 REVOLUTION 4K
+rtl2grh.fr	FR - RTL2GRH|AF: RTG2 GH
+sanfranciscogovtv2.us	US - San Francisco GovTV2|US: FOX 2 HD [SAN FRANCISCO]
 talkSPORT_TV.uk	UK - talkSPORT TV|PRIME: TALKTV ᴿᴬᵂ|UK: Talk TV 4K ◉
 tfx.fr	TFX|VIP: TFX ᴿᴬᵂ|VIP: TFX
+theshoppingchannel.ca	CA - The Shopping Channel|CA EN: THE COOKING CHANNEL
 truTV.HD.us2	truTV HD|US: TRUTV 4K|TV: TRUTV ᴿᴬᵂ
-truTV.us	US - TRU TV|24/7: STRUT
+truTV.us	US - TRU TV|AT&T: TRUTV ᴿᴬᵂ
 truTVPacific.us	US - TRUTV WEST|US: TRUTV WEST 4K
+tve.us	US - TVE|TV: E! ᴿᴬᵂ
 vrt1.be	VRT 1|BE-VIP: VRT 1 ᴿᴬᵂ|TS: VRT 1 ᴿᴬᵂ
